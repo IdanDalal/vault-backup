@@ -3,7 +3,7 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "jep: collect the finished v6 builds, panel them, run the fix rounds from Idi's v6r1 notes, republish the review page"
+next: "jep: republish the review page with the 9 newly passed plates (all 13 passed the blind panel), then the fix rounds from Idi's v6r1 notes"
 ball: jep
 cost_min: 0
 value: high
