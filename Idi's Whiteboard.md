@@ -1,4 +1,4 @@
-Read the latest handoff at /projects/AIMV/kit/v6/handoff-2026-11-28.md and let's continue working on Pay Attention.
+
 
 
 
