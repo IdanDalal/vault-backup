@@ -4,18 +4,11 @@
 
 
 **Primary** (58)
-- [ ] Dreadnought (4)
-- [ ] Huntsman (7)
-- [ ] Ravager (7)
-- [ ] Sharpshooter (7)
-- [ ] Tank Buster (8)
 - [ ] Pistoleer (8)
 - [ ] Shootist (9)
-- [ ] Observer (10)
 - [ ] Survivalist (10)
 - [ ] Ghost Recon (11)
 - [ ] Adversary (12)
-- [ ] Toxicologist (19)
 
 **Secondary** (51)
 - [ ] Stygian Slayer (1)
