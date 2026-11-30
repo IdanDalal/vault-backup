@@ -3,14 +3,14 @@ type: reference
 created: 2026-11-30
 author: jep
 project: Cash
-status: in-progress
+status: done
 ---
 
 # Close-out: Mom's full exit
 
-## The number
+## Closed 2026-11-30
 
-**Left to transfer to Mom: ₪1,733.90.** After it her book is closed: 0 units, nothing owed either way.
+**Mom received ₪31,790.00 in two transfers (₪30,000 and ₪1,790). Her book is closed: 0 units, nothing owed either way.**
 
 ## How it is built
 
@@ -18,30 +18,28 @@ status: in-progress
 |---|---|---|
 | Ten sells, 2026-11-12, bank fee $0 | $9,813.49 | app order history 20:28, `10.png` |
 | Pool at the fills | $27,164.30 | fills + remaining positions at 20:28 (Yahoo 1-minute bars) + $165.24 cash (app) |
-| Unit value | 0.95947 | pool ÷ 28,311.88 units |
+| Unit value | 0.959467 | pool ÷ 28,311.88 units |
 | Mom's 10,285.65 units | $9,868.74 | units × unit value |
 | Conversion, 2026-11-17 | $9,870 → ₪31,794.33 at 3.2213 | app conversion screen, `D:\work\screens\one-zero\USD.png` |
 | Her slice of the conversion | ₪31,790.27 | $9,868.74 × 3.22131 |
-| +ONE track fee, 11-12 to 11-30 | -₪56.37 | ₪89 × 19/30, tariff footnote 7; charged to her payout in place of $24 per sell |
-| **Her total** | **₪31,733.90** | |
-| Already sent | -₪30,000.00 | Idi, date not recorded |
-| **To close** | **₪1,733.90** | |
+| First transfer | ₪30,000.00 | Idi, date not recorded (between 11-17 and 11-30) |
+| Second transfer, 2026-11-30 | ₪1,790.00 | Idi's word, 11-30 |
+| **Her total** | **₪31,790.00** | ₪0.27 under her slice, rounding |
 
+- Lifetime, Mom: ₪40,000 in (2026-09-10), ₪8,000 out (2026-10-21), ₪31,790.00 out now. Result ₪-210.00, -0.53%.
 - The $1.26 converted above her amount (₪4.06) is Idi's; logged as a rounding row.
-- Lifetime, Mom: ₪40,000 in (2026-09-10), ₪8,000 out (2026-10-21), ₪31,733.90 out now. Result ₪-266.10, -0.67%.
 
-## Rules applied (jep's proposals, standing since Idi left them)
+## Rulings
 
-- She pays the cost taken for her exit: the track fee. In October she paid her share of the $24 sale fees the same way.
+- Idi, 2026-11-30: he absorbs the +ONE track fee (₪89 × 19/30 = ₪56.37, debited 2026-12-01 from his shekel account, outside the pool).
 - Third-party broker costs (up to $1 per sell) and any tax withheld on the ten sells stay with the pool, which is Idi's. He also keeps the loss offsets.
-- If Idi absorbs the track fee instead: ₪1,790.27 to close. If he hands her the whole conversion: ₪1,794.33.
+- Track switched back to ZERO by Idi on 2026-11-30, effective 2026-12-01 (TERMS.pdf §6).
 
 ## Not verified
 
-1. The track fee as the bank will debit it on 2026-12-01 (computed ₪56.37).
-2. Third-party costs and tax on the ten sells. The app's dollar balance should read $108.73; a lower figure is their sum.
+1. The track fee as the bank debits it on 2026-12-01 (computed ₪56.37).
+2. Third-party costs and tax on the ten sells. The app's dollar balance should read $108.73; a lower figure is their sum. Next Cash session reads the balance and adds a reconcile row if needed.
 3. The date of the ₪30,000 transfer.
-4. Whether the track is already back on ZERO. A request made after 2026-11-30 takes effect 2027-01-01 and costs ₪89 for December (TERMS.pdf §6).
 
 ## Records
 
