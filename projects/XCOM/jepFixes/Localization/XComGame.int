@@ -1,0 +1,7 @@
+; jepFixes 2026-11-30: the "Repeater Kill!" flyover. Better Repeater Fixed removed the Repeater free kill; Better Localized Text renamed the
+; generic free-kill flyover to "Repeater Kill!"; Between the Eyes Extended (zombies, Rippers) has no flyover of its own, so its kills showed that text.
+[BTE_Extended X2AbilityTemplate]
+LocFlyOverText="Between the Eyes"
+
+[XLocalizedData]
+FreeKillMessage="Executed!"
