@@ -19,9 +19,9 @@ Tick = block. Owned = stash + equipped on soldiers, from save `Operation Wobblin
 - [ ] **PCS: Hyper-Reactive Pupils** - +10 aim on the shot after a miss - LW2 Classes and Perks
 - [ ] **PCS: Combat Rush** - kills buff nearby allies' aim, crit, mobility - LW2 Classes and Perks (owned: 3)
 - [ ] **PCS: Damage Control** - +2 armor for 2 turns after taking damage - LW2 Classes and Perks (owned: 1)
-- [ ] **PCS: Impact Fields** - activate: -33% damage taken for 2 turns - LW2 Classes and Perks (owned: 2)
+- [x] **PCS: Impact Fields** - activate: -33% damage taken for 2 turns - LW2 Classes and Perks (owned: 2)
 - [ ] **PCS: Iron Skin** - -3 melee damage taken - LW2 Classes and Perks (owned: 2)
-- [ ] **PCS: Smart Macrophages** - faster wound recovery, acid and poison immunity - LW2 Classes and Perks
+- [x] **PCS: Smart Macrophages** - faster wound recovery, acid and poison immunity - LW2 Classes and Perks
 
 ## MOCX perk PCS
 - [ ] **PCS: Wall Climb** - climb walls - same as PCS: Parkour (PexM) - MOCX Initiative
@@ -37,38 +37,38 @@ Tick = block. Owned = stash + equipped on soldiers, from save `Operation Wobblin
 - [ ] **PCS: Bio Damage Control** - temporary armor + small defense - same as Damage Control (LW2) - Bio Division
 
 ## Requiem Armory PCS
-- [ ] **Cognitive Regulator** - +will, +dodge, Sustain, less psionic damage - includes Sustain, same as PCS: Sustain (PexM) - Requiem Armory
+- [x] **Cognitive Regulator** - +will, +dodge, Sustain, less psionic damage - includes Sustain, same as PCS: Sustain (PexM) - Requiem Armory
 - [ ] **Automated Tactical Processor** - +will, +aim, auto overwatch at turn end - Requiem Armory
 
 ## Psionics Ex Machina PCS
 - [ ] **PCS: Fortress** - The soldier is immune to fire, poison, acid, and explosive damage - PexM / base game
 - [ ] **PCS: Solace** - The Psi Operative is surrounded by an aura that immediately extinguishes or... - near Steadfast - PexM / base game (owned: 1)
-- [ ] **PCS: Sustain** - If the soldier takes enough damage to be killed, they are immediately put in... - Cognitive Regulator (Requiem) also grants Sustain - PexM / base game
-- [ ] **PCS: Target Definition** - Any unit seen by a Reaper remains permanently visible - PexM / base game (owned: 1)
+- [x] **PCS: Sustain** - If the soldier takes enough damage to be killed, they are immediately put in... - Cognitive Regulator (Requiem) also grants Sustain - PexM / base game
+- [x] **PCS: Target Definition** - Any unit seen by a Reaper remains permanently visible - PexM / base game (owned: 1)
 - [ ] **PCS: Wraith** - Activate dimensional shift and pass freely through obstacles for 2 turns - PexM / base game
-- [ ] **PCS: Lightning Reflexes** - Each turn, the first Reaction shot against you misses - PexM / base game
-- [ ] **PCS: Schism** - Insanity now does a small amount of guaranteed damage, and applies Rupture to... - needs Insanity - PexM / base game
-- [ ] **PCS: Soul Steal** - Soulfire transfers half of the damage done back to the Psi Operative as health - needs Soulfire - PexM / base game
-- [ ] **PCS: Stasis Shield** - Stasis can be cast on allies - needs Stasis - PexM / base game
+- [x] **PCS: Lightning Reflexes** - Each turn, the first Reaction shot against you misses - PexM / base game
+- [x] **PCS: Schism** - Insanity now does a small amount of guaranteed damage, and applies Rupture to... - needs Insanity - PexM / base game
+- [x] **PCS: Soul Steal** - Soulfire transfers half of the damage done back to the Psi Operative as health - needs Soulfire - PexM / base game
+- [x] **PCS: Stasis Shield** - Stasis can be cast on allies - needs Stasis - PexM / base game
 - [ ] **PCS: Implacable** - Gain up to one move per turn after making a kill - PexM / base game
 - [ ] **PCS: Reflex** - When fired upon, gain one extra action on the next turn - PexM / base game
-- [ ] **PCS: Judgment** - When targeted by an attack, the enemy has a chance to panic - PexM / base game
+- [x] **PCS: Judgment** - When targeted by an attack, the enemy has a chance to panic - PexM / base game
 - [ ] **PCS: Unstable** - Increases damage dealt with offensive Psionic abilties - PexM / Bstar's Perk Pack (owned: 2)
 - [ ] **PCS: Psionic Atrophy** - Increases Psi Offense and grants immunity to Psionic damage and Mental effects - PexM / Bstar's Perk Pack
-- [ ] **PCS: Battle Meditation** - Hunker Down increases your Psi Offense and your Will for some turns - PexM / Bstar's Perk Pack
-- [ ] **PCS: Mind Over Matter** - Taking damage reduces the cooldown of all Psionic abilities - PexM / Bstar's Perk Pack
-- [ ] **PCS: Spirit Thief** - Killing a psionic enemy increases Psi Offense and damage dealt with offensive... - PexM / Bstar's Perk Pack (owned: 1)
-- [ ] **PCS: Reinvigorate** - Heals from medikits and gremlins provide an extra action point - PexM / Mitzruti's Perk Pack
+- [x] **PCS: Battle Meditation** - Hunker Down increases your Psi Offense and your Will for some turns - PexM / Bstar's Perk Pack
+- [x] **PCS: Mind Over Matter** - Taking damage reduces the cooldown of all Psionic abilities - PexM / Bstar's Perk Pack
+- [x] **PCS: Spirit Thief** - Killing a psionic enemy increases Psi Offense and damage dealt with offensive... - PexM / Bstar's Perk Pack (owned: 1)
+- [x] **PCS: Reinvigorate** - Heals from medikits and gremlins provide an extra action point - PexM / Mitzruti's Perk Pack
 - [ ] **PCS: Will To Survive** - Increase HP by 10% of willpower - PexM / Mitzruti's Perk Pack (owned: 1)
 - [ ] **PCS: Regenerate** - Immediately regenerate a portion of missing health whenever the soldier takes... - PexM / Mitzruti's Perk Pack
-- [ ] **PCS: Unshakable Will** - Use maximum will to defend, even when shaken - near Steadfast - PexM / Mitzruti's Perk Pack
-- [ ] **PCS: Trial By Fire** - Gain 1 Aim and 1 Will at the start of each mission - PexM / Perk Pack - A Better Barracks (owned: 1)
+- [x] **PCS: Unshakable Will** - Use maximum will to defend, even when shaken - near Steadfast - PexM / Mitzruti's Perk Pack
+- [x] **PCS: Trial By Fire** - Gain 1 Aim and 1 Will at the start of each mission - PexM / Perk Pack - A Better Barracks (owned: 1)
 - [ ] **PCS: Parkour** - This soldier is able to climb walls - same as Wall Climb (MOCX) - PexM / Perk Pack - A Better Barracks (owned: 1)
-- [ ] **PCS: Battlespace** - Increases your vision radius by 3 tiles - also exists as a GEM - PexM / Perk Pack - A Better Barracks
-- [ ] **PCS: Hidden Reserves** - Reset all your ability cooldowns - PexM / Perk Pack - A Better Barracks
-- [ ] **PCS: Concentration** - Your grazing attacks are automatically upgraded to normal hits - PexM / Extended Perk Pack Redux
+- [x] **PCS: Battlespace** - Increases your vision radius by 3 tiles - also exists as a GEM - PexM / Perk Pack - A Better Barracks
+- [x] **PCS: Hidden Reserves** - Reset all your ability cooldowns - PexM / Perk Pack - A Better Barracks
+- [x] **PCS: Concentration** - Your grazing attacks are automatically upgraded to normal hits - PexM / Extended Perk Pack Redux
 - [ ] **PCS: Renewal** - At the start of each turn, restore HP to yourself and all organic allies nearby - PexM / Extended Perk Pack Redux
-- [ ] **PCS: Steadfast** - Grants immunity to negative mental conditions including panic, mind control,... - near Unshakable Will and Solace (mental immunity) - PexM / Extended Perk Pack Redux
+- [x] **PCS: Steadfast** - Grants immunity to negative mental conditions including panic, mind control,... - near Unshakable Will and Solace (mental immunity) - PexM / Extended Perk Pack Redux
 - [ ] **PCS: Adrenaline** - Whenever you score a kill, gain Shield until the end of the mission - PexM / Extended Perk Pack Redux
 
 ## Already blocked

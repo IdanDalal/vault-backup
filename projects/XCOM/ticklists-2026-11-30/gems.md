@@ -7,39 +7,39 @@ author: jep
 GEMs come from Psionics Ex Machina 3.4 (2222545926): each one is a psi amp upgrade that grants one ability. Tick = block. Owned = stash + installed on amps, from save `Operation Wobbling Cry` (2026-11-30 11:28). Tier = PexM tier (higher = stronger, tier 3+ GEMs exclude each other on one amp).
 
 ## Tier 1 (41)
-- [ ] **ABB_Blend** - ability not found in any active mod: the game likely turns this into Inert Meld - same as Blend (Extended Perk Pack) - ability from unknown mod
+- [x] **ABB_Blend** - ability not found in any active mod: the game likely turns this into Inert Meld - same as Blend (Extended Perk Pack) - ability from unknown mod
 - [ ] **Acid Spray** - A cone of burning acid shoots from the soldier's fingertips - cone family (Burning Hands, Electric Fingers, Fetid Breath) - ability from Mitzruti's Perk Pack
 - [ ] **Acidball** - Launch a ball of acid that explodes, shredding armour and inflicting a strong... - ball family (Fireball, Poisonball, Ball Lightning) - ability from Mitzruti's Perk Pack
 - [ ] **Amor Fati** - Reduces all damage an ally takes, but makes them easier to hit - ability from Mitzruti's Perk Pack
-- [ ] **Battlespace** - Increases your vision radius by 3 tiles - also exists as a PCS - ability from Perk Pack - A Better Barracks
-- [ ] **Blend** - Immediately enter concealment that is automatically broken after some turns - same as ABB Blend - ability from Extended Perk Pack Redux
+- [x] **Battlespace** - Increases your vision radius by 3 tiles - also exists as a PCS - ability from Perk Pack - A Better Barracks
+- [x] **Blend** - Immediately enter concealment that is automatically broken after some turns - same as ABB Blend - ability from Extended Perk Pack Redux
 - [ ] **Burning Hands** - A cone of searing flame shoots from the soldier's fingertips - cone family - ability from Mitzruti's Perk Pack (owned: 1)
-- [ ] **Clear Tranquil** (free slot) - Psionic support abilities also reduces that ally's ability cooldowns by one - needs a psionic support GEM - ability from Mitzruti's Perk Pack
-- [ ] **Close The Tired Eyes** - Lull a civilian to sleep - civilians only - ability from Mitzruti's Perk Pack
+- [x] **Clear Tranquil** (free slot) - Psionic support abilities also reduces that ally's ability cooldowns by one - needs a psionic support GEM - ability from Mitzruti's Perk Pack
+- [x] **Close The Tired Eyes** - Lull a civilian to sleep - civilians only - ability from Mitzruti's Perk Pack
 - [ ] **Compulsion** - Compel an enemy to fight for you, albeit only briefly - short Mind Control - ability from Mitzruti's Perk Pack
 - [ ] **Delayed Blast Fireball** - Attach a fireball to an enemy, setting them on fire - near Fireball - ability from Mitzruti's Perk Pack
-- [ ] **Dim Vision** - Sudden loss of vision disorients the victim - ability from Mitzruti's Perk Pack (owned: 1)
+- [x] **Dim Vision** - Sudden loss of vision disorients the victim - ability from Mitzruti's Perk Pack (owned: 1)
 - [ ] **Disable** - Disarm and stun enemies in a wide area - ability from Mitzruti's Perk Pack
 - [ ] **Electric Fingers** - A shower of electric sparks sprays in a cone from the soldier's fingers - cone family - ability from Mitzruti's Perk Pack
 - [ ] **Fetid Breath** - Exhale poisonous fog in a cone - cone family - ability from Mitzruti's Perk Pack (owned: 1)
 - [ ] **Fuse** - If an enemy is carrying explosives, they can be remotely detonated by the Psi... - ability from base game
-- [ ] **Hellish Rebuke** - When targeted by enemy fire, automatically retaliate with a powerful blast of... - ability from Mitzruti's Perk Pack
-- [ ] **Impositio Manus** - Reach out with your mind and bolster an ally's aim, crit, mobility, psi and hack - ability from Mitzruti's Perk Pack
+- [x] **Hellish Rebuke** - When targeted by enemy fire, automatically retaliate with a powerful blast of... - ability from Mitzruti's Perk Pack
+- [x] **Impositio Manus** - Reach out with your mind and bolster an ally's aim, crit, mobility, psi and hack - ability from Mitzruti's Perk Pack
 - [ ] **Insanity** - Debilitating telepathic attack that can inflict different negative conditions,... - ability from base game (owned: 2)
-- [ ] **Inspire** - Grant a bonus action immediately to a nearby squadmate - bonus-action family - ability from base game
-- [ ] **IRI_TemplarShield** - ability not found in any active mod: the game likely turns this into Inert Meld - ability from unknown mod
-- [ ] **Kinetic Pillar** - Create a pillar of kinetic force that acts as high cover - ability from Mitzruti's Perk Pack
-- [ ] **Kinetic Pull** - Use kinetic force to pull a hostile humanoid target to you - pair with Kinetic Push - ability from Mitzruti's Perk Pack
-- [ ] **Kinetic Push** - Project a kinetic force that pushes a target a short distance - pair with Kinetic Pull - ability from Mitzruti's Perk Pack
-- [ ] **Kinetic Rescue** - Use kinetic force to pull a friendly humanoid target to you - ability from Mitzruti's Perk Pack
+- [x] **Inspire** - Grant a bonus action immediately to a nearby squadmate - bonus-action family - ability from base game
+- [x] **IRI_TemplarShield** - ability not found in any active mod: the game likely turns this into Inert Meld - ability from unknown mod
+- [x] **Kinetic Pillar** - Create a pillar of kinetic force that acts as high cover - ability from Mitzruti's Perk Pack
+- [x] **Kinetic Pull** - Use kinetic force to pull a hostile humanoid target to you - pair with Kinetic Push - ability from Mitzruti's Perk Pack
+- [x] **Kinetic Push** - Project a kinetic force that pushes a target a short distance - pair with Kinetic Pull - ability from Mitzruti's Perk Pack
+- [x] **Kinetic Rescue** - Use kinetic force to pull a friendly humanoid target to you - ability from Mitzruti's Perk Pack
 - [ ] **Manu Forti** - Strengthen an ally, causing all damage they do to be increased - ability from Mitzruti's Perk Pack
-- [ ] **Mens Sana** - Cleanse negative mental effects on a distant ally - ability from Mitzruti's Perk Pack
+- [x] **Mens Sana** - Cleanse negative mental effects on a distant ally - ability from Mitzruti's Perk Pack
 - [ ] **Nature's Embrace** - Draw upon the power of nature to attack a single enemy - ability from Mitzruti's Perk Pack - DLC Extension
 - [ ] **Ocean's Balm** - Psionically heal an ally from moderate range - same as Corpore Sano, once per target - ability from Mitzruti's Perk Pack
-- [ ] **Over Exertion** - Immediately gain a bonus standard action point - bonus-action family (Inspire, Transmit Prana) - ability from Extended Perk Pack Redux
-- [ ] **Panacea** - Heals an allies body and mind with psionic power - ability from Mitzruti's Perk Pack
+- [x] **Over Exertion** - Immediately gain a bonus standard action point - bonus-action family (Inspire, Transmit Prana) - ability from Extended Perk Pack Redux
+- [x] **Panacea** - Heals an allies body and mind with psionic power - ability from Mitzruti's Perk Pack
 - [ ] **Phantasmal Killer** - Immobilize a humanoid for some actions, and deal damage for each action negated - Phantasmal Prison + damage - ability from Mitzruti's Perk Pack
-- [ ] **Phantasmal Prison** - Immobilize a humanoid for some actions - immobilize family (Killer, Weird, Void Conduit) - ability from Mitzruti's Perk Pack
+- [x] **Phantasmal Prison** - Immobilize a humanoid for some actions - immobilize family (Killer, Weird, Void Conduit) - ability from Mitzruti's Perk Pack
 - [ ] **Phantasmal Weird** - Immobilize multiple humanoids for some actions, and deal damage for each action... - multi-target Phantasmal Killer - ability from Mitzruti's Perk Pack
 - [ ] **Phase Walk** - Temporarily phase out of existence to teleport to a nearby location - ability from More Psi Abilities
 - [ ] **Poisonball** - Launch an explosive ball of toxics, damaging and poisoning everything in an area - ball family - ability from Mitzruti's Perk Pack
@@ -47,19 +47,19 @@ GEMs come from Psionics Ex Machina 3.4 (2222545926): each one is a psi amp upgra
 - [ ] **Psionic Conduit** - Activate to make the next Psionic ability a free action - ability from Bstar's Perk Pack
 - [ ] **Rayzeel's Song** (free slot) - Activating a psionic heal also heals the entire squad a small amount - needs a psionic heal - ability from Mitzruti's Perk Pack
 - [ ] **Schism** (free slot) - Insanity now does a small amount of guaranteed damage, and applies Rupture to... - needs Insanity - ability from base game (owned: 1)
-- [ ] **Silence The Sane Mind** - Deaden the rational part of an enemy's mind, causing them to panic - single-target Pandemonium - ability from Mitzruti's Perk Pack
+- [x] **Silence The Sane Mind** - Deaden the rational part of an enemy's mind, causing them to panic - single-target Pandemonium - ability from Mitzruti's Perk Pack
 
 ## Tier 2 (34)
 - [ ] **Aurora Wave** - Cleanse all allies of mental debuffs - ability from Mitzruti's Perk Pack
 - [ ] **Boulder Crush** - Drop an enormous boulder on the target - single-target hit family (Fire Whip, Shining Air, Thunderous Roar, Evil Gaze) - ability from Mitzruti's Perk Pack
 - [ ] **Brain Freeze** - Freeze a target's mind from the inside out - ability from Mitzruti's Perk Pack - DLC Extension
 - [ ] **Caustic Lance** - Project a beam of acid across the battlefield, damaging, shredding armour and... - lance family - ability from Mitzruti's Perk Pack
-- [ ] **Congregation** (free slot) - Enables Impositio Manus to be cast on two allies simultaneously - needs Impositio Manus - ability from Mitzruti's Perk Pack
+- [x] **Congregation** (free slot) - Enables Impositio Manus to be cast on two allies simultaneously - needs Impositio Manus - ability from Mitzruti's Perk Pack
 - [ ] **Corpore Sano** - Psionically heal an ally from moderate range - same as Ocean's Balm - ability from Mitzruti's Perk Pack
-- [ ] **DarknessStasis** - ability not found in any active mod: the game likely turns this into Inert Meld - ability from unknown mod
-- [ ] **Dreaming Twilight** - Lull multiple civilians in an area to sleep - civilians only - ability from Mitzruti's Perk Pack
-- [ ] **Earth Heal** - Harness the energies of leaf and loam to heal the target over time - ability from Mitzruti's Perk Pack
-- [ ] **Evil Gaze** - Summon the evil that lurks in the shadows - single-target hit family - ability from Mitzruti's Perk Pack
+- [x] **DarknessStasis** - ability not found in any active mod: the game likely turns this into Inert Meld - ability from unknown mod
+- [x] **Dreaming Twilight** - Lull multiple civilians in an area to sleep - civilians only - ability from Mitzruti's Perk Pack
+- [x] **Earth Heal** - Harness the energies of leaf and loam to heal the target over time - ability from Mitzruti's Perk Pack
+- [x] **Evil Gaze** - Summon the evil that lurks in the shadows - single-target hit family - ability from Mitzruti's Perk Pack
 - [ ] **Fire Whip** - Hurl a ball of flame at the target - single-target hit family - ability from Mitzruti's Perk Pack
 - [ ] **Fireball** - Launch an explosive ball of fire, damaging and igniting everything in the... - ball family - ability from Mitzruti's Perk Pack (owned: 1)
 - [ ] **Healer's Mind** (free slot) - Corpore Sano and Ray of Life gain additional charges - needs Corpore Sano or Ray of Life - ability from Mitzruti's Perk Pack
@@ -73,23 +73,23 @@ GEMs come from Psionics Ex Machina 3.4 (2222545926): each one is a psi amp upgra
 - [ ] **Psionic Bomb** - Open a small Psionic rift that disables the weapons of any units caught in its... - ability from Mitzruti's Perk Pack
 - [ ] **Quagmire** - Distort the ground to immobilize targets in a large area - ability from Mitzruti's Perk Pack
 - [ ] **Ray Of Life** - Extends a ray of psionic light, healing all living things it touches - ability from Mitzruti's Perk Pack
-- [ ] **Restore Life** - Call back an ally fom death's door, healing and allowing them to fight once more - ability from Mitzruti's Perk Pack
+- [x] **Restore Life** - Call back an ally fom death's door, healing and allowing them to fight once more - ability from Mitzruti's Perk Pack
 - [ ] **Searing Lance** - Project a beam of pure fire across the battlefield, damaging and burning every... - lance family - ability from Mitzruti's Perk Pack
-- [ ] **Shining Air** - Buffet the target with a shining gale - single-target hit family - ability from Mitzruti's Perk Pack
-- [ ] **Soul Mania** - Free Psionic attacks on any enemies that enter or attack from within 2 tiles - ability from Perk Pack - A Better Barracks
+- [x] **Shining Air** - Buffet the target with a shining gale - single-target hit family - ability from Mitzruti's Perk Pack
+- [x] **Soul Mania** - Free Psionic attacks on any enemies that enter or attack from within 2 tiles - ability from Perk Pack - A Better Barracks
 - [ ] **Soul Merge** (free slot) - Perform a mind merge with an allied soldier - ability from More Psi Abilities
 - [ ] **Soul Steal** (free slot) - Soulfire transfers half of the damage done back to the Psi Operative as health - needs Soulfire - ability from base game
 - [ ] **Soul Storm** - Summon meteors of psionic energy to deal damage to enemies inside a target... - ability from More Psi Abilities
 - [ ] **Soulfire** - Does guaranteed Psionic damage to an organic enemy - ability from base game
 - [ ] **Stasis** - Completely stuns the target for 1 turn, but renders them immune to any damage... - ability from base game
 - [ ] **Stasis Shield** (free slot) - Stasis can be cast on allies - needs Stasis - ability from base game
-- [ ] **Transmit Prana** - Expend both actions to give an ally an extra action - bonus-action family - ability from Mitzruti's Perk Pack
+- [x] **Transmit Prana** - Expend both actions to give an ally an extra action - bonus-action family - ability from Mitzruti's Perk Pack
 
 ## Tier 3 (12)
 - [ ] **All Creation** - Draw upon the power of nature to attack every visible enemy - ability from Mitzruti's Perk Pack - DLC Extension (owned: 1)
 - [ ] **Ball Lightning** - Launch an electrical sphere that explodes on impact, damaging and shocking... - ball family - ability from Mitzruti's Perk Pack
 - [ ] **Domination** - Permanently mind control an enemy - same as Mind Control (MZ) - ability from base game
-- [ ] **Frigid Whisper** - Send forth a frigid thought, chilling a vulnerable mind - ability from Mitzruti's Perk Pack - DLC Extension
+- [x] **Frigid Whisper** - Send forth a frigid thought, chilling a vulnerable mind - ability from Mitzruti's Perk Pack - DLC Extension
 - [ ] **Lightning Bolt** - Fires an electrical bolt that damages and electroshocks everything in a line - lance family - ability from Mitzruti's Perk Pack
 - [ ] **Mind Control** - Compel an enemy to fight for you - same as Domination (mind control) - ability from Mitzruti's Perk Pack
 - [ ] **Null Lance** - Project a beam of Psionic energy that damages every target it passes through - lance family (Kinetic, Caustic, Searing, Lightning Bolt) - ability from base game
@@ -97,7 +97,7 @@ GEMs come from Psionics Ex Machina 3.4 (2222545926): each one is a psi amp upgra
 - [ ] **Thunderous Roar** - Strike the target with a bolt of lightning - single-target hit family - ability from Mitzruti's Perk Pack
 - [ ] **Void Conduit** - Immobilize a humanoid for multiple actions, and transfer their health to the... - Phantasmal Prison + health drain - ability from Mitzruti's Perk Pack (owned: 2)
 - [ ] **Void Rift** - Generate an explosive field of Psionic energy that damages everything within - ability from base game
-- [ ] **White Flame** - Summon a divine flame to heal units in a small area over time - ability from Mitzruti's Perk Pack
+- [x] **White Flame** - Summon a divine flame to heal units in a small area over time - ability from Mitzruti's Perk Pack
 
 ## Already blocked
 - none

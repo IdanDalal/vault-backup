@@ -17,30 +17,30 @@ Tick = block. Owned = stash + installed on weapons + carried, from save `Operati
 
 ## Melee (Melee Attachments/Upgrades)
 - [ ] **Blade Frame** (basic / advanced / superior) - +Mobility - Melee Attachments (owned: advanced 1)
-- [ ] **Scrambler** (basic / advanced / superior) - harder to detect - Melee Attachments (owned: basic 2, advanced 1, superior 1)
+- [x] **Scrambler** (basic / advanced / superior) - harder to detect - Melee Attachments (owned: basic 2, advanced 1, superior 1)
 - [ ] **Targeting Module** (basic / advanced / superior) - blade pierces armor - Melee Attachments (owned: basic 1, advanced 2)
 - [ ] **Pommel Micro Motor** (basic / advanced / superior) - Bladestorm +damage - Melee Attachments (owned: basic 1, advanced 1)
-- [ ] **Crossguard Taptic Module** (basic / advanced / superior) - +damage vs stunned, dazed, disoriented, bound, frozen, confused - Melee Attachments (owned: advanced 1)
-- [ ] **Pressurized Dispenser** (basic / advanced / superior) - +damage vs bleeding, burning, acid, poisoned - Melee Attachments (owned: basic 1, superior 1)
-- [ ] **Feedback Capacitor** (basic / advanced / superior) - returns damage to shooters in range - superior tier never drops from enemies (mod loot table lists advanced twice) - Melee Attachments (owned: advanced 2)
-- [ ] **Network Tracker** (basic / advanced / superior) - melee kill gives nearby allies +aim this turn - Melee Attachments (owned: basic 1, advanced 1)
+- [x] **Crossguard Taptic Module** (basic / advanced / superior) - +damage vs stunned, dazed, disoriented, bound, frozen, confused - Melee Attachments (owned: advanced 1)
+- [x] **Pressurized Dispenser** (basic / advanced / superior) - +damage vs bleeding, burning, acid, poisoned - Melee Attachments (owned: basic 1, superior 1)
+- [x] **Feedback Capacitor** (basic / advanced / superior) - returns damage to shooters in range - superior tier never drops from enemies (mod loot table lists advanced twice) - Melee Attachments (owned: advanced 2)
+- [x] **Network Tracker** (basic / advanced / superior) - melee kill gives nearby allies +aim this turn - Melee Attachments (owned: basic 1, advanced 1)
 
 ## Shield (Shield Attachments)
 - [ ] **Alloy** (basic / advanced / superior) - chance to deflect projectiles - Shield Attachments (owned: advanced 1)
-- [ ] **Breaching Module** (basic / advanced / superior) - breach walls and cover while moving, breaks concealment - Shield Attachments (owned: advanced 1)
+- [x] **Breaching Module** (basic / advanced / superior) - breach walls and cover while moving, breaks concealment - Shield Attachments (owned: advanced 1)
 - [ ] **Bullseye Module** (basic / advanced / superior) - draws enemy fire: -defense, +shields - Shield Attachments (owned: advanced 1)
 - [ ] **Fold Module** (basic / advanced / superior) - short-range teleport, charges per mission - Shield Attachments (owned: advanced 1)
-- [ ] **KnockRush System** (basic / advanced / superior) - shield bash charge, destroys cover - Shield Attachments (owned: advanced 2)
-- [ ] **Siphon Matrix** (basic / advanced / superior) - shield kills give nearby allies ablative HP - Shield Attachments (owned: superior 1)
+- [x] **KnockRush System** (basic / advanced / superior) - shield bash charge, destroys cover - Shield Attachments (owned: advanced 2)
+- [x] **Siphon Matrix** (basic / advanced / superior) - shield kills give nearby allies ablative HP - Shield Attachments (owned: superior 1)
 
 ## Chemthrower (Immolator + Chemthrower Abilities)
 - [ ] **Wide Angle Nozzle** (basic / advanced / superior) - wider chemthrower cone - Immolator + Chemthrower (owned: basic 3, advanced 1)
 - [ ] **High Velocity Nozzle** (basic / advanced / superior) - longer chemthrower range - Immolator + Chemthrower (owned: basic 2)
 - [ ] **Expanded Fuel Tank** (basic / advanced / superior) - +chemthrower ammo - same as Expanded Magazine, chemthrower only - Immolator + Chemthrower
-- [ ] **Auto-Refueling Tank** (basic / advanced / superior) - auto reloads 1 ammo per turn - near Auto-Loader, chemthrower only - Immolator + Chemthrower (owned: advanced 1)
+- [x] **Auto-Refueling Tank** (basic / advanced / superior) - auto reloads 1 ammo per turn - near Auto-Loader, chemthrower only - Immolator + Chemthrower (owned: advanced 1)
 - [ ] **Fuel Computer** (basic / advanced / superior) - +canister charges - Immolator + Chemthrower
-- [ ] **Outrider Frame** (basic / advanced / superior) - +crit on flanking shots and melee - near Laser Sight (crit) - Immolator + Chemthrower (owned: superior 2)
-- [ ] **Sentinel Frame** (basic / advanced / superior) - +aim on reaction fire - near Hair Trigger (both reaction fire) - Immolator + Chemthrower
+- [x] **Outrider Frame** (basic / advanced / superior) - +crit on flanking shots and melee - near Laser Sight (crit) - Immolator + Chemthrower (owned: superior 2)
+- [x] **Sentinel Frame** (basic / advanced / superior) - +aim on reaction fire - near Hair Trigger (both reaction fire) - Immolator + Chemthrower
 
 ## Requiem Armory (A Requiem For Man)
 - [ ] **Micro Magazine** - less ammo, +mobility - Requiem Armory
