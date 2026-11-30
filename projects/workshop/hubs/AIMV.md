@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: tap the rest of the v6 review page (class to outro, plus the six plates back from your notes); 28 of your round-2 taps are already built"
+next: "Idi: rule A, B or C in projects/AIMV/kit/diag-2026-11-30/pa-diagnosis-2026-11-30.md (jep recommends B: keep the ideas, rebuild the look in the P(Doom) / Simulation's Ending / Run It Again 2.5D grammar)"
 ball: Idi
 cost_min: 0
 value: high
 effort: high
-last: 2026-11-29
-entry: "[[projects/AIMV/kit/v6/handoff-2026-11-29|v6 handoff]]"
+last: 2026-11-30
+entry: "[[projects/AIMV/kit/diag-2026-11-30/pa-diagnosis-2026-11-30|diagnosis 11-30]]"
 telos: "Current Focus 1"
 ---
 
