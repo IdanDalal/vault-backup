@@ -64,7 +64,7 @@ Tick = block. Owned = stash + installed on weapons + carried, from save `Operati
 
 ## SPARK (Iridar's SPARK Arsenal)
 - [ ] **Experimental Magazine** - adds an ammo slot - SPARK Arsenal (owned: 4)
-- [ ] **Speed Loader** - reloads when dashing - near Auto-Loader - SPARK Arsenal (owned: 5)
+- [x] **Speed Loader** - reloads when dashing - near Auto-Loader - SPARK Arsenal (owned: 5)
 
 ## Not in this modlist
 - Gremlin upgrades: none exist. The only gremlin and arc thrower modules (`TLMUpgrade_*`) belong to Tesla Loot Mod, which is not active; Build Random Upgrade only ships their text.
