@@ -7,7 +7,7 @@ pct: 4
 earmark_pct: 0
 earmark_for: ""
 status: active
-shares: 3
+shares: 1
 last_price: 400.0
 conviction: "Lowest core conviction: autonomy upside real, valuation demands it"
 cut_reason: ""

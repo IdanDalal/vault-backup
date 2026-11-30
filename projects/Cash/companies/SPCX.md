@@ -7,7 +7,7 @@ pct: 5
 earmark_pct: 0
 earmark_for: ""
 status: active
-shares: 11
+shares: 6
 last_price: 133.59
 conviction: "Bought below IPO price ($135); space + orbital compute optionality"
 cut_reason: ""

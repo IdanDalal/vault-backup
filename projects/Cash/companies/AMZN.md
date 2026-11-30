@@ -7,7 +7,7 @@ pct: 7
 earmark_pct: 2
 earmark_for: "Anthropic"
 status: active
-shares: 9
+shares: 3
 last_price: 254.12
 conviction: "AWS + Anthropic's largest backer; converts at ~Oct 2026 IPO"
 cut_reason: ""

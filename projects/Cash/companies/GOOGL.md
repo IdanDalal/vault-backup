@@ -7,7 +7,7 @@ pct: 8
 earmark_pct: 2
 earmark_for: "Anthropic"
 status: active
-shares: 8
+shares: 5
 last_price: 274.96
 conviction: "Full-stack (TPUs \u2192 models); Anthropic stakeholder; converts at ~Oct 2026 IPO"
 cut_reason: ""

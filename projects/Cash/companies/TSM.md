@@ -7,7 +7,7 @@ pct: 6
 earmark_pct: 0
 earmark_for: ""
 status: active
-shares: 4
+shares: 2
 last_price: 353.34
 conviction: "Makes ~90% of everything above; the single most load-bearing company"
 cut_reason: ""

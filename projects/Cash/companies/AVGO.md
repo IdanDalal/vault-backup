@@ -7,7 +7,7 @@ pct: 6
 earmark_pct: 0
 earmark_for: ""
 status: active
-shares: 5
+shares: 2
 last_price: 312.34
 conviction: "Custom AI silicon + networking chips \u2014 everyone else's Nvidia"
 cut_reason: ""

@@ -7,7 +7,7 @@ pct: 6
 earmark_pct: 0
 earmark_for: ""
 status: active
-shares: 5
+shares: 1
 last_price: 358.54
 conviction: "Weakest AI story in the core, strongest balance sheet + devices moat"
 cut_reason: ""
