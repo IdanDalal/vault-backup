@@ -1,0 +1,72 @@
+TABLE MeleeUpgradeDropBsc | old groups {} | Frame_Bsc 13->34; drop Sheath_Bsc(12); Rapier_Bsc 13->34; Pommel_Bsc 12->32; drop XGuard_Bsc(13); drop Coating_Bsc(12); drop Reflector_Bsc(13); drop Hilt_Bsc(12)
+TABLE MeleeUpgradeDropAdv | old groups {} | Frame_Adv 13->34; drop Sheath_Adv(12); Rapier_Adv 13->34; Pommel_Adv 12->32; drop XGuard_Adv(13); drop Coating_Adv(12); drop Reflector_Adv(13); drop Hilt_Adv(12)
+TABLE MeleeUpgradeDropSup | old groups {} | Frame_Sup 13->34; drop Sheath_Sup(12); Rapier_Sup 13->34; Pommel_Sup 12->32; drop XGuard_Sup(13); drop Coating_Sup(12); drop Reflector_Adv(13); drop Hilt_Sup(12)
+TABLE ShieldUpgradeDropBsc | old groups {} | DraktenAlloy_Bsc 17->34; DraktenBullseye_Bsc 17->33; drop DraktenBigboom_Bsc(17); DraktenFold_Bsc 17->33; drop DraktenKnock_Bsc(16); drop DraktenSiphon_Bsc(16)
+TABLE ShieldUpgradeDropAdv | old groups {} | DraktenAlloy_Adv 17->34; DraktenBullseye_Adv 17->33; drop DraktenBigboom_Adv(17); DraktenFold_Adv 17->33; drop DraktenKnock_Adv(16); drop DraktenSiphon_Adv(16)
+TABLE ShieldUpgradeDropSup | old groups {} | DraktenAlloy_Sup 17->34; DraktenBullseye_Sup 17->33; drop DraktenBigboom_Sup(17); DraktenFold_Sup 17->33; drop DraktenKnock_Sup(16); drop DraktenSiphon_Sup(16)
+TABLE ChemUpgradeDropBsc | old groups {} | MZWidthNozzle_Bsc 15->26; MZLengthNozzle_Bsc 15->26; MZFuelLine_Bsc 14->24; drop MZFlankCritFrame_Bsc(14); drop MZReactionFireFrame_Bsc(14); drop MZReloadFuel_Bsc(14); MZClipSizeFuel_Bsc 14->24
+TABLE ChemUpgradeDropAdv | old groups {} | MZWidthNozzle_Adv 15->26; MZLengthNozzle_Adv 15->26; MZFuelLine_Adv 14->24; drop MZFlankCritFrame_Adv(14); drop MZReactionFireFrame_Adv(14); drop MZReloadFuel_Adv(14); MZClipSizeFuel_Adv 14->24
+TABLE ChemUpgradeDropSup | old groups {} | MZWidthNozzle_Sup 15->26; MZLengthNozzle_Sup 15->26; MZFuelLine_Sup 14->24; drop MZFlankCritFrame_Sup(14); drop MZReactionFireFrame_Sup(14); drop MZReloadFuel_Sup(14); MZClipSizeFuel_Sup 14->24
+TABLE pexmPCS0 | old groups {} | drop PCSPsi_MZUnshakableWill(5); PCSPsi_Fortress 5->10; PCSPsi_Solace 5->10; drop PCSPsi_Sustain(5); PCSPsi_BS_Unstable 5->10; PCSPsi_BS_PsionicAtrophy 5->10; drop PCSPsi_BS_BattleMeditation(5); drop PCSPsi_BS_MindOverMatter(5); drop PCSPsi_BS_MindThief(5); drop PCSPsi_GrimyReinvigorate(5); PCSPsi_MZRegenerate 5->10; PCSPsi_GrimyWillToSurvive 5->10; drop PCSPsi_ABB_TrialByFire(5); PCSPsi_ABB_Parkour 5->10; drop PCSPsi_F_Concentration(5); PCSPsi_F_Renewal 5->10; drop PCSPsi_F_Steadfast(5); PCSPsi_F_Adrenaline 5->10; drop PCSPsi_TargetDefinition(5); PCSPsi_WallPhasing 5->10
+TABLE pexmGEM1 | old groups {} | drop GEM_MZHellishRebuke(4); GEM_Insanity 4->8; GEM_Schism 4->8; drop GEM_Inspire(4); GEM_IRI_PsiReanimation 4->7; GEM_IRI_PhaseWalk 4->7; GEM_MZBetrayal 4->7; GEM_MZDisable 4->7; drop GEM_MZKineticPush(4); GEM_MZMalaise 4->7; drop GEM_MZMindSoothe(4); drop GEM_MZPanacea(4); drop GEM_MZPsiPanic(4); drop GEM_MZPsiBlind(4); GEM_MZRayzeelSong 4->7; GEM_MZAcidBall 4->7; GEM_MZAcidSpray 4->7; GEM_MZBurningHands 4->7; drop GEM_MZPhantasmalPrison(4); GEM_MZFetidBreath 4->7; GEM_MZStormBreath 4->7; drop GEM_MZPsiSleep(4); GEM_MZPoisonBall 4->7; drop GEM_MZKineticPull(4); drop GEM_MZKineticRescue(4)
+TABLE pexmGEM2 | old groups {} | GEM_MZDelayedBlastFireball 4->6; GEM_SoulSteal 4->6; GEM_Stasis 4->6; GEM_StasisShield 4->6; GEM_SoulFire 4->6; GEM_BS_MCDetonate 4->5; GEM_IRI_Soulmerge 4->5; GEM_IRI_Soulstorm 4->5; GEM_MZKineticLance 4->5; GEM_MZPsiHeal 4->5; GEM_MZRayOfLife 4->5; drop GEM_MZRestoreLife(4); GEM_MZFireball 4->5; drop GEM_IRI_TemplarShield(4); GEM_MZCausticLance 4->5; GEM_MZSearingLance 4->5; drop GEM_MZMassSleep(4); GEM_MZBoulderCrush 4->5; drop GEM_MZEarthHeal(4); GEM_MZFireWhip 4->5; drop GEM_MZEvilGaze(4); drop GEM_MZShiningAir(4); GEM_MZThunderousRoar 4->5; GEM_MZPsiShield 4->5; GEM_F_MindBlast 4->5
+TABLE pexmGEM3 | old groups {} | GEM_MZMachinaPuppeteer 10->12; GEM_Domination 10->11; GEM_NullLance 10->11; GEM_VoidRift 10->11; GEM_IRI_Nullward 10->11; GEM_MZMindControl 10->11; GEM_MZVoidConduit 10->11; drop GEM_MZWhiteFlame(10); GEM_MZMassPanic 10->11; GEM_MZAllCreation 10->11
+REPLACE J\XComGameCore.ini:49 PCSDropsRare | RarePCSSpeed 14->18; RarePCSPerception 14->17; IronSkinPCS 20->25; drop SmartMacrophagesPCS(20); RarePCSPsi 16->20; RarePCSHacking 16->20
+REPLACE J\XComGameCore.ini:50 PCSDropsEpic | EpicPCSSpeed 14->17; EpicPCSPerception 13->16; CombatRushPCS 17->20; drop ImpactFieldsPCS(17); DamageControlPCS 9->11; EpicPCSPsi 13->16; EpicPCSHacking 17->20
+REPLACE J\XComGameCore.ini:75 BlackMarketPCS_01 | RarePCSSpeed 40->40; HyperReactivePupilsPCS 35->53; DepthPerceptionPCS 35->52; drop SmartMacrophagesPCS(35); RarePCSPerception 25->25; RarePCSPsi 25->25
+REPLACE J\XComGameCore.ini:77 BlackMarketPCS_03 | EpicPCSSpeed 60->60; CombatRushPCS 27->36; IronSkinPCS 26->35; drop ImpactFieldsPCS(26); DamageControlPCS 26->34; EpicPCSPerception 30->30; EpicPCSPsi 30->30
+DECK -AddItemsToDecks ImpactFieldsPCS source line 58
+DECK -AddItemsToDecks SmartMacrophagesPCS source line 62
+DECK -AddItemsToDecks Sheath_Sup source line 85
+DECK -AddItemsToDecks Coating_Sup source line 89
+DECK -AddItemsToDecks Reflector_Sup source line 90
+DECK -AddItemsToDecks Hilt_Sup source line 91
+TM RNGupgMEME removes 9 ['Sheath_Sup', 'XGuard_Sup', 'Coating_Sup', 'Reflector_Sup', 'Hilt_Sup', 'DraktenBigboom_Sup', 'DraktenKnock_Sup', 'DraktenSiphon_Sup', 'IRI_SpeedLoader_Upgrade']
+TM PexM PCS deck removes 14 | buildable PCS left 12 ['PCSPsi_Fortress', 'PCSPsi_Solace', 'PCSPsi_WallPhasing', 'PCSPsi_Implacable', 'PCSPsi_SkirmisherReflex', 'PCSPsi_BS_Unstable', 'PCSPsi_BS_PsionicAtrophy', 'PCSPsi_GrimyWillToSurvive', 'PCSPsi_MZRegenerate', 'PCSPsi_ABB_Parkour', 'PCSPsi_F_Renewal', 'PCSPsi_F_Adrenaline']
+TM PexM GEM deck removes 27 | buildable GEMs left 57
+SPARK -ExperimentalMagazineLootEntry source line 109
+SPARK -ExperimentalMagazineLootEntry source line 110
+CHOSEN -CHOSENSPARKRIFLEUpgrades source line 82
+VERIFY SparkArsenal ExperimentalMagazineLootEntry final 2 | jep no-match 0 | jep removals 2 | Speed Loader left: []
+VERIFY ChosenSparkWeapon CHOSENSPARKRIFLEUpgrades final 3 | jep no-match 0 | jep removals 1 | Speed Loader left: []
+VERIFY GameCore: jep events 44 | '-' with no match: 0 []
+VERIFY duplicate table names now: {}
+VERIFY ticked names left in any final loot table: []
+  final PCSDropsRare from jepFixes:jepFixes|verify\XComGameCore.ini:49 group sums {1: 100} entries 5
+  final PCSDropsEpic from jepFixes:jepFixes|verify\XComGameCore.ini:50 group sums {1: 100} entries 6
+  final BlackMarketPCS_01 from jepFixes:jepFixes|verify\XComGameCore.ini:75 group sums {1: 40, 2: 105, 3: 50} entries 5
+  final BlackMarketPCS_03 from jepFixes:jepFixes|verify\XComGameCore.ini:77 group sums {1: 60, 2: 105, 3: 60} entries 6
+  final MeleeUpgradeDropBsc from jepFixes:jepFixes|verify\XComGameCore.ini:85 group sums {1: 100} entries 3
+  final MeleeUpgradeDropAdv from jepFixes:jepFixes|verify\XComGameCore.ini:88 group sums {1: 100} entries 3
+  final MeleeUpgradeDropSup from jepFixes:jepFixes|verify\XComGameCore.ini:91 group sums {1: 100} entries 3
+  final ShieldUpgradeDropBsc from jepFixes:jepFixes|verify\XComGameCore.ini:94 group sums {1: 100} entries 3
+  final ShieldUpgradeDropAdv from jepFixes:jepFixes|verify\XComGameCore.ini:97 group sums {1: 100} entries 3
+  final ShieldUpgradeDropSup from jepFixes:jepFixes|verify\XComGameCore.ini:100 group sums {1: 100} entries 3
+  final ChemUpgradeDropBsc from jepFixes:jepFixes|verify\XComGameCore.ini:103 group sums {1: 100} entries 4
+  final ChemUpgradeDropAdv from jepFixes:jepFixes|verify\XComGameCore.ini:106 group sums {1: 100} entries 4
+  final ChemUpgradeDropSup from jepFixes:jepFixes|verify\XComGameCore.ini:109 group sums {1: 100} entries 4
+  final pexmPCS0 from jepFixes:jepFixes|verify\XComGameCore.ini:132 group sums {1: 100} entries 10
+  final pexmGEM1 from jepFixes:jepFixes|verify\XComGameCore.ini:160 group sums {1: 100} entries 14
+  final pexmGEM2 from jepFixes:jepFixes|verify\XComGameCore.ini:188 group sums {1: 100} entries 19
+  final pexmGEM3 from jepFixes:jepFixes|verify\XComGameCore.ini:201 group sums {1: 100} entries 9
+VERIFY AddItemsToDecks: final 105 | jep no-match 0 | ticked left: []
+VERIFY deck card adds after: {'EpicPCS': 11, 'SuperiorUpgrade': 12, 'SuperiorMeleeUpgrade': 6, 'NonPGGrenade': 11, 'NonPGAmmo': 15, 'NonPGVest': 19, 'NonPGHeavyWeapon': 1, 'NonPGPowerHeavyWeapon': 1, 'Utility': 17, 'Nero_AdventWeapons': 12}
+EXACT GameCore matches 1 | ( TableName = "MeleeUpgradeDropBsc",Loots[0]=(Chance=13,ChanceModPerEx
+EXACT GameCore matches 1 | ( TableName = "MeleeUpgradeDropAdv",Loots[0]=(Chance=13,ChanceModPerEx
+EXACT GameCore matches 1 | ( TableName = "MeleeUpgradeDropSup",Loots[0]=(Chance=13,ChanceModPerEx
+EXACT GameCore matches 1 | ( TableName = "ShieldUpgradeDropBsc",Loots[0]=(Chance=17,ChanceModPerE
+EXACT GameCore matches 1 | ( TableName = "ShieldUpgradeDropAdv",Loots[0]=(Chance=17,ChanceModPerE
+EXACT GameCore matches 1 | ( TableName = "ShieldUpgradeDropSup",Loots[0]=(Chance=17,ChanceModPerE
+EXACT GameCore matches 1 | ( TableName = "ChemUpgradeDropBsc",Loots[0]=(Chance=15,ChanceModPerExi
+EXACT GameCore matches 1 | ( TableName = "ChemUpgradeDropAdv",Loots[0]=(Chance=15,ChanceModPerExi
+EXACT GameCore matches 1 | ( TableName = "ChemUpgradeDropSup",Loots[0]=(Chance=15,ChanceModPerExi
+EXACT GameCore matches 1 | ( TableName = "pexmPCS0", \ 	Loots[0]=(Chance=5,		MinCount=1,	MaxCount
+EXACT GameCore matches 1 | ( TableName = "pexmGEM1", \ 	Loots[0]=(Chance=4,		MinCount=1,	MaxCount
+EXACT GameCore matches 1 | ( TableName = "pexmGEM2", \ 	Loots[0]=(Chance=4,		MinCount=1,	MaxCount
+EXACT GameCore matches 1 | ( TableName = "pexmGEM3", \ 	Loots[0]=(Chance=10,	MinCount=1,	MaxCount
+EXACT Game matches 1 | (ItemName=ImpactFieldsPCS, DeckNames=(EpicPCS))
+EXACT Game matches 1 | (ItemName=SmartMacrophagesPCS, DeckNames=(EpicPCS))
+EXACT Game matches 1 | (ItemName=Sheath_Sup, DeckNames=(SuperiorMeleeUpgrade))
+EXACT Game matches 1 | (ItemName=Coating_Sup, DeckNames=(SuperiorMeleeUpgrade))
+EXACT Game matches 1 | (ItemName=Reflector_Sup, DeckNames=(SuperiorMeleeUpgrade))
+EXACT Game matches 1 | (ItemName=Hilt_Sup, DeckNames=(SuperiorMeleeUpgrade))

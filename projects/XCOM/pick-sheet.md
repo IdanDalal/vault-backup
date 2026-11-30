@@ -5,7 +5,7 @@ author: jep
 ---
 # Pick sheet: Choose My Class (100 offers)
 
-Card = Primary - Secondary - Tertiary. 689 cards left in the game. Every one has all its guaranteed perks working (checked against the in-game weapon rules of every perk) and is the best its primary + secondary can get.
+Card = Primary - Secondary - Tertiary. 690 cards left in the game. Every one has all its guaranteed perks working (checked against the in-game weapon rules of every perk) and is the best its primary + secondary can get.
 
 **The weapon line under each card lies sometimes**: it prints the first weapon each spec lists, which can belong to the other slot. Trust the class, then equip: Alien Hunter (label says boltcaster; it carries sword in the secondary slot); Phoenix (label says chemthrower; its canister rides in the chemthrower's own canister slot, so the secondary slot takes the tertiary's weapon); Raider (label says sword; a combat knife keeps every perk, a sword loses Slash and Dash); Riot (label says shotgun; it carries shield in the secondary slot); SwordMaster (label says sword; it carries shield or sword in the secondary slot); Heavy beside Rocketeer (the squaddie starts with the rocket launcher; swap it for the gauntlet, which keeps every perk of both).
 
@@ -17,15 +17,13 @@ These specs exist on 1 or 2 cards only. If one shows up and the spec is new to y
 - [ ] **Androctonus - Stygian Slayer - Scout**: Stygian Slayer secondary (1 card). Equip sniper rifle + pistol.
 - [ ] **Captain - Buckler - Scout**: Buckler secondary (2 cards). Equip sword + pistol.
 - [ ] **Captain - Buckler - Smoker**: Buckler secondary (2 cards). Equip sword + pistol.
-- [ ] **Fusilier - Swash - Daeva**: Swash secondary (2 cards). Equip pistol + sword.
 - [x] **Impaler - Vengeance 2.0 - Aegis Defender**: Impaler primary (1 card). Equip combat knife + shield.
 - [x] **Infantry - Gripsman - Blaster**: Gripsman secondary (1 card). Equip rifle + claymore.
 - [x] **Ironsights - Demolitioner - Tech Medic**: Tech Medic tertiary (2 cards). Equip sniper rifle + grenade launcher.
 - [x] **Marathonist - Alien Hunter - Assassin**: Marathonist primary (2 cards). Equip shotgun + sword.
 - [x] **Marathonist - Rocketeer - Retaliator**: Marathonist primary (2 cards). Equip shotgun + rocket launcher.
 - [x] **Predator - Recon Officer - Clayman**: Clayman tertiary (1 card). Equip vektor rifle + claymore.
-- [x] **Quartermaster - Corpsman - Sootsman**: Sootsman tertiary (1 card). Equip pistol + autopistol.
-- [ ] **Quartermaster - Swash - Assassin**: Swash secondary (2 cards). Equip pistol + sword.
+- [x] **Quartermaster - Corpsman - Sootsman**: Sootsman tertiary (2 cards). Equip pistol + autopistol.
 - [x] **Samurai - Corsair - Assassin**: Corsair secondary (1 card). Equip sword + sword.
 - [x] **Samurai - Ninja Warrior - Assassin**: Ninja Warrior secondary (1 card). Equip sword + sword.
 - [x] **Scavenger - CPU Expert - Field Surgeon**: Field Surgeon tertiary (1 card). Equip vektor rifle + gremlin.
@@ -76,7 +74,7 @@ These specs exist on 1 or 2 cards only. If one shows up and the spec is new to y
 - [x] Atrax (11)
 - [ ] Ghost Recon (11)
 - [ ] Adversary (12)
-- [x] Quartermaster (14)
+- [x] Quartermaster (15)
 - [x] BattleAngel (15)
 - [x] Paramedic (15)
 - [x] Shadow (15)
@@ -103,7 +101,7 @@ These specs exist on 1 or 2 cards only. If one shows up and the spec is new to y
 - [x] Ninja Warrior (1)
 - [ ] Stygian Slayer (1)
 - [x] Buckler (2)
-- [ ] Swash (2)
+- [ ] Swash (3)
 - [x] LegendaryWarrior (3)
 - [ ] Plunderer (3)
 - [ ] Blademaster (4)
@@ -154,7 +152,7 @@ These specs exist on 1 or 2 cards only. If one shows up and the spec is new to y
 - [x] Clayman (1)
 - [x] Field Surgeon (1)
 - [x] Medic (1)
-- [x] Sootsman (1)
+- [x] Sootsman (2)
 - [x] Tech Medic (2)
 - [x] Architect (3)
 - [x] Maniac (3)
