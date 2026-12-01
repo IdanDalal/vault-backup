@@ -3,12 +3,12 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Run the pre-launch checklist (prelaunch-2026-11-30), load Operation Wobbling Cry, play"
+next: "Pick A/B/C for stat PCS numbers (filters-2026-11-30 section 6), then play"
 ball: Idi
 value: high
 effort: high
 cost_min: 5
-last: 2026-11-30
+last: 2026-12-01
 entry: "[[projects/XCOM/pick-sheet|pick sheet]]"
 telos: "Current Focus 2"
 ---
@@ -19,6 +19,7 @@ XCOM 2 War of the Chosen campaign on the HQ PC. Legend + Beta Strike, save-scumm
 
 - **Done means**: the campaign runs and gets played.
 - **Next**: [[projects/XCOM/prelaunch-2026-11-30|pre-launch checklist]] (6 ticks: AML, red marks, load the Avenger save "Operation Wobbling Cry", Integrated Warfare, autofill). Still open from 11-15: 'AK-47 Type 1' in a rifle soldier's Armory list, yes or no. Drop zone jep can read: `D:\work\screens\XCOM`.
+- **State 12-01**: first session after the 11-30 changes verified: 29 of 34 checks holding from log/profile/save, 0 real failures (2 cosmetic mod defects), 0 AML red marks.
 - **State 11-30 evening**: all of Idi's ticks and R2-R5 applied live, unseen in game: 62 dark events, 12 weapon mods, 20 PCS, 30 gems blocked; CI sitreps from the big deck; shield 1/2/2 and gremlin/sawed-off 0 slots; Swash rescue (deck 690); stat PCS roll the top of their range; Class Roster Panel off GTS; AML: 3 mods off, 0 red marks. jep reads the probes in the next `Launch.log`.
 - **State 11-30**: applied live, unseen in game: ambush risk off, recruit price 0, both ARFM shield sitreps blocked, 6 conflict cards cut (deck 689, weights + pick sheet refreshed), "Repeater Kill!" flyover relabelled (it was Between the Eyes Extended). Dark events hold every ruling (16 draws checked). Probes for all of it print at the next launch. Worktree branch commit 54c7583 (push refused by the permission system; records went in by cp).
 - **State 11-15**: V1, V2 applied; four ARFM dark events switched off; 12 Stygian Slayer cards cut (deck 695). Covert block found holding since the first month end. Unseen in game until the next launch: PCS routes, dark event switches, the 695 deck. Details at the top of the block audit.
