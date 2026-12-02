@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: rule A, B or C in projects/AIMV/kit/diag-2026-11-30/pa-diagnosis-2026-11-30.md (jep recommends B: keep the ideas, rebuild the look in the P(Doom) / Simulation's Ending / Run It Again 2.5D grammar)"
+next: "Idi: pick the v7 signal hue (A cyan-teal, B ultraviolet, C ember amber) in projects/AIMV/kit/v7/frames/hue-pick-2026-12-02.md; jep recommends A"
 ball: Idi
 cost_min: 0
 value: high
 effort: high
-last: 2026-11-30
-entry: "[[projects/AIMV/kit/diag-2026-11-30/pa-diagnosis-2026-11-30|diagnosis 11-30]]"
+last: 2026-12-02
+entry: "[[projects/AIMV/kit/v7/bible-2026-12-02|v7 bible]]"
 telos: "Current Focus 1"
 ---
 
