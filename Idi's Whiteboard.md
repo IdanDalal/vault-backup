@@ -1,5 +1,11 @@
 
 
+https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
+https://huggingface.co/tencent/OmniEVIE-4B
+https://thinkingmachines.ai/news/inkling-2-mini/
+https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah
+
+
 **Primary** (58)
 - [ ] Pistoleer (8)
 - [ ] Shootist (9)
