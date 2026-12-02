@@ -3,7 +3,7 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: pick the v7 signal hue (A cyan-teal, B ultraviolet, C ember amber) in projects/AIMV/kit/v7/frames/hue-pick-2026-12-02.md; jep recommends A"
+next: "Idi: watch v7 S1 once with sound (projects/AIMV/kit/v7/S1/S1-review-2026-12-02.md, 70 s) and reply with timestamps or \"ship S1\"; also open: do the two flat-meets-deep stills read as our grappling hook"
 ball: Idi
 cost_min: 0
 value: high
