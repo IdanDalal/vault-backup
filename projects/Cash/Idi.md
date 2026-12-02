@@ -1,6 +1,6 @@
 ---
 total_usd: 18024.92
-portfolio_value: 15973.11
+portfolio_value: 16343.8
 tags:
   - cash
 ---

@@ -8,7 +8,7 @@ earmark_pct: 0
 earmark_for: ""
 status: active
 shares: 7
-last_price: 152.55
+last_price: 156.67
 conviction: "The recursive core: chips + networking + software"
 cut_reason: ""
 reentry_trigger: ""
