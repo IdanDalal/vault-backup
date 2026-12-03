@@ -1,4 +1,4 @@
-
+Excellent work! Both cyan stills do read as our grappling hook, and visualize some of my favorite ideas in our new style beautifully. S1 is heading in a much better direction than any preview so far. It's kind of a "downgrade" in some parts, though, so here are as many notes as I can
 
 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 https://huggingface.co/tencent/OmniEVIE-4B
