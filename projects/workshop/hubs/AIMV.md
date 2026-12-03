@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: watch v7 S1 once with sound (projects/AIMV/kit/v7/S1/S1-review-2026-12-02.md, 70 s) and reply with timestamps or \"ship S1\"; also open: do the two flat-meets-deep stills read as our grappling hook"
-ball: Idi
+next: "jep: S1 round 2 from Idi's 10 notes (projects/AIMV/kit/v7/handoff-2026-12-03.md), then S2 with the same loop"
+ball: jep
 cost_min: 0
 value: high
 effort: high
-last: 2026-12-02
-entry: "[[projects/AIMV/kit/v7/bible-2026-12-02|v7 bible]]"
+last: 2026-12-03
+entry: "[[projects/AIMV/kit/v7/handoff-2026-12-03|v7 handoff]]"
 telos: "Current Focus 1"
 ---
 
