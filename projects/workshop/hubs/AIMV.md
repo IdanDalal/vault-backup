@@ -3,8 +3,8 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: watch S1 round 3 (70 s, with sound): INK landing 0:19, calculator 0:22, instrumental corridor 0:56; note by exception or say ship S1. Then jep: S2 with the same loop"
-ball: Idi
+next: "jep: build S2 (chorus1, fact, games; 1:09.7-2:18.3) with the S1 loop, then one clip to Idi. Idi batches his S1 fixes with notes on the rest of the film"
+ball: jep
 cost_min: 10
 value: high
 effort: high
