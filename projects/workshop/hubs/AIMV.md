@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: watch S1 round 2 (70 s, with sound) and the note-1 A/B stills; note by exception or say ship S1. Then jep: S2 with the same loop"
+next: "Idi: watch S1 round 3 (70 s, with sound): INK landing 0:19, calculator 0:22, instrumental corridor 0:56; note by exception or say ship S1. Then jep: S2 with the same loop"
 ball: Idi
 cost_min: 10
 value: high
 effort: high
-last: 2026-12-03
-entry: "[[projects/AIMV/kit/v7/S1/S1-r2-review-2026-12-03|S1 round 2 review note]]"
+last: 2026-12-04
+entry: "[[projects/AIMV/kit/v7/S1/S1-r3-review-2026-12-04|S1 round 3 review note]]"
 telos: "Current Focus 1"
 ---
 
