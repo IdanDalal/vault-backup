@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "jep: build S2 (chorus1, fact, games; 1:09.7-2:18.3) with the S1 loop, then one clip to Idi. Idi batches his S1 fixes with notes on the rest of the film"
-ball: jep
+next: "Idi: watch S1+S2 in one run (0:00-2:18.3, with sound) when you batch notes, or say go S3. jep: S3 (chorus2, kitchen, exam) with the S2 lessons built in"
+ball: Idi
 cost_min: 10
 value: high
 effort: high
-last: 2026-12-04
-entry: "[[projects/AIMV/kit/v7/S1/S1-r3-review-2026-12-04|S1 round 3 review note]]"
+last: 2026-12-05
+entry: "[[projects/AIMV/kit/v7/S2/S2-review-2026-12-05|S2 review note]]"
 telos: "Current Focus 1"
 ---
 
