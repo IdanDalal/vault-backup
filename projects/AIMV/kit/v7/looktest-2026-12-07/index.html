@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pay Attention look test 2026-12-07</title>
+<style>
+html,body{margin:0;height:100%}body{display:flex;flex-direction:column;background:#0a0a0c;color:#e8e4da;font:15px/1.4 system-ui,sans-serif}
+#stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+#stage img{max-width:100%;max-height:100%;cursor:pointer}
+#bar{padding:8px 12px;box-sizing:border-box;background:#111114;border-top:1px solid #2a2a30}
+#title{font-weight:600;margin-bottom:6px}
+.row{display:flex;gap:6px;flex-wrap:wrap}
+button{background:#1a1a1f;color:#e8e4da;border:1px solid #33333a;border-radius:6px;padding:7px 11px;font:inherit;cursor:pointer}
+button.on{background:#2EE6D6;color:#0a0a0c;border-color:#2EE6D6;font-weight:600}
+#nav button{min-width:44px}
+@media(max-width:700px){#help{display:none}}#help{font-size:12px;color:#8a8a92;margin-left:auto;align-self:center}
+</style></head><body>
+<div id="stage"><img id="img" alt=""></div>
+<div id="bar"><div id="title"></div>
+<div class="row"><span id="nav"><button id="prev">&larr;</button> <button id="next">&rarr;</button></span><span id="vers" class="row"></span><span id="help">tap picture or keys 1-4: switch version &middot; arrows: moment</span></div></div>
+<script>
+const M=[{k:"trains",t:"Trains: departures board, 1:29.6",v:["A","B3","C"]},
+{k:"trains82",t:"Fact: ticket board, 1:22.4",v:["A","B3","C"]},
+{k:"boss",t:"Games: the boss, 1:54.2",v:["A","B3","C"]},
+{k:"split",t:"Class: split screen, 0:38.3",v:["A","B3","C"]},
+{k:"title71",t:"Chorus: IT'S A QUESTION, 1:11.2",v:["A","B3","C"]},
+{k:"title",t:"Chorus: PAY ATTENTION title, 1:14.95",v:["A","B3","B2","C"]},
+{k:"receipt",t:"Open: receipt, 0:01.2",v:["C","D"]},
+{k:"calculator",t:"Verse: calculator, 0:23.0",v:["C","D"]}];
+const N={"A":"v6 as it was","B3":"v6 in the v7 look (new)","B2":"v6 in the v7 look, teal haze","C":"v7 today","D":"v7 through the shared finish"};
+let m=0,v=0;
+const img=document.getElementById('img');
+const cache={};
+M.forEach(x=>x.v.forEach(k=>{const i=new Image();i.src=x.k+'-'+k+'.jpg';cache[x.k+k]=i}));
+function show(){const x=M[m];v=Math.min(v,x.v.length-1);img.src=x.k+'-'+x.v[v]+'.jpg';
+document.getElementById('title').textContent=(m+1)+'/'+M.length+'  '+x.t+'  |  '+N[x.v[v]];
+const b=document.getElementById('vers');b.innerHTML='';
+x.v.forEach((k,i)=>{const e=document.createElement('button');e.textContent=(i+1)+' '+N[k];if(i===v)e.className='on';e.onclick=()=>{v=i;show()};b.appendChild(e)})}
+img.onclick=()=>{v=(v+1)%M[m].v.length;show()};
+document.getElementById('prev').onclick=()=>{m=(m+M.length-1)%M.length;show()};
+document.getElementById('next').onclick=()=>{m=(m+1)%M.length;show()};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'){m=(m+1)%M.length;show()}else if(e.key==='ArrowLeft'){m=(m+M.length-1)%M.length;show()}else if(/^[1-4]$/.test(e.key)&&+e.key<=M[m].v.length){v=+e.key-1;show()}});
+show();
+</script></body></html>

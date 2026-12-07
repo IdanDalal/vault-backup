@@ -3,8 +3,8 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "jep: look test running (v6 + look7 vs v7, 6 moments); Idi judges by eye next"
-ball: jep
+next: "Idi: judge the look test page (v6 / B3 / v7 per moment) and rule; jep builds S1 class block on his word"
+ball: Idi
 cost_min: 10
 value: high
 effort: high
