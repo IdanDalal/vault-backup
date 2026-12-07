@@ -1,5 +1,5 @@
 ---
-fx_rate_planning: 3.2774
+fx_rate_planning: 3.2846
 tags:
   - cash
 ---
