@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: watch S1+S2 in one run (0:00-2:18.3, with sound) when you batch notes, or say go S3. jep: S3 (chorus2, kitchen, exam) with the S2 lessons built in"
+next: "Idi: rule on the plan (A = v6 foundation + shared finish; step 0 = 6-still look test). jep: look test on his word"
 ball: Idi
 cost_min: 10
 value: high
 effort: high
-last: 2026-12-05
-entry: "[[projects/AIMV/kit/v7/S2/S2-review-2026-12-05|S2 review note]]"
+last: 2026-12-07
+entry: "[[projects/AIMV/kit/v7/plan-S1S2-2026-12-07|S1+S2 plan]]"
 telos: "Current Focus 1"
 ---
 
