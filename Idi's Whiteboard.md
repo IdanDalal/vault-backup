@@ -1,3 +1,5 @@
+I wanna try something different Instead of typing perfect punctuated prompt I'm using speech to text to voice my stream of consciousness notes while watching the video.
+
 
 
 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
