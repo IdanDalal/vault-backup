@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "jep: S1 on v6 (class block N2-N6 by S2a, open N1 by S2b), then joins and drift across S1"
+next: "Idi: watch S1v6 (open + class rebuilt, N1-N7) when you batch notes. jep: rest of S1 (drift in 4 still holds, TRICK cards one track, papyrus label), then S2 on v6"
 ball: jep
 cost_min: 10
 value: high
 effort: high
 last: 2026-12-07
-entry: "[[projects/AIMV/kit/v7/plan-S1S2-2026-12-07|S1+S2 plan]]"
+entry: "[[projects/AIMV/kit/v7/S1v6/S1v6-review-2026-12-07|S1v6 review note]]"
 telos: "Current Focus 1"
 ---
 
