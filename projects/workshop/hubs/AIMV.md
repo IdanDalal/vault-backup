@@ -3,7 +3,7 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: watch S1v6 (open + class rebuilt, N1-N7) when you batch notes. jep: rest of S1 (drift in 4 still holds, TRICK cards one track, papyrus label), then S2 on v6"
+next: "Idi: watch S1v6b (whole S1 on v6) when you batch notes. jep: S2 on v6 (S2a chorus1 title + fact trains, S2b games)"
 ball: jep
 cost_min: 10
 value: high
