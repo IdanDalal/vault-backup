@@ -3,8 +3,8 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: rule on the plan (A = v6 foundation + shared finish; step 0 = 6-still look test). jep: look test on his word"
-ball: Idi
+next: "jep: look test running (v6 + look7 vs v7, 6 moments); Idi judges by eye next"
+ball: jep
 cost_min: 10
 value: high
 effort: high
