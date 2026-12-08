@@ -3,7 +3,7 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: watch S1v6b (whole S1 on v6) when you batch notes. jep: S2 on v6 (S2a chorus1 title + fact trains, S2b games)"
+next: "Idi: watch S1+S2 on v6 (S1-S2v6-2026-12-08) when you batch notes. jep: S3 on v6 (chorus 2, kitchen, exam), then S4"
 ball: jep
 cost_min: 10
 value: high
