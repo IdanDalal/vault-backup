@@ -1,4 +1,13 @@
+https://marvelwatchlist.com
 
+Eyes of Wakanda (Season 1)
+Marvel Zombies
+Wonder Man (Season 1)
+The Punisher: One Last Kill
+
+https://www.lookmovie2.to/shows/play/1695725963-naked-attraction-2016#S1-E1-16836
+https://www.lookmovie2.to/shows/view/32029003-naked-attraction-espaa-2024
+https://www.lookmovie2.to/shows/view/36350784-naked-attraction-cesko-slovensko-2025
 
 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 https://huggingface.co/tencent/OmniEVIE-4B
