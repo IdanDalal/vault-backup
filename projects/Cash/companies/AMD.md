@@ -8,7 +8,7 @@ earmark_pct: 0
 earmark_for: ""
 status: active
 shares: 1
-last_price: 418.96
+last_price: 437.85
 conviction: "The hedge on NVDA's throne"
 cut_reason: ""
 reentry_trigger: ""
