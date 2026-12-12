@@ -9,9 +9,6 @@ https://www.youtube.com/watch?v=RKYdYJUt8Iw
 Bugonia Conversation with Emma Stone, Jesse Plemons, Yorgos Lanthimos, Will Tracy, & Nathan Fielder
 https://www.youtube.com/watch?v=Hf97qhV60a8
 
-Joe Rogan's Fall Is WAY Worse Than You Think
-https://www.youtube.com/watch?v=acrii7NKy0w
-
 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 https://huggingface.co/tencent/OmniEVIE-4B
 https://thinkingmachines.ai/news/inkling-2-mini/
