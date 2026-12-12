@@ -1,19 +1,29 @@
 https://marvelwatchlist.com
 
-Eyes of Wakanda (Season 1)
-Marvel Zombies
-Wonder Man (Season 1)
-The Punisher: One Last Kill
+Claudia & Slopcore; The Death Of Pop Music: (Working As Intended) AI Music
+https://www.youtube.com/watch?v=Zt9oxTrU24M
 
-https://www.lookmovie2.to/shows/play/1695725963-naked-attraction-2016#S1-E1-16836
-https://www.lookmovie2.to/shows/view/32029003-naked-attraction-espaa-2024
-https://www.lookmovie2.to/shows/view/36350784-naked-attraction-cesko-slovensko-2025
+What 682 hours of SIFU does to a man (No Damage)
+https://www.youtube.com/watch?v=RKYdYJUt8Iw
+
+Bugonia Conversation with Emma Stone, Jesse Plemons, Yorgos Lanthimos, Will Tracy, & Nathan Fielder
+https://www.youtube.com/watch?v=Hf97qhV60a8
+
+Joe Rogan's Fall Is WAY Worse Than You Think
+https://www.youtube.com/watch?v=acrii7NKy0w
 
 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 https://huggingface.co/tencent/OmniEVIE-4B
 https://thinkingmachines.ai/news/inkling-2-mini/
 https://github.com/baidu/Unlimited-SVG
 https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah
+
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Connection reset by ::1 port 22
+[process exited with code 255 (0x000000ff)]
+You can now close this terminal with Ctrl+D, or press Enter to restart.
 
 
 **Primary** (58)
