@@ -6,8 +6,6 @@ https://www.youtube.com/watch?v=Zt9oxTrU24M
 What 682 hours of SIFU does to a man (No Damage)
 https://www.youtube.com/watch?v=RKYdYJUt8Iw
 
-Bugonia Conversation with Emma Stone, Jesse Plemons, Yorgos Lanthimos, Will Tracy, & Nathan Fielder
-https://www.youtube.com/watch?v=Hf97qhV60a8
 
 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 https://huggingface.co/tencent/OmniEVIE-4B
