@@ -73,3 +73,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3852863847
 
 REPLACES THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=3243294004
+
+AND THIS
+https://steamcommunity.com/sharedfiles/filedetails/?id=3852864106
+
+REPLACES THIS
+https://steamcommunity.com/sharedfiles/filedetails/?id=1334298434
