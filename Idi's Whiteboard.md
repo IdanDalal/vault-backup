@@ -50,31 +50,26 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3852375493
 
 THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=3852863683
-
 REPLACES THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=1123163799
 
 AND THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=3852863722
-
 REPLACES THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=1793418015
 
 AND THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=3852863809
-
 NEEDS THIS
 [**Gotcha Again Redux**](steam://openurl/https://steamcommunity.com/sharedfiles/filedetails/?id=3002469584) works if you turn its Missclick Protection off: put a ; in front of the XComTacticalController line in its XComEngine.ini.
 
 AND THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=3852863847
-
 REPLACES THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=3243294004
 
 AND THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=3852864106
-
 REPLACES THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=1334298434
 
@@ -83,20 +78,15 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3852864143
 MIGHT REPLACE SOME OVERWATCH MOD
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=3853211494
-
 https://steamcommunity.com/sharedfiles/filedetails/?id=3853211524
-
 https://steamcommunity.com/sharedfiles/filedetails/?id=3853482825
-
 https://steamcommunity.com/sharedfiles/filedetails/?id=3853484153
 
 AND THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=3854034718
-
 REPLACES THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=2133399183
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=3855117878
-
 https://steamcommunity.com/sharedfiles/filedetails/?id=3855454353
 
