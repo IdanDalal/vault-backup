@@ -60,7 +60,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=1793418015
 
 AND THIS
 https://steamcommunity.com/sharedfiles/filedetails/?id=3852863809
-NEEDS THIS
+REQUIRES DOING THIS
 [**Gotcha Again Redux**](steam://openurl/https://steamcommunity.com/sharedfiles/filedetails/?id=3002469584) works if you turn its Missclick Protection off: put a ; in front of the XComTacticalController line in its XComEngine.ini.
 
 AND THIS

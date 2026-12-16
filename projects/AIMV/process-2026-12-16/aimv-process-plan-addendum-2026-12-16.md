@@ -91,6 +91,26 @@ Screenshot of the live page at 18:03, light red by itself because `XCom2.exe` wa
 - **Missing**: plan usage percentages (needs the status-line feed, A13), the limit-stop banner (A12), the janitor on a timer.
 - **First cleanup**: 122.5 GB deleted, 55,890 files, D: 54.1 → 176.7 GB free. Log: `data\janitor\deleted-20261216-174725.jsonl`. Proofs before deleting: all 117 join inputs exist, film p46 decodes end to end, 0 manifest entries outside their class folder.
 
+## 4c. Measured the same evening (19:44 to 20:00, on green)
+
+The research flagged one untested assumption under A1: does the engine render the same frames twice. Measured:
+
+| Test | Result |
+|---|---|
+| Same 2 s (1:40 to 1:42) rendered twice, two render workers (the default) | 119 of 120 frames differ by hash; lowest similarity (SSIM, 1.0 = identical) 0.971 |
+| Same 2 s rendered twice, one worker | **120 of 120 frames bit-identical**; 45.0 s per render against 28.1 s |
+| Lint of scene code for unseeded random | 0 uses |
+| Film p45 against p46, whole film | 15,887 of 17,520 frames identical; every picture change sits between 3:28.0 and 3:39.4, where p46's patch (a 605-frame segment from 3:27.9) went in |
+| Same pair, noise outside the patched segment | 334 frames differ by hash from re-encoding, lowest similarity 0.976 |
+
+What follows:
+
+1. A frame's pixels depend on which of the two workers rendered it. One worker gives a deterministic engine.
+2. The blast-radius gate (A1) works with exact hashes when fix renders use one worker, at 1.6 times the render time. Script: `D:\work\aimv-lab\control-room\tools\blast_radius.py`.
+3. With two workers the gate needs a similarity floor near 0.96, and a floor that low misses small damage (one missing glyph barely moves a whole-frame score). So one worker for fix renders until the cause is found.
+4. Open question, low confidence: worker disagreement may itself cause some of the one-frame faults the old checks kept finding. A worker-dependent blink was seen on 12-07. Card P-07 on the board.
+5. Auto-start of the page: the task is registered but never starts. jep's account has no desktop session, and Windows refused the passwordless background logon for a Standard account. It needs jep's password stored once, by Idi's hand.
+
 ## 5. Plan lines that outside sources support as written
 
 1. Two tries, then simplify or escalate: Cursor reports "Agents occasionally run for far too long"; Carlini (Anthropic) reports that Claude "left alone, will happily spend hours".
