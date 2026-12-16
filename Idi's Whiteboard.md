@@ -3,10 +3,6 @@ https://marvelwatchlist.com
 Claudia & Slopcore; The Death Of Pop Music: (Working As Intended) AI Music
 https://www.youtube.com/watch?v=Zt9oxTrU24M
 
-What 682 hours of SIFU does to a man (No Damage)
-https://www.youtube.com/watch?v=RKYdYJUt8Iw
-
-
 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 https://huggingface.co/tencent/OmniEVIE-4B
 https://thinkingmachines.ai/news/inkling-2-mini/
