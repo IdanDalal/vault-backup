@@ -14,6 +14,8 @@ PROPOSAL. Nothing is built except one static mock page. Answers Idi's prompt of 
 
 The picture is a mock of the control room, drawn from real state. Clickable copy: `projects/AIMV/process-2026-12-16/mock/control-room-mock.html` (the PC light works in it).
 
+> Addendum 1, 12-16: what online research changed, with 3 new rulings: [[aimv-process-plan-addendum-2026-12-16]]. Plan approved by Idi 12-16 with jep's picks on D1 to D7.
+
 ## 0. Verdict
 
 1. Your read is right. Knowledge Cutoff (KC) took 20 days. Pay Attention (PA) stands at 45 days and open.
