@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "jep, new session from the handoff: predicted notes on film p46 (2 critics on the rubric from Idi's past notes, hold-out score, tap page), then the rulings and concerns panel, then pass 1. Idi: open a new session with the handoff line; later tap the predictions"
-ball: jep
-cost_min: 20
+next: "Idi: open http://127.0.0.1:8777/predict, read the score box, tap the 58 cards (keys 1/2/3, j/k), text only for decisions. Then jep: domino 2, the rulings and concerns panel (full quotes, never summaries), then pass 1"
+ball: Idi
+cost_min: 15
 value: high
 effort: high
 last: 2026-12-17
-entry: "[[projects/AIMV/process-2026-12-16/handoff-2026-12-17|handoff 12-17]]"
+entry: "[[projects/AIMV/process-2026-12-16/predict-p46-score-2026-12-17|predict score 12-17]]"
 telos: "Current Focus 1"
 ---
 
@@ -22,6 +22,7 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **State 12-16**: the whole film exists on the v6 foundation with the v7 palette (`D:\work\AIMVs\ours\pa-song\v7\film\PA-v7-film-p46-720p.mp4`, 4:52 with the song, since 12-13) and Idi has not seen it. 12-09 to 12-13 went to a fix loop of 46 films and 59 frame checks with 0 clean checks; the loop is frozen. Idi 12-16: "we MUST change course/direction NOW", with four asks (progress bars, feedback loop, a PC stoplight, garbage collection). Research (KC against PA, fault census, drive inventory, harness) and one plan: return to KC's whole-film pass with caps, a local control room, the PC light, a shelf life per file class. Nothing built except a static mock. [[projects/AIMV/process-2026-12-16/aimv-process-plan-2026-12-16|process plan 12-16]].
 - **State 12-16, evening**: Idi approved the plan with jep's picks on D1 to D7. Done the same day: first cleanup (D: 54.1 to 176.7 GB free, every file logged), control room v1 live at `http://127.0.0.1:8777` (PC light that turns red by itself when XCOM runs, film map, board, agents, tokens, shelf; render and join scripts refuse on yellow and red), and addendum 1 from three online research agents (19 changes adopted, rulings R1 to R3 for Idi). Pass 1 waits on his notes on film p46. [[projects/AIMV/process-2026-12-16/aimv-process-plan-addendum-2026-12-16|addendum 1]].
 - **State 12-17**: Idi watched film p46 whole for the first time: "a mixed bag of highs and lows", "mostly regression and downgrades"; games, train tracks and receipts hold; the pie chart, logos, eight heads and the hand with the lamp look like placeholders; "THE KIDS JUST PASTE" lost the layout he typed. He ordered predicted notes from his past notes before he writes detailed ones, and asked for a rulings and concerns section on the control room. Done 12-17: control room task starts by itself (he stored the password), 1080p film with sound, two record agents building his rubric and the registers of rulings, exact specs, discarded approaches and conflicts, critic brief written. Measured 12-16: two render workers give different pixels, one worker is bit-identical. [[projects/AIMV/process-2026-12-16/handoff-2026-12-17|handoff 12-17]], [[projects/AIMV/process-2026-12-16/idi-words-2026-12-17|his words 12-17]].
+- **State 12-17, afternoon (domino 1)**: two critics predicted his notes on p46 from his past words: 58 cards on the control room page `/predict` with frame, clip with sound and three taps. Hold-out score against his 12-17 words: 1 of 9 clean, 4 partial, 4 in the opposite direction (praised the paste gag, the eight heads, the lantern hand; rejected the games); 1 of 3 rejects on something he called good. The critics catch broken specs (12 of 67) and miss how finished a thing looks. Paste miss traced to a register summary that dropped his word "duplicated". [[projects/AIMV/process-2026-12-16/predict-p46-score-2026-12-17|predict score 12-17]].
 - **v6 review page**: https://claude.ai/artifact/32JTp5qEwKetPxLsk5a7Y4
 - **v6 room**: https://claude.ai/artifact/69Z3XBWDDu5XiHmqruYX1U
 - **Decision page (v4)**: https://claude.ai/artifact/5hyoV9n9kAUw1W65f9j7Bb
