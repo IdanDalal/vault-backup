@@ -1,0 +1,1091 @@
+WorkshopID	Active	ModID	Name	Author	Dependencies
+1122974240	True	robojumperSquadSelect_WotC	WotC: robojumper's Squad Select	robojumper	667104300
+1127491931	True	WotCModEverythingReloaded	WotC Mod Everything Reloaded	Musashi	2569592723
+1129661000	True	DarkXCOMRedux	[WotC] The MOCX Initiative	RealityMachina	1134256495
+1149493976	True	BetterSecondWaveSupport	Better Second Wave Mod Support	-bg-	
+1166873208	True	[WOTC]AllowForLargerSquads	[WOTC] Allow For Larger Squads	Vortex ♀ Pixalation	1134256495
+1517938486	True	zzzWeaponSkinReplacer	[WOTC] WSR Weapon Skin Replacer - Core	Iridar	1134256495
+1529472981	True	SquadSelectAtAnyTime	[WOTC] Open Squad Select at any time	Astral Descend	1134256495
+1709345052	True	zzzWeaponSkinReplacerConfig	[WOTC] WSR Weapon Skin Replacer - Configuration	Iridar	1134256495,1517938486
+1792964849	True	RepurposeAbilities	[WOTC] Repurpose Abilities	Boundir	
+1805997042	True	EnemyReskinnerRedux	[WotC] Enemy Reskinner	Lago	
+1816814581	True	RedefineUnits	[WOTC] Redefine Units	Boundir	
+1978363213	True	MOCXKnightClass	MOCX Class: Zealot	RealityMachina	1129661000
+2133397762	True	AbilityToSlotReassignment	Ability To Slot Reassignment	Musashi	2569592723
+2166295671	True	WOTCCoreCollection	[WOTC] Core Collection Meta Mod	Iridar	
+2363075446	True	WOTCIridarTemplateMaster	[WOTC] Iridar's Template Master - Core	Iridar	1134256495
+2363084976	True	WOTCIridarTemplateMasterConfig	[WOTC] Iridar's Template Master - Configuration	Iridar	1134256495,2363075446
+2428993550	True	AmalgamationClassesWOTC	Amalgamation Classes WOTC	h4ilst0rm	1134256495,1140434643,1335226018,1517938486,1546482849,1561030099,2115077818,2550561145
+2550561145	True	X2WOTCCommunityPromotionScreen	[WOTC] Community Promotion Screen	X2CommunityCore	667104300,1134256495
+2567229533	True	AccurateSituationReport	[WOTC] Accurate Situation Report	WOTCStrategyOverhaul	1134256495
+2567230195	True	InfiltratorsDisguises	[WOTC] Infiltrator's Disguises	WOTCStrategyOverhaul	1134256495
+2567230602	True	PrototypeArmoury	[WOTC] Prototype Armoury	WOTCStrategyOverhaul	1134256495
+2567230730	True	CovertInfiltration	[WOTC] Covert Infiltration	WOTCStrategyOverhaul	667104300,1122974240,1134256495,1149493976,1529472981,2567229533,2567230195,2567230440,2567230602
+2681055768	True	mocxadventarsenal	MOCX as EXALT  1.5	MrCloista	1129661000,1517938486,1858331474,2010827399,2438647615
+2692116416	True	FTBMocxUsePoolClass	[WOTC] MOCX Customizer+	FearTheBunnies	1129661000
+2781621935	True	TacticalStateCleaner	Tactical State Cleaner	RealityMachina	
+2854534998	True	FTBMocxPhantom	MOCX Class: Phantom	FearTheBunnies	1129661000,2363075446,2391815952,2692116416
+2886967900	True	AmalgamationConsoleHelper	[WOTC] Amalgamation Console Helper	XpanD	2428993550
+2978089366	True	WOTC_ShellSwap	[WOTC] Shell Map Swapper	RustyDios	1134256495
+2993787875	True	ColorClassIconsAmalgamationClasses	Color Class Icons: Amalgamation Classes	EvilBob22	2428993550
+3045524072	True	EncounterListCleaner	[WoTC] Encounter List Cleaner	Tedster	
+3088875530	True	StukovsAmalgamationExclusions	Stukovs Amalgamation Exclusions	Stukov81-T.TV	2428993550
+3284612057	True	2024MOCXMecTrooper	[WOTC] MOCX Unit: Mec Troopers	Deadput	1129661000,1134256495,2329989067,2692116416,2876755199
+3309295545	True	LivingSpace	[WOTC] Living Space Redux	RustyDios	1134256495
+3313946064	True	FTBAmalPromoHelper	Amalgamation Promotion Assistant	FearTheBunnies	1467643380,2428993550
+665435869	True	RewardDecksRefresher	Reward Decks Refresher	-bg-	
+667104300	True	ModConfigMenu	[WotC] Mod Config Menu	guby	
+1091135816	True	OneMillionColours	One Million Colours	-bg-	
+1122837889	True	MoreTraits	More Traits	RealityMachina	1134256495
+1123056484	True	ScientistStaffSlotsWotC	Scientist Staff Slots: WotC Edition	RealityMachina	
+1123082397	True	RestoredSITREPs	Restored SITREPs	RealityMachina	1134256495
+1123163799	True	LOSPreviewWOTC	[WOTC] LOS Preview Ability	-bg-	
+1123258145	True	TheAxeMod	WotC TheAxeMod	Musashi	
+1123260291	True	FairLostTargeting	[WOTC] Fair Lost Targeting	NotSoLoneWolf	
+1123865738	True	KatanaMod	WotC Katana Pack Reloaded	Musashi	1134256495
+1124064427	True	Missing_FX_Package_Resource	Missing Packages Fix + Resource	∑3245	
+1124175584	True	WotC_ColorCodedBonds	WotC: Color Coded Bonds	robojumper	
+1124284135	True	MoreNationsandNamesWotC	MoreNationsandNamesWotC	DaggaRoosta	
+1124333578	True	WotCEnhancedAoEPreview	WotC Enhanced AoE Preview	Harwin	
+1124410215	True	InstantAvengerMenus	Instant Avenger Menus - WotC	BlueRaja	
+1124713229	True	AlliesUnknownEvacZoneFix	Custom Soldiers Evac Zone Fix	RealityMachina	
+1124794449	True	CinematicRapidFireW	[WOTC] Cinematic Rapid Fire (and other abilities)	Mr. Nice	
+1124843260	True	FreeReloadAnytimeWOTC	[WOTC] Free Reload Anytime	-bg-	
+1125004715	True	BioticClassRedux	Biotic Class Redux	RealityMachina	2550561145
+1125266610	True	SkirmisherCloak	Skirmisher Cape	Claus	
+1125494196	True	WC_GeoscApps	WC_GeoscApps	Zyxpsilon	
+1125663622	True	Beaver'sCustomStuff-WOTC	Beaver's Custom Stuff - WOTC	Angry Beaver	
+1125698656	True	UpcomingEvents	Upcoming Events [WotC]	Rilne	
+1126071432	True	LW_SMGPack_WotC	Long War SMG Pack - WotC (unofficial)	NStriker	
+1126501968	True	AdventSniper_WoTC	[WoTC]ADVENT Sniper	Farkyrie	
+1126743222	True	ExpandedWotCMissionNames	Expanded Mission Names (WotC)	I_Burner	
+1127014384	True	EmptyWOTCDecoSlotsforXCOMSoldiers	Empty WOTC Deco Slots for XCOM Soldiers (+ Some other empty things)	Mr Kablamm0fish	
+1127217531	True	WOTC_SASPack	[WOTC] MW Armour Pack	Greenman	
+1127856855	True	BetterDoubleAgentsforABA	[WOTC] Better Double Agents for ABA	Yagisan	1126623381
+1128059387	True	WOTC_MoreClothes	[WOTC] More Clothes Options (and other stuffs)	Greenman	
+1128430976	True	[WotC]BetterTacticalZoom	[WotC] Better Tactical Zoom Out	Nashable	
+1129878719	True	AWCCostFixW	[WOTC] Ability Interaction Fixes	Mr. Nice	1134256495
+1131046131	True	SectopodStanceBonusesWOTC	Sectopod Stance Bonuses WOTC	Juravis	
+1131287172	True	FreetheHood-WotC	Free the Hood - WotC	Lex	
+1131405167	True	MoreCitiesWotC	More Cities WotC	RealityMachina	
+1131572938	True	[WOTC]AdventFlashlights	[WOTC] Advent Flashlights	Vortex ♀ Pixalation	1124064427
+1131906393	True	RowBasedScrollSpeedWotc	Fixed scrollbar (row-based scroll speed) - Wotc	Toxic Frog	
+1132838346	True	WOTC_JsleezysRepurposedGear	WOTC_JsleezysRepurposedGear	G-Zeus	
+1132904326	True	MapsbyVozatiChosenEdition	Maps by Vozati [WotC Edition]	Vozati	
+1133287457	True	AdditionalMissionTypesRedux	Additional Mission Types Redux	RealityMachina	
+1133862047	True	WC_qUIck_RCP	WC_qUIck_RCP	Zyxpsilon	694875779
+1133896546	True	RestoredChosenTraits	Restored Chosen Traits	RealityMachina	
+1133948141	True	OneMillionColoursPluginForWOTC	One Million Colours Plugin For WOTC	-bg-	1091135816
+1133948306	True	SPARKWeaponBreakthroughs	DLC Breakthroughs Support	RealityMachina	
+1134087234	True	LandedUFOsFromDay1	Landed UFOs From Day 1 WOTC	Juravis	
+1134266810	True	WotC_VisualizeWillEvents	WotC: Show Will Loss	robojumper	1134256495
+1134598754	True	OneMillionSparkColours	One Million Spark Colours	-bg-	1091135816
+1135111760	True	WotCStealthOverhaul	WotC Stealth Overhaul	Musashi	1134256495
+1135248412	True	WotCCombatKnives	WotC Combat Knives	Musashi	1134256495,1135111760
+1136169275	True	[WOTC]Waterfowl'sMapPack	[WOTC] Waterfowl's Map Pack	WaterFowl	
+1136729138	True	FaceoffAmmoFixWOTC	[WOTC] Faceoff Ammo Fix	-bg-	
+1136937041	True	WC_INFormApps	WC_INFormApps	Zyxpsilon	
+1137361817	True	SoundtrackRestoration	Soundtrack Restoration - WotC + TLE	Krzyzyk	
+1137905049	True	BlindDisorientRemovesDodge	Enhanced Status Penalties WOTC	Juravis	
+1137954330	True	SuperheavyBattlesuits	[WOTC] Superheavy Battlesuits	NotSoLoneWolf	
+1137959834	True	APGrenadesRedxu	AP Grenades Redux	RealityMachina	
+1138610197	True	MoreBreakthroughs	More Breakthroughs	John	
+1139079133	True	WC_LAByrinth	WC_LAByrinth	Zyxpsilon	1136937041
+1139151743	True	CutContentAmmo	[WOTC] Cut Content Ammo	MrShadow	665435869
+1139448360	True	Moreactioncamera	Enhanced action camera	p6kocka	
+1139662455	True	[WOTC]MecLauncherColorFix	[WOTC] Mec Micro Missile Launcher Color Fix	Vortex ♀ Pixalation	
+1139726548	True	AdventDuelist_WoTC	[WoTC]ADVENT Duelist	Farkyrie	
+1140251687	True	PlotGatedChosen	Plot Gated Chosen Missions	RealityMachina	
+1140305914	True	MissingPackagesFix_ParcelsMaps	Missing Packages Fix - Parcels and Maps Edition	∑3245	
+1140434643	True	WOTC_LW2SecondaryWeapons	[WOTC] LW2 Secondary Weapons	shiremct	1134256495
+1143304826	True	WotCRichardsClasses3TreePlusLW	[WotC] Richards Classes (3 Perks per level PLUS LW2 Weapons) [Old, Unsupported]	Richard	1124609091,1140434643
+1144417938	True	WotC_AshlynneAdvWarlock	ADVENT Warlock - WotC	Ashlynne_Lee	
+1144463583	True	WOTC_PointBasedNCE	[WOTC] Point-Based Not Created Equal	shiremct	
+1145436332	True	ModifyContinentBonusWOTC	[WOTC] Modify Continent Bonus	-bg-	
+1149119070	True	SECTION9CUSTOMIZATIONPACK1	[WOTC] SECTION 9: CUSTOMIZATION PACK #1	TeK DeLorean	
+1149340683	True	TurretCoverWOTC	Turrets Are Cover [WOTC]	thegrimsqueaker72	
+1154579172	True	PauseHealWOTC	Pause Scanning [WOTC]	thegrimsqueaker72	
+1154827808	True	WOTCNiceMissionDebriefing	WOTC Nice Mission Debriefing	atamize	
+1160638944	True	WotC_AshlynneFlameViper	Flame Viper - WotC	Ashlynne_Lee	
+1167567103	True	MoreBondmateBenefits	Bondmates With More Benefits	John	
+1168806643	True	WOTCAdventSuppression	[WOTC] ADVENT Suppression (Includes ABA Support)	Wilko	
+1168960334	True	AntiRelayCheese	Anti Relay Cheese [WOTC]	thegrimsqueaker72	
+1169624264	True	ScalingSkulljackChanceWOTC	Scaling Skulljack Chance WOTC	Ginger	
+1169625825	True	MoreSITREPs	More SITREPs	RealityMachina	1134256495
+1172570913	True	S9_MOTOKOPACK	SECTION 9: MOTOKO PACK [WOTC]	TeK DeLorean	
+1176368634	True	BondmatesSpawnFix	Avenger Defense Bondmates Fix	thegrimsqueaker72	
+1177720393	True	WOTCAdventMedic	[WOTC] Advent Medic	Wilko	
+1181681128	True	BeamGrenadeLauncher	Beam Grenade Launcher	InternetExploder	
+1184533147	True	CelatidAlien	[WOTC] Celatid Alien	MrShadow	
+1195570782	True	HeavyWeaponTweaks-WotC	Heavy Weapon Tweaks - WotC	Postmaster	
+1199306212	True	ZombiesFix	Zombie Dismissal Fix - WotC	[OG]CombatMedic02	
+1200679870	True	VindictusMaleHairstyles	Vindictus Male Hairstyles	($S360)Aeronautic ver.2.50668...	
+1211938165	True	WotC_BlackOps3_Uniforms	[WotC] Call of Duty: Black Ops III :: Helmets + Uniforms	∑3245	
+1256370393	True	ZombiesDontCountWOTC	(WOTC) Zombies Don't Count	PZ	
+1276342555	True	OverwatchLockupFix	[WOTC] Less Overwatch Lock Ups!	Mr. Nice	
+1278585557	True	CombatProtocolCamera	(WOTC) Zip Mode Combat Protocol Camera Fix	PZ	
+1278642731	True	AssassinShotgunLines	Chosen Dialogue Tweaks	thegrimsqueaker72	
+1281296244	True	PlayableTitanArmor	[WOTC] Playable Titan Armor	MrShadow	
+1281427768	True	UIModificationWOTC	(WOTC) UI Mod for Defense/Mobility/Psi	PZ	
+1285056268	True	DeviceDoTFix	Device DoT Fix	CaptainRichard	
+1289686596	True	WOTC_CostBasedAbilityColors	[WOTC] Cost-Based Ability Colors	shiremct	1134256495
+1290331416	True	PostProcessStatusEffects	Post Process Status Effects	robojumper	
+1306820727	True	EvacNow	Evac Now	michiakig	
+1311300228	True	LEBLGSitReps	LEB's Lategame Enemies	LeaderEnemyBoss	667104300,1134256495
+1318532978	True	WOTC_LW2_Plating	[WOTC] LW2 Utility Plating	Favid	
+1335226018	True	LongWar2AbilitiesforWotC	[WOTC] LW2 Classes and Perks	Favid	1124609091,1134256495,1140434643
+1336467124	True	StartingTraits	Starting Traits	RealityMachina	1122837889,1134256495
+1351708150	True	EndofMissionQuotes	[WOTC] End of Mission Quotes Fix	User 190	
+1365805339	True	MoreMissionSITREPs	More Mission SITREPs	RealityMachina	
+1368352200	True	DoomRemovalNerf	Sabotage Covert Action Rebalance	RealityMachina	
+1370543410	True	WOTC_SoldierConsoleCommands	[WOTC] Additional Soldier Console Commands	shiremct	
+1371195713	True	WOTC_PurifierGrenadesFix	[WOTC] Purifier Grenades Fix	Hotl3looded	
+1373960922	True	SpectreVanishFix	Spectre Vanish Fix	dotvhs	
+1384631824	True	WOTCNewTargetIcons	[WOTC] New Target Icons	dotvhs	
+1386027774	True	SectoidAbductor	[WOTC] Sectoid Abductor	MrShadow	
+1393922219	True	CriticalSkirmishing	[WOTC] Critical Skirmishing	Udaya	
+1396894338	True	ConsistentElectricalDamage	[WOTC] Electrical Damage Consistency	Udaya	
+1437605946	True	TowerDetectionFixWOTC	Tower Detection Fix [WOTC]	thegrimsqueaker72	
+1437618071	True	DropshipPropagandaVariety	Dropship Propaganda Variety	thegrimsqueaker72	
+1438787370	True	SubSonicGrenade	[WOTC] Subsonic Grenade	MrShadow	665435869
+1440030681	True	HealBomb	Ericpar's HealBomb	Ericpar	
+1440562199	True	MoveEndInterruptFix	[WOTC Only] Move End Interrupt Fix	-bg-	
+1440747908	True	SPARKRepairFix	[WOTC] SPARK Repair Fix	Udaya	
+1448296443	True	WOTC_AccurateCoveringFire	[WOTC] Accurate Covering Fire	shiremct	
+1465736030	True	SkillfulSkirmishing	[WOTC] Skillful Skirmishing	Udaya	
+1467643380	True	WOTC_ChooseMyClass	[WOTC] Choose My Class	shiremct	1134256495
+1469163357	True	IdleSuppression	[WOTC] Idle Suppression	CGNick	1134256495
+1471399748	True	WOTC_Hair_Pack	WOTC Female Hair Pack	Kexx	
+1472606636	True	BerserkerOmega	[WOTC] Berserker Omega	MrShadow	
+1484330761	True	SwapStunAndBurnMelee	[WotC] Swap Stun And Burn Melee	A†rocious	
+1484778143	True	ChosenWeaponryFix	[WOTC] Chosen Weaponry Fix	Udaya	
+1486607466	True	GrappleFix	[WotC] Better Grappling!	Mr. Nice	
+1489472552	True	ArmouryCrit	[WOTC] Better Armory Item Stats	Mr. Nice	
+1492265078	True	WOTCADVENTPistol	[WOTC] Iridar's ADVENT Pistol 2.0	Iridar	1134256495
+1494099360	True	DualWieldedPistols	[WOTC] Dual Wielded Pistols 2.0	Iridar	1134256495,2133399183,2569592723
+1494158555	True	AkimboClass	[WOTC] Iridar's Akimbo Class	Iridar	1134256495,1494099360,2133399183,2550561145,2569592723
+1502740820	True	SniperDefense	[WOTC] Sniper Defense Fix	RedDobe	
+1502891114	True	EUBerserker	[WOTC] EU Berserker	MrShadow	
+1503786591	True	WOTCSystemInfiltration	[WOTC] System Infiltration 2.2	Iridar	
+1510447127	True	WOTC_SpartsSawedSA	[WOTC] Spart's Standalone Sawed-Off Shotgun	Veehementia	
+1511201787	True	WOTC_BattleRiflePack	[WOTC] Uejji's Battle Rifle Pack with Customizable Abilities.	Veehementia	
+1511763111	True	EUPsiArmor	[WotC] EU Psi Armor	ObelixDk	
+1513282047	True	WOTCAutopistolRebalance	[WOTC] Iridar's Autopistol Overhaul	Iridar	1134256495
+1519841231	True	ShadowOpsPerkPack	[WOTC] Shadow Ops Perk Pack	Favid	1124609091,1134256495,1140434643,1335226018
+1526168999	True	SparkFlamethrowers	[WoTC]SPARK Flamethrowers	Claus	
+1527656509	True	AlphaRocketeer	[WOTC] Burner and Rocketeer classes	Alpha115	1140434643,1546482849,1745325917,2550561145
+1531883724	True	CatastrophicVictories	Pyrrhic Victories	RealityMachina	1134256495
+1533060800	True	WOTCOpenWeaponRestrictions	[WOTC] Open Class Weapon Restrictions	Iridar	
+1535023259	True	TLP_UnlockEverything	TLP: Unlocker	robojumper	
+1541079127	True	GlassFix	[WOTC] Helmet Glass Fix Complete Edition	Poo Sparks	
+1549437955	True	ChosenHunterSniper2AP	Chosen Hunter Sniper 2 AP	Juravis	
+1555225877	True	UrbanBodyParts	Modular Urban Clothes - Wotc	Toxic Frog	
+1555799574	True	PlasmaFanFireFix	(WOTC+TLP) Plasma Fan Fire Fix	PZ	
+1557951815	True	Ketaros2DResources	Ketaros 2D Package	Ketaros	
+1561030099	True	MitzrutiPerkPack	Mitzruti's Perk Pack	Mitzruti	1134256495
+1563023889	True	WOTCAlienElitePack	[WOTC] Alien Elite Pack	hectorzx	
+1576958692	True	WOTCJetPacks	[WOTC] Jet Packs	Iridar	1127014384,1134256495
+1584992858	True	WOTC_TLP_Cannon_Vanilla_Anim	[WOTC] Vanilla Cannon Animations For TLP Cannons	Veehementia	1134256495,1517938486
+1586643354	True	WOTC_Female_Clothing_Pack	WOTC Female Clothing Pack	Kexx	
+1586689167	True	CrossTierSPARKCustomization	Cross-Tier SPARK Customization	Nexolate	
+1591475709	True	WOTCRagingBall	[WOTC] Wrecking Ball by Iridar	Iridar	
+1595591864	True	AlienArmorCustomization	[WOTC] Alien Hunters Armor Customization	Iridar	1134256495
+1596673682	True	CiviliansRevamped	[WOTC] Civilians Revamped	MrShadow	
+1610275625	True	WOTC_Tactical_Options	[WOTC] Tactical Options	o_siyeza	
+1616467517	True	TLPMagCannonAnim	[WOTC] Spinning Barrels for TLP Magnetic Cannon	Iridar	
+1619292810	True	ChosenRewardVariety	Chosen Reward Variety	HoneyTheYellowBear	
+1626184587	True	EWMECWeapons	[WOTC] Enemy Within MEC Weapons	Iridar	
+1637404109	True	MapExpansionUPk	Map Expansion UPK	eclipsezr	
+1658110374	True	AdventFieldTraining	[WOTC] Advent Field Training	MrShadow	
+1662114279	True	IridarsPsiOverhaul	[WOTC] More Psi Abilities	Iridar	1134256495
+1684031097	True	WotC_Armory_GripFix_BattleRifles	[WotC] Get A Rifle Grip! - Animation Fix	∑3245	
+1693419391	True	KetarosComboPack	Ketaros Combo Pack 1.0	Ketaros	
+1701209115	True	NewShotgunAnimations	WSR Shotgun Animations	Iridar	1134256495,1517938486
+1707030670	True	IriSoldierGeneration	[WOTC] Clean Soldier Generation	Iridar	1134256495
+1707653796	True	KetarosClassesImproved	Ketaros Classes Improved	Ketaros	1124609091,1546482849
+1711144528	True	CrossbowWoTC	[WoTC]Crossbow- None-Alien Hunter boltcasters	Alterd-Rushnano	
+1716973380	True	NewPromotionStats	[WOTC] Stats on New Promotion Screen	Astral Descend	
+1726550197	True	WOTC_TLP_V_Weapons	[WOTC] TLP Conventional Weapons with Visual Attachments REDUX	Veehementia	1517938486
+1733669574	True	WOTC_Male_Hair_Pack	WOTC Male Hair Pack	Kexx	
+1737532501	True	WepUpgradeFix	[WotC] Weapon Fixes	Mr. Nice	
+1745325917	True	SlagAndMelta	[WOTC] Supercharge and Singe Abilities	Iridar	
+1746871334	True	StrongerTemplarParry	Stronger Templar Parry	-bg-	
+1748331160	True	PhantomEvac	Phantom Evac	RealityMachina	
+1750763930	True	CXSpectreRevamp	[WOTC] Spectre Revamp	MrShadow	1373960922
+1750855914	True	WOTC_TLP_3_Weapons	[WOTC] TLP Plasma Weapons With Visual Attachments REDUX	Veehementia	1517938486
+1755625552	True	CXBerserkerRevamped	[WOTC] Berserker Revamped	MrShadow	
+1757199738	True	PerkPsiCloudTheMindBugFix	Perk Psi Cloud The Mind Bug Fix	MrShadow	
+1757248681	True	MZAmmoMod	Additional Ammo Types	Mitzruti	
+1759644155	True	AdvPriestRevamped	[WOTC] Adv Priest Revamped	MrShadow	
+1762615740	True	ABetterChosen	A Better Chosen	DerBK	
+1769840441	True	FLExtender	[WOTC] FL Extender	Astral Descend	
+1773420239	True	WOTC_CrossbowVektor	[WOTC] - Vektor Crossbows	Xenesthis	
+1774109118	True	JsleezysLostFilesRestored	Jsleezys Lost Files Restored	Deadput	1132838346
+1775963384	True	WOTCRocketLaunchers	[WOTC] Rocket Launchers 2.0	Iridar	1134256495
+1782917748	True	ChooseYourAliens	[WOTC] Choose Your Aliens	Boundir	667104300
+1787366627	True	MGee'sWOTCHighways	MGee's WOTC Highways	Mgee	1140305914
+1789085465	True	AbilityEditor	[WOTC] Ability Editor	Boundir	
+1793418015	True	StillDontWasteMyTime	Still Stop Wasting My Time	Musashi	
+1810184248	True	StunlancerRestorationWotc	[WOTC] M3 Stunlancer Restoration	Deadput	
+1819152057	True	ABAMissions	ABA: Better Missions	DerBK	1126623381
+1829195076	True	CosmoDragoon	[WOTC] Cosmo Dragoon	Iridar	
+1854232612	True	XCOMDominationIcon	(WOTC) Domination Icon	PZ	
+1854949514	True	DynamicEncounterZones	[WOTC] Dynamic Encounter Zones	RedDobe	1134256495
+1856761320	True	ProximityMineProvingGroundsProject	[WOTC] Proximity Mine PG Project	RustyDios	1134256495
+1877861493	True	WotC_Gameplay_GeneModding	[WotC] Gene Mods	∑3245	1134256495
+1891339003	True	MZFrostRounds	Bitterfrost Protocol	Mitzruti	
+1898540490	True	WOTC_TLP_Fudge	[WOTC] [FIXED] Clean TLE Weapons With Tiered Upgrades	Veehementia	1517938486
+1916761361	True	ForceLevelDisplay	[WOTC] Force Level Display	Astral Descend	1134256495
+1917373824	True	ModularAnarchyChildren	[WOTC] Modular Anarchy Children Customizations	SentySent	
+1918448514	True	ImmolatorChemthrower	Immolator + Chemthrower Abilities	Mitzruti	1134256495
+1935171063	True	WOTCRustyUnderlay	[WOTC] Reinforced Underlay Plus	RustyDios	1134256495
+1941763677	True	AHarderWarTheFanatics	A Harder War: The Fanatics	ReshiKillim	1134256495
+1943613600	True	A2X_AnimationSocketsSupplement	Animation and Sockets Supplement [WOTC]	MostlyHarmless	1134256495
+1954014166	True	KBDCerberusGear	[WOTC] Mass Effect: Cerberus Armory	Lord_Poncho57	1416242202,1943567671
+1958853933	True	AdventPurifierRevamp	[WOTC] Advent Purifier Revamp	MrShadow	
+1964389954	True	XylthGTSWotC	Xylth's GTS (WotC)	Canidaeus	
+1969247728	True	DiverseAliensByForceLevelWOTC	Diverse Aliens By Force Level WOTC	h4ilst0rm	1134256495
+1975138210	True	WOTC_Rulers_Pause_Timers	[WOTC] Rulers Pause Timers	RustyDios	1134256495
+1985824422	True	WOTC_Sci_Fi_Body_Suits	WOTC Sci-Fi Body Suits	Kexx	
+1985831295	True	DarkEventStats	[WOTC] More Dark Events: Enemy Stat Boosts	bstar	
+1993868715	True	ABBPerkPack	Perk Pack - A Better Barracks (WOTC)	Kiruka	1557951815,2094355561
+1994897410	True	ResistanceWarriorFix	[WotC] Resistance Warrior Fix	Lago	
+2000279537	True	NoClassReqsForBreakthroughs	No Class Requirements For Breakthroughs	Mitzruti	
+2001236323	True	DarkEventAbilities	[WOTC] More Dark Events: Enemy Abilities	bstar	
+2010492838	True	MassEffectMultiplayerPack	[WOTC]Mass Effect Multiplayer Armour Pack	Cavily	1127014384
+2010827399	True	WOTC_2020TargetIcons	[WOTC] More Target Icons 2024	RustyDios	1134256495
+2042829719	True	WOTC_RustyWeaponUpgradeUI	[WOTC] Improved Weapon Upgrade UI	RustyDios	1134256495
+2043070900	True	WOTCLootPostMover	[WOTC] Loot Post Mover	RustyDios	1134256495
+2058741060	True	WOTC_TLP_V_2_Weapons	[WOTC] TLP Magnetic Weapons With Visual Attachments REDUX	Veehementia	1517938486
+2060073001	True	WOTC_PIstol_Attachments	[WOTC] Visual Attachments for Pistols (Supports Coil, Laser and Primary Secondaries)	Veehementia	1737532501
+2066389408	True	CryoPerkPack	Mitzruti's Perk Pack - DLC Extension	Mitzruti	1134256495,1561030099
+2067720616	True	FixedRocketTargeting	Improved Rocket Targeting	RealityMachina	
+2077547986	True	IdleSuppressionLite	WOTC Idle Suppression LITE	Alex Nares	1469163357
+2082726334	True	GreaterMusicVariety	Greater Music Variety [WOTC]	Alex Nares	1137361817
+2092390254	True	MZVestMod	Additional Vest Types	Mitzruti	
+2098062078	True	NoDropDownListsForControllers	[WotC] No Drop Down Lists With Controller Support	kdm2k6	
+2099127599	True	LessEnemySpacing	Less Enemy Spacing [WOTC]	Alex Nares	
+2101468124	True	BetterLocalizedText	Better Localized Text [WOTC]	Alex Nares	
+2102632326	True	DistributeAttacksAI	AI Distributes Attacks [WOTC]	Alex Nares	
+2115077818	True	BstarsPerkPack	[WOTC] Bstar's Perk Pack	bstar	
+2126402985	True	StopDrivingMeInsaneCodex	[WoTC] Stop Driving Me Insane Codex!	Claus	
+2127166233	True	WOTCMoreSparkWeapons	[WOTC] Iridar's SPARK Arsenal 3.2	Iridar	1134256495,1517938486,1737532501,2363075446
+2127677360	True	WC_qUIck_FLO	WC_qUIck_FLO	Zyxpsilon	656115338,1122974240
+2133399183	True	TruePrimarySecondaries	True Primary Secondaries	Musashi	1134256495,2133397762,2569592723
+2134785102	True	MeleeAttachments	Melee Attachments/Upgrades	Drakten	1127491931,1142234205,1171964288
+2139432337	True	RaidersStrategicSpawning	[WOTC] Raiders and Resistance Strategic Spawning	RedDobe	1134256495
+2146403415	True	InvisibleLimbs	[WOTC] Invisible Body Parts For All (v1.3)	Max	1134256495
+2147819175	True	NoForcedAnarchy	No Forced Anarchy	jeb	
+2158964985	True	WC_qUIck_FLGx	WC_qUIck_FLGx	Zyxpsilon	
+2164176007	True	CutContentPsionicsWOTC	Cut Content Psionics [WOTC]	MrShadow	
+2170324254	True	WOTCPassiveIcons_CC	[WOTC] Passive Icons Core Collection Edition	RustyDios	1134256495
+2172132442	True	RE5_Sheva_BSAA	[WOTC] Resident Evil 5: Sheva Alomar BSAA	NerevarRising97	878158600,1134256495
+2182049731	True	MutonHunter	[WoTC] Muton Hunter	Claus	
+2187978087	True	WotC_Vindictus_FemaleHairstyles_Redux	Vindictus Female Hairstyles Re:DUX [WOTC]	($S360)Aeronautic ver.2.50668...	
+2189770689	True	WOTCRescueDenmother	[WOTC] Rescue Denmother	Iridar	1127014384,1134256495,2363075446
+2209195185	True	AvengerDefenseRedo	[WOTC] Chosen Avenger Defense Revamped	RedDobe	
+2211077969	True	FixedAgile	[WotC] Agile Strength Fix	Lago	
+2222545926	True	PsionicsExMachina	[WOTC] Psionics Ex Machina 3.4	RustyDios	1122974240,1134256495,2792507649
+2224463798	True	WOTC_MorePsiAmps	[WOTC] Psionic Implants	RustyDios	1134256495
+2229896578	True	WOTC_GunRaisedAnim	[WOTC] Gun Raise Animation	Veehementia	
+2234141519	True	WOTC_NoRedUnitScans	[WOTC] Holographic Scanning	RustyDios	1134256495
+2235945732	True	WOTC_RAGEArmorTechFix	[WOTC] R.A.G.E. Armor Tech Fix	Hotl3looded	
+2237137501	True	WOTCClausImmolators	[WOTC] Immolator Overhaul	Iridar	1134256495,1918448514,2363075446
+2254016611	True	ThreeTierClaymores	Three Tier Claymores	Mitzruti	1134256495
+2254206296	True	NelVlesis_Icon_Overrides	[WOTC] Avenger DeJanker	neIVIesis	1134256495
+2258885774	True	MimicBeaconFix	[WotC] Mimic Beacon Overhaul	Lago	
+2261680238	True	SkirmisherReskinner	[WotC] A Better ADVENT: Customisable ADVENT Skirmisher	Lago	1126623381
+2272504370	True	WOTC_FullPadding	[WOTC] Full Padding	Hotl3looded	
+2275898359	True	CIBridge_SparkArsenal	Strategy Overhaul Bridge: Iridar's Spark Arsenal	TeslaRage	2127166233
+2276175904	True	WOTC_StandardisedResourcesBar	[WOTC] Standardised Resources Bar	RustyDios	1134256495
+2280597326	True	WotC_AshlynneBlackIceCodex	Black ICE Codex - WotC	Ashlynne_Lee	
+2282920064	True	WotC_ChosenHeroWeapon	[WoTC]Legacy of Chosen(Chosen Hero Weapon mod)Ver 1.65	Alterd-Rushnano	
+2284170019	True	WOTC_BetterRepeaterFixed	[WOTC] Better Repeater Fixed	Veehementia	
+2285967646	True	WOTCLootIndicator_Extended	[WOTC] Unit Flag Extended	RustyDios	1134256495
+2286276688	True	WOTC_ElementalHeavyThrowers	[WOTC] Heavy Elemental Alchemical Throwers	RustyDios	1134256495
+2286909473	True	WOTC_SuperiorExplosives	[WOTC] Superior Explosives	Hotl3looded	1134256495
+2286920576	True	WOTC_NewSkirmishersDecos	[WOTC] Pistol Friendly Skirmishers Torso Decos	Veehementia	
+2286959197	True	WOTC_GrenadeLaunchersTweaks	[WOTC] Grenade Launchers Tweaks	Hotl3looded	
+2289805710	True	WOTC_SKULLOuchStraightToTheDome	[WOTC] SKULLOuch Straight to the Dome	Hotl3looded	
+2310533632	True	ShieldRework	[WotC] Shield Rework	Lago	1416242202,1517938486
+2310899968	True	WOTC_RustyRecruitScreen	[WOTC] Rustys Recruits Redux	RustyDios	1134256495,2276175904
+2319302917	True	ADVENTNotCreatedEqualWOTC	ADVENT Not Created Equal WOTC	h4ilst0rm	
+2321313430	True	CXNotCreatedEqual	CX Not Created Equal [WOTC]	MrShadow	2319302917
+2323086177	True	JetpackMK0	Jump Jets	Kiruka	1184533147,1576958692
+2329989067	True	MechatronicWarfarePerkPack	Mechatronic Warfare Perk Pack	Kiruka	1134256495
+2336094793	True	Map[Cliffs]	Map [Cliffs]	eclipsezr	1637404109
+2336297976	True	Map[Forest]	Map [Forest]	eclipsezr	1637404109
+2337161588	True	WOTCXSkin	[WOTC] XSkin by Iridar	Iridar	667104300,1134256495
+2341587817	True	ChosenSparkWeapen	Chosen SPARK Arsenal	Alterd-Rushnano	2127166233
+2347283240	True	Map[LostNeighborhood]	Map [Lost Neighborhood]	eclipsezr	1637404109
+2347317251	True	Map[Dam]	Map [Dam]	eclipsezr	1637404109
+2347354900	True	WOTC_ShowTechRewards	[WOTC] Show Tech Rewards	TeslaRage	1134256495
+2353302262	True	WOTC_ShowUnlocks_PexM	[WOTC] Psionics Ex ShowMea	RustyDios	1134256495,2222545926,2347354900
+2360051437	True	WOTC_RustyPsionic	[WOTC] Rusty's Psionic	RustyDios	1134256495,1662114279,2550561145
+2360829219	True	MoreSquadSizeUpgrades	Robo-Squad Size Enhanced	GrudgeBRINGER	667104300,1134256495,1166873208
+2364381878	True	WOTC_LeviathanExpandedSS	[WOTC] Leviathan Extended Squad Size	RustyDios	1122974240,1134256495
+2365326252	True	ScanningProtocolFix	[WotC] Scanning Protocol Fix	Lago	
+2366627481	True	FactionUnderlayDecos	Modular X-Com Hero Suits	MrCloista	
+2368109302	True	WOTC_YAF1_RustyExtension	[WOTC] YAF1 Profile Extension	RustyDios	934236622,1134256495
+2371821987	True	CIMissionVariety	SO Bridge: Additional Mission Types Redux	MrCloista	1133287457,2567230730
+2374241819	True	ChimeraPack1	[WOTC] Chimera Cosmetics #1 (v1.02)	Max	2146403415
+2381344558	True	VIPunderlayShenanigans	All Armour Avenger	MrCloista	
+2387058090	True	WOTC_SoldierConditioning	[WOTC] Soldier Conditioning	TeslaRage	1134256495,1546482849,1561030099,1993868715
+2387956032	True	WOTC_FactionAnchor	[WOTC] Faction Anchor	RustyDios	1134256495
+2392049232	True	FixSquidBug	SQUID BE GONE!	Musashi	1134256495
+2400165661	True	CWCRcannonRedux	"Not-So-Mini"-Guns	MrCloista	
+2405013108	True	WOTC_TacCounters	[WOTC] Tactical UI Kill Counter Redux	RustyDios	1134256495
+2405138536	True	GauntletsforSoldiersAnimPatch	Templar Gauntlets For Soldiers Animation Patch	Mitzruti	
+2415446578	True	WOTCTacticalXP	[WOTC] Soldier Info Redux	RustyDios	1134256495
+2416783124	True	RE6_Ada_SpyOutfit	[WOTC] Resident Evil 6: Ada Wong - Spy Outfit	NerevarRising97	1127014384,1134256495
+2418574299	True	WOTCPeripheryFixes	[WOTC] Periphery Fixes	dotvhs	
+2425682362	True	WOTC_RustyPCSIcons	[WOTC] Coloured PCS Icons	RustyDios	1134256495
+2449319965	True	KineticStrikeModulerework	[WotC]Kinetic Smite Module	Alterd-Rushnano	
+2450561432	True	WOTCAlphaDrone	Alpha's Drones and Robotics pack	Alpha115	
+2457141938	True	ConfigurableMapObjectiveHP	[WotC] Configurable Objective Health	TePª	1134256495
+2463016100	True	BetterHairTriggers	Better Hair Triggers	Cyberdisc	
+2473050694	True	WelcometotheDromeDome	[WotC] The Drome Dome	TePª	1134256495
+2482812108	True	WotC_AshlynneMutonDestroyer	Muton Destroyer - WotC	Ashlynne_Lee	
+2518586673	True	WOTCNoTechGatedHelmets	[WOTC] No Tech Gated Helmets	Eph	1134256495
+2526469048	True	SOBridge_Pathfinders	Strategy Overhaul Bridge: ADVENT Pathfinders	WOTCStrategyOverhaul	1229048071,2567230602
+2526469550	True	SOBridge_VektorCrossbows	Strategy Overhaul Bridge: Vektor Crossbows	WOTCStrategyOverhaul	1773420239,2567230602
+2526470239	True	SOBridge_SMG	Strategy Overhaul Bridge: Long War SMG Pack	WOTCStrategyOverhaul	1126071432,2567230602
+2526470557	True	SOBridge_RocketLaunchers	Strategy Overhaul Bridge: Rocket Launchers	WOTCStrategyOverhaul	1775963384,2567230602
+2540649820	True	WOTC_CI_ResizeHangarStatus	[WOTC] Barracks Status Display	RustyDios	1134256495
+2541687637	True	WOTC_CI_BRIDGE_NODD	Strategy Overhaul Bridge: No Drop Down Lists	RustyDios	1134256495,2098062078,2567230730
+2547271680	True	XCOMFlag	[WOTC] XCOM Flag	Max	
+2548504871	True	CIBridgeCombatKnives	CIBridge: Combat Knives	Crazy_eyed1	1135248412
+2551110222	True	StrategyOverhaulBridgeWOTC_TLP_3_Weapons	Strategy Overhaul Bridge: WOTC_TLP_3_Weapons	Crazy_eyed1	1726550197,1750855914,2058741060,2567230602,2567230730
+2556670777	True	AlertLevelVarietyWOTC	Mission Difficulty Variety WOTC	h4ilst0rm	
+2567030789	True	WOTC_COD_FemaleOperatorsI_Outfits	[WOTC] Call of Duty: Modern Warfare Female Operators Outfit Pack I	NerevarRising97	1127014384,1134256495
+2569592723	True	WOTCMusashiModFixes	[WOTC] Musashi's Mods Fixes	Iridar	1134256495
+2571444584	True	ClausAssaultTroopers	[WOTC] Assault Trooper Cosmetics	Max	2146403415
+2571542218	True	ABAMissionBridge	SO Bridge: ABA Missions	Dies Irae	1819152057,2567230730
+2572176895	True	WOTC_SilentGrenadeThrows	[WOTC] Silent Throwing	RustyDios	1134256495
+2572862206	True	SOBridge_Warlock	Strategy Overhaul Bridge: ADVENT Warlock	TeslaRage	1144417938,2567230602
+2572863092	True	SOBridge_KineticSmiteModule	Strategy Overhaul Bridge: Kinetic Smite Module	TeslaRage	2449319965,2567230602
+2572863597	True	SOBridge_KatanaPack	Strategy Overhaul Bridge: Katana Pack	TeslaRage	1123865738,2567230602
+2576755241	True	WOTC_StunLancerRestore	[WOTC] M1 and M2 Stun Lancer Restoration	Veehementia	1810184248
+2577030999	True	SkirmCloaks	[WOTC] Skirmisher Cloaks Reloaded (v1.02)	Max	2146403415
+2577044015	True	WOTC_COD_MaleOperatorsI_Outfits	[WOTC] Call of Duty: Modern Warfare Male Operators Outfit Pack I	NerevarRising97	1127014384,1134256495
+2579687762	True	addcompundtoci	Strategy Overhaul : Maximum Security 2.3	MrCloista	2567230730
+2587474669	True	WOTC_CX_Sectoid_RustySkins	[WOTC] Some Other Skins	RustyDios	1134256495,1805997042
+2590935864	True	CryoTrooper2021	[WOTC] Advent Cryo Priest visual replacer.	Deadput	1805997042,2363075446
+2593841424	True	StategyOverhaulBridgeWOTCTheAxeMod	Strategy Overhaul Bridge: WOTC The Axe Mod	Crazy_eyed1	1123258145,2567230602
+2603549222	True	WOTC_COD_FemaleOperatorsII_Outfits	[WOTC] Call of Duty: Modern Warfare Female Operators Outfit Pack II	NerevarRising97	1127014384,1134256495
+2608001830	True	WOTC_COD_MaleOperatorsII_Outfits	[WOTC] Call of Duty: Modern Warfare Male Operators Outfit Pack II	NerevarRising97	1127014384,1134256495
+2608952868	True	CIBridge_RestoredSitreps	[SOCI] Bridge: Restored Sitreps	MrCloista	1123082397,2567230730
+2608960168	True	CIBridgeMoreSitreps	[SOCI] Bridge: More Sitreps	MrCloista	1169625825,2567230730
+2608963616	True	PexMforTemplar	GEM Implanted Gauntlets : A Psionics Ex Machina 3.x Plugin	MrCloista	2222545926
+2616784823	True	CasterGauntletsV2	Templar Mage and Revised Caster Gauntlets	Kelvae	1373823499,1561030099,2550561145
+2618451179	True	WOTC_BTE_Extended	[WOTC] Between The Eyes Extended	RustyDios	1134256495
+2622175490	True	DisguisesInvisParts	Clean Full Body Armours	MrCloista	1134256495
+2625794738	True	WOTC_COD_RussianOperators_Outfits	[WOTC] Call of Duty: Modern Warfare Russian Operators Outfit Pack	NerevarRising97	1127014384,1134256495
+2638942556	True	[WOTC]EclipsezrParcels	[WOTC] Eclipsezr Parcels	eclipsezr	1637404109
+2642781974	True	ExtractKnowledgeBuff	[WotC] Extract Knowledge Buff	Lago	
+2648230104	True	SacrificeTargetingFix	Sacrifice Targeting Fix	h4ilst0rm	
+2650568516	True	WOTC_COD_MaleOperatorsIII_Outfits	[WOTC] Call of Duty: Modern Warfare Male Operators Outfit Pack III	NerevarRising97	1127014384,1134256495
+2664422411	True	WOTCIridarAppearanceManager	[WOTC] Iridar's Appearance Manager	Iridar	1134256495
+2688627224	True	WOTC_FCP_2	WOTC Female Clothing Pack 2.0	Kexx	
+2696763989	True	2022DPReskinMod	Deadput's Alien Reskinner 2022	Deadput	1517938486,1805997042,2363075446,2438647615
+2697681615	True	X1StyleArmorTints	[WotC] Enemy Unknown Style Armor Tints	Lago	
+2697761263	True	TrackingShotReversal	[WotC] Don't Move A Muscle	Lago	
+2698817802	True	StenchfuryArmor	[WOTC] Stenchfury Armors 2022	Max	
+2700125342	True	CapnCrunchAccessories	[WOTC] Capnbubs Accessories Redux	Max	
+2703142766	True	FTBPointOfInterestRecycler	[WOTC] Points of Interest Recycler	FearTheBunnies	
+2707405689	True	ResiLeonMafia	[WOTC] RE4 Leon Mafia Outfit	Max	2146403415
+2709644312	True	FTBLostLureIcon	[WOTC] Lost Lure Status Icon	FearTheBunnies	1134256495
+2724738740	True	WOTC_FixedSniperHotkeys	[WOTC] Fixed Sniper Hotkeys	Veehementia	
+2726953893	True	TheEthereals	A Harder War: The Ethereal Restoration	ReshiKillim	1134256495,2534737016
+2727283555	True	CodMobilePack1	Cod Mobile Pack 1	Asthye	
+2728408174	True	StukovWarGeneMods	[WOTC] Stukov's War Gene Mods	FearTheBunnies	1877861493,2133397762,2363075446,3203827266
+2734692793	True	BioticClassBridgeMod	Strategy Overhaul Bridge: Biotic Class Redux	RealityMachina	1125004715,2567230602
+2736399137	True	WOTC_ISA_ShellCharges	[WOTC] Spark Arsenal Plugin: Shell Charges	RustyDios	1134256495,2127166233
+2741850243	True	WOTC_COD_MaleOperatorsIV_Outfits	[WOTC] Call of Duty: Modern Warfare Male Operators Outfit Pack IV	NerevarRising97	1127014384,1134256495
+2741927336	True	StealSpark	[SOCI] Chain: Spark Heist	TeslaRage	2567230730
+2743416893	True	FTBSpectralZombieWarning	[WOTC] Spectral Zombie Warning Signs	FearTheBunnies	
+2744549315	True	ActivityChainUnlockRegion	[CI] New Activity Chain: Contact New Resistance Cell	RealityMachina	2567230730
+2752150336	True	WOTC_AWC_NODD	[WOTC] No Drop Down Lists: Remove Traits	RustyDios	1134256495,2098062078
+2755036257	True	WOTC_GENE_NODD	[WOTC] No Drop Down Lists: Gene Mods	RustyDios	1134256495,1877861493,2098062078
+2755570022	True	GatlingMec	[WoTC] ADVENT Military Assault MEC	Claus	
+2758095231	True	AlertLevelVarietyCI	Activity Difficulty Variety CI	h4ilst0rm	2567230730
+2761660432	True	[WOTC]Stukov'sWarEnhancedEnemies-LostandMore	[WOTC] Stukov's War Enhanced Enemies: Lost	Stukov81-T.TV	1517938486
+2766831269	True	EtherealAutopsy	The Ethereal Restoration: Extended	ReshiKillim	1134256495,2726953893
+2774467994	True	EWMecWeaponsFixandCIBridge	EW Mec Weapons Adjustment and Strategy Overhaul Bridge	RealityMachina	1134256495,1626184587
+2776206724	True	WOTC_XCOM_FemaleOperators_Outfits_P1	[WOTC] XCOM 2: Female Operators Outfit Pack	NerevarRising97	1127014384,1134256495
+2785128698	True	XpanDsAbilitiesAndAssets	[WOTC] XpanD's Abilities And Assets	XpanD	1134256495,1557951815
+2786545202	True	AmalgamationAlienHunter	Amalgamation: Alien Hunter	Stukov81-T.TV	1122837889,2066389408,2428993550,2810988571,2861829517,2977800454,3088875530
+2786873231	True	AmalgamationBrigandSpec	Amalgamation: Brigand Spec	Stukov81-T.TV	1519841231,2428993550,2810988571,3088875530
+2787431955	True	AmalgamationBioticSpec	Amalgamation: Biotic Spec	Stukov81-T.TV	1125004715,2363075446,2428993550,2810988571,3088875530
+2792507649	True	WOTC_FacOverlaySlotIndexFix	[WOTC] Facility Overlay Slot Index Fix	RustyDios	1134256495
+2795578857	True	ARFMDarkEvents	A Requiem For Man: Gameplay Mutators	ReshiKillim	1134256495
+2797492518	True	TargetDefinitionForYourTurn	[WOTC] Visibility Memory (QoL)	davidtriune	
+2797958446	True	ZelfanasAssortedFixes	[WOTC] Zelfana's Assorted Fixes	Zelfana	1134256495
+2798084598	True	ZelfanasAssortedFixesConfig	[WOTC] Zelfana's Assorted Fixes Config	Zelfana	1517938486,2363075446,2797958446,3314878803
+2798541285	True	SoundCuePatchWOTC	[WOTC] Voice Patcher	Aquilio	1134256495
+2799128569	True	CodMobilePack2	Cod Mobile Pack 2	Asthye	
+2803596986	True	BetterFortressMusic	[WOTC] Epic Leviathan Music	Astral Descend	1134256495
+2804588482	True	WOTC_COD_MixedOperatorsI_Outfits	[WOTC] Call of Duty: Modern Warfare Mixed Operators Outfit Pack I	NerevarRising97	1127014384,1134256495
+2805662352	True	AutoHighlightDestructibles	[WOTC] Auto Highlight Explosive Props	davidtriune	
+2806229070	True	LowerDefforImmobilized	[WOTC] Aim Assist Vs Immobilized	davidtriune	667104300
+2806396128	True	FortressNarrativeRestoration	[WOTC] Leviathan Narrative Restoration	Astral Descend	
+2807248548	True	WOTC_COD_MaleOperatorsV_Outfits	[WOTC] Call of Duty: Modern Warfare Male Operators Outfit Pack V	NerevarRising97	1127014384,1134256495
+2808000514	True	AmalgamationCryologistClass	Amalgamation: Frostmancer Class	Stukov81-T.TV	1891339003,2066389408,2428993550,2728208078,2810988571,3088875530
+2808056645	True	AmalgamationReconOfficer	Amalgamation: Recon Officer	Stukov81-T.TV	1519841231,2428993550,2810988571,3088875530
+2808106005	True	AmalgamationDragoon	Amalgamation: Dragoon	Stukov81-T.TV	1519841231,2428993550,2810988571,3088875530
+2808150304	True	AmalgamationButterfly	Amalgamation: Butterfly	Stukov81-T.TV	1789085465,2133397762,2428993550,2810988571,3088875530
+2808399713	True	AmalgamationRogue	Amalgamation: Rogue	Stukov81-T.TV	2428993550,2810988571,3088875530
+2810534574	True	AmalgamationFusilierandRavager	Amalgamation: Fusilier and Ravager	Stukov81-T.TV	2066389408,2133399183,2428993550,2810988571,3088875530
+2810861938	True	WOTC_CombiWSLAB	[WOTC] Combined Workshop and Laboratory	RustyDios	1134256495,2792507649
+2810988571	True	StukovsWarStukovsAssets	Stukovs War: Stukovs Class Icons	Stukov81-T.TV	
+2811106895	True	Map[AlienBase]	Map [Alien Base]	eclipsezr	1637404109
+2811243277	True	AmalgamationPathfinder	Amalgamation: Pathfinder	Stukov81-T.TV	1182728750,1229048071,1517938486,1519841231,2428993550,2810988571,3088875530
+2811335882	True	AmalgamationAgent	Amalgamation: Agent	Stukov81-T.TV	1519841231,1993868715,2428993550,2810988571,3088875530
+2811754438	True	AmalgamationArchitect	Amalgamation: Architect	Stukov81-T.TV	1191669118,2428993550,2810988571,3088875530
+2814091453	True	variableforceincrease	Variable Force Level Increase	MrCloista	
+2815798934	True	ADVENTDroids	ADVENT Droid Troopers	Mitzruti	
+2816371979	True	AmalgamationSurvivalist2.0	Amalgamation: Survivalist 2.0	Stukov81-T.TV	1519841231,2428993550,2810988571,3088875530
+2816840125	True	AmalgamationHarbingerGunnerSpec	Amalgamation: Harbinger Gunner Spec	Stukov81-T.TV	2066389408,2428993550,2810988571,3088875530
+2818414864	True	WOTC_CI_BRIDGE_BGL	Strategy Overhaul Bridge: Beam Grenade Launchers	RustyDios	1134256495,1181681128,2567230602,2567230730
+2820447189	True	SkirmisherAbilitiesForSoldiers	Skirmisher Abilities For Soldiers Animation Patch	Mitzruti	
+2822000448	True	Map[OvergrownCity]	Map [Overgrown City]	eclipsezr	1637404109
+2822709966	True	Map[Biomes]	Map [Biomes]	eclipsezr	1637404109
+2822985069	True	LW2CAPSoulStealFix	LW2 C&P Soul Steal Animation Fix	Mr Danger Dude	1335226018
+2823200756	True	ConfigurablePosthumousRisks	[WOTC] Configurable Posthumous Chosen Covert Action Risks	lordabizi	
+2823862548	True	FTBDarkEventManager	[WOTC] Dark Event Manager	FearTheBunnies	
+2825605304	True	WOTC_COD_MaleOperatorsVI_Outfits	[WOTC] Call of Duty: Modern Warfare Male Operators Outfit Pack VI	NerevarRising97	1134256495
+2829084060	True	AWCExpander	AWC Expander	Mitzruti	
+2830669371	True	HiddenPotential	Hidden Potential	Mitzruti	
+2830998888	True	RewardDeckBuilder	Reward Deck Builder	Mitzruti	
+2832773856	True	WOTC_DSL_Rusty	[WOTC] Detailed Soldier Lists Redux	RustyDios	1134256495
+2833434721	True	PsionicGrenadeWotc	(WotC) Psionic Grenade	elbe	
+2833581072	True	WOTCIridarPerkPack	[WOTC] Iridar's Perk Pack	Iridar	1134256495,2363075446
+2833889867	True	MorePOITypes	Let There Be POIs	Mitzruti	2830998888
+2834554740	True	BMShowUpgrades	[WOTC] Black Market Expanded Information	TeslaRage	
+2834929289	True	ZoomierZombieAnimations	Zoomier Zombie Animations	Mitzruti	
+2836905917	True	AmalgamationRocketeerSpecialization	Amalgamation: Rocketeer Secondary Specialization	XpanD	1527656509,1775963384,2428993550
+2836947849	True	AmalgamationMaverickSpecialization	Amalgamation: Maverick Primary Specialization	XpanD	1557951815,1993868715,2428993550
+2837052577	True	AmalgamationPhoenixSpecialization	Amalgamation: Phoenix Secondary Specialization	XpanD	1557951815,1918448514,1993868715,2428993550
+2837085224	True	AmalgamationDesolatorSpecialization	Amalgamation: Desolator Primary Specialization	XpanD	1557951815,1891339003,1918448514,2066389408,2428993550,3315142674
+2839238673	True	WOTC_LifetimeStats_Redux	[WOTC] LifeTime Stats Redux	RustyDios	1134256495
+2847584316	True	WOTCAutoSaveOnLaunchMission	[WOTC] Mission Launch Auto Save	Iridar	
+2847640303	True	VisCondForRapidFire	Visibility Condition Bandaid For Rapid Fire And Friends	Mitzruti	
+2854261709	True	TeslaMecRuler	[WOTC] SPARK Ruler	TeslaRage	1134256495
+2856167395	True	BO1_FP_Pack	[WOTC] 'Call of Duty: Black Ops' Face Paint Pack	The Unslain Dragon	
+2857715600	True	WOTC_DSL_Rusty_Sort	[WOTC] DSL Redux Sort Options Plugin	RustyDios	1134256495,2832773856
+2861366450	True	AmalgamationSpecDreadnought	Amalgamation Spec: Dreadnought	Stukov81-T.TV	2133397762,2428993550,2810988571,3088875530
+2861468985	True	FTBAdventNotCreatedEqualCommunityEdition	[WOTC] Advent Not Created Equal: Community Edition	FearTheBunnies	2319302917,2321313430,2937089811
+2862950219	True	AmalgamationSpecPyrotechnician	Amalgamation Spec: The Firebug	Stukov81-T.TV	1140434643,2428993550,2810988571,3088875530
+2863161120	True	WOTC_AAR_Expanded	[WOTC] After Action Report Extended	RustyDios	1134256495
+2864298891	True	AmalgamationSpecsRichardsClasses	Amalgamation Pack: Richards Classes	Stukov81-T.TV	1143304826,2133397762,2428993550,3088875530
+2864744004	True	WOTC_GunfireSuppressorFix	[WOTC] Muzzle Flash Repeater Fix	Veehementia	1134256495
+2868237788	True	ZelfCustomItemNameFormats	[WOTC] Custom Item Name Formats	Zelfana	1134256495
+2871332183	True	Barretremake	[FF7R] Barret Outfit	Asthye	2146403415
+2871524968	True	WOTC_CompactPerksInArmory	[WOTC] Compact Perks For Armory	RustyDios	1134256495
+2875407898	True	WOTC_StatsOnSolCon	[WOTC] Stats On Soldier Conditioning	RustyDios	1134256495,1716973380,2387058090
+2876755199	True	BigThingsDontGetHugs	Big Things Don't Get Hugs	Kiruka	1517938486,1557951815
+2878818143	True	DudeWheresMyLoot	[WOTC] Dude, Where's My Loot?	Zelfana	1134256495
+2884296788	True	MoreTraitsBridge	More Traits Enhancements and Bridge	EvilBob22	1122837889
+2889808819	True	AmalgamationSalamanderSpecialization	Amalgamation: Salamander Primary Specialization	XpanD	1557951815,1918448514,1993868715,2428993550,2785128698
+2890181922	True	AmalgamationBurnerSpecialization	Amalgamation: Burner Secondary Specialization	XpanD	1527656509,2428993550
+2893087536	True	SurplusClassIconsPack	Surplus Class Icons Pack	Tzarnal - MoonWolf	
+2893388160	True	MW2Juggerfuck	[WOTC] MW2 Juggernaut Armor	The Unslain Dragon	
+2895282660	True	WSR_NewShotgunAnimation_Addon	[WOTC] WSR Shotgun Animation : Addon	TRNEEDANAME	1134256495,1517938486,1701209115
+2902169860	True	AmalgamationAdversarySpecialization	Amalgamation: Adversary Primary Specialization	XpanD	1519841231,1557951815,2428993550,2785128698
+2902795486	True	EtherealWaterworld	A Harder War: Waterworld Ethereals	ReshiKillim	2726953893
+2904809584	True	AmalgamationLiquidatorSpecialization	Amalgamation: Liquidator Tertiary Specialization	XpanD	1519841231,1557951815,2428993550
+2909800833	True	AmalgamationSaviorSpecialization	Amalgamation: Savior Primary Specialization	XpanD	1557951815,2428993550
+2909901677	True	ARFMExpandedChosenStrongholds	A Requiem For Man: Strongholds Standalone	ReshiKillim	
+2910287191	True	AmalgamationTechMedicSpecialization	Amalgamation: Tech Medic Tertiary Specialization	XpanD	1440030681,1519841231,1557951815,2428993550,2797958446,2798084598
+2913180727	True	MandarbsMapsFixedTowers	[WOTC] Doctor Mandarbs Map-Pack - Fixed Network Towers	BlackDog	
+2924342363	True	WOTC_EnemyPreview_Extended	[WOTC] Enemy Preview - Extended	shiremct	
+2930707786	True	AmalgamationPistoleerSpecialization	Amalgamation: Pistoleer Primary Specialization	XpanD	1494099360,1519841231,1533060800,1557951815,2428993550
+2934737087	True	WotC_CFHD_FemaleCosmetics	(CFHD) CROSSFIRE HD – Female Cosmetic Pack [WOTC]	($S360)Aeronautic ver.2.50668...	1127014384
+2936264852	True	ClausCompendium	[WOTC] Claus Hero Cosmetics Compendium (v1.1)	Max	2146403415
+2936550132	True	rustycloistaperks	Modpocalypse Perk Pack	MrCloista	
+2937089811	True	ReshiANCE	Reshi's Aliens Not Created Equal	ReshiKillim	2319302917
+2938304523	True	WOTC_COD_MaleOperatorsVII_Outfits2	[WOTC] Call of Duty: Modern Warfare Male Operators Outfit Pack VII	NerevarRising97	1127014384,1134256495
+2940237314	True	WOTC_ImprovedFeedback	[WOTC] Improved Feedback	RustyDios	1134256495
+2943434088	True	EverVigilantBugfixesConfigAddOn	Pre-Scamper Ability Stopper	Kiruka	
+2946054775	True	RepeatableTechCount	[WOTC] Show Repeatable Tech Count	lordabizi	
+2949727110	True	Legendsgeist	[XCOM Legends] Geist Outfit	Asthye	2146403415
+2961920615	True	Mgsvmiller	[MGSV] Kazuhira Miller Outfit	Asthye	2146403415
+2961946771	True	FTB_SMG_Pack	[WOTC] SMG Bar-B-Gone	FearTheBunnies	1126071432
+2962703655	True	Unique-ishVektorCrossbow	Unique-ish Vektor Crossbow	Stukov81-T.TV	1517938486,1773420239
+2965980985	True	EPI_Redux	[WOTC] Extended Personnel Info Redux	RustyDios	1134256495
+2969648947	True	WOTCResizeArmor	[WOTC] Iridar's Resizable Armor	Iridar	
+2971495164	True	ZelfExtraDamagePatcher	[WOTC] Extra Damage Patcher	Zelfana	
+2971971626	True	BO2_Mercs	[WOTC] Call of Duty: Black Ops II - Merc Uniforms	The Unslain Dragon	1134256495
+2972127114	True	AmalgamationRipper	Amalgamation: Ripper	Matt Blade	2428993550,2820447189
+2976264447	True	ZelfSuppressionCleanseFix	[WOTC] Unstuck Suppression	Zelfana	1134256495
+2976828611	True	WOTC_ShotHudOrder	[WOTC] Shot Hud Ability Position Exchanger	RustyDios	1134256495
+2978459982	True	[WOTC]Stukov'sWarEnhancedEnemiesPurifiers	[WOTC] Stukov's War Enhanced Enemies: Purifiers	Stukov81-T.TV	1517938486,1561030099,1789085465,1918448514
+2979496634	True	ZelfClassRequirementsBegone	[WOTC] Build Item Class Requirements Begone	Zelfana	
+2981094024	True	FTBDontMakeASound	[WOTC] Don't Make a Sound	FearTheBunnies	
+2981314573	True	randomupgrade	Build Random Upgrade	MrCloista	1517938486
+2982062780	True	Map[Glacier]	Map [Glacier]	eclipsezr	1637404109
+2982065663	True	Map[Marshland]	Map [Marshland]	eclipsezr	1637404109
+2982066357	True	Map[WaterBase]	Map [Water Base]	eclipsezr	1637404109
+2982392809	True	ZelfPanicReactionFireFix	[WOTC] Config Panic Reaction Fire	Zelfana	
+2986541763	True	ColorClassIcons	[WotC] Color Class Icons	EvilBob22	
+2989400002	True	WOTC_ShowPCSSwap	[WOTC] Show Current PCS	RustyDios	1134256495
+2991974335	True	FTBSparkTPoseAutoDetect	[WOTC] Sparks T-Pose Auto-detecter	FearTheBunnies	780277856
+2992629950	True	WOTC_SensibleWounds	[WOTC] Sensible Wound Times for XCOM2	BlackDog	667104300
+2995251401	True	WOTC_FullShadowReport	[WOTC] Full Shadow Report	RustyDios	1134256495
+2998577461	True	R6_Zero	[WOTC] Rainbow Six Siege - Sam "Zero" Fisher Outfit	The Unslain Dragon	1134256495
+3000011407	True	MissionBeneathSuspicion	[WOTC]Mission Beneath Suspicion	lordabizi	1134256495
+3002469584	True	WOTC_GotchaAgainRedux	[WOTC] Gotcha Again Redux	RustyDios	667104300,1134256495
+3011986977	True	MoreAdventDepots	[WOTC] Supply Extract Map Pack	Tedster	
+3012107571	True	Rodion_RD	[WOTC] Call of Duty: Warzone - Rodion's Red Death Outfit	The Unslain Dragon	1134256495
+3032722870	True	AmalgamationMarathonistspec	Amalgamation: Marathonist Specialization	Harehnoth	1519841231,1993868715,2428993550,2893087536,3316181502
+3039287974	True	XcomClassicArmor2023	[WOTC] Classic XCOM Armor Redux	Max	2146403415
+3039658353	True	FTBPrioritizeRightClickMelee	[WOTC] Prioritize Right Click Melee Fix	FearTheBunnies	1134256495
+3042683784	True	MoreClothesFix	[WOTC] More Clothes Options Fix	Drumax	1128059387
+3043880113	True	WotC_AshlynneMoreSkillEvents	More Skill Events - WotC	Ashlynne_Lee	
+3044265934	True	jerrybulletprops	JerryBuyllet's Props Reloaded	MrCloista	
+3046149683	True	GrenadeLauncherFix	[WOTC] Grenade Launcher Fix	le Roi du Hamburger	1134256495
+3049233226	True	Soap_MW3	[WOTC] Call of Duty: MW3 - Soap's Africa Outfit	The Unslain Dragon	1134256495
+3064668571	True	[WOTC]EclipsezrSmallMaps	[WOTC] Eclipsezr Small Map-Cemetery	eclipsezr	1637404109
+3078247580	True	MoreDarkEvents	[WOTC] Scaling Dark Events	lordabizi	1134256495,2078307522
+3080030743	True	AmalgamationSavageandManiacSpecs	Amalgamation Savage & Maniac Specializations	Harehnoth	1519841231,1561030099,1993868715,2066389408,2133399183,2428993550,2893087536
+3080128671	True	AmalgamationSmokerandGrenadeconnoisseurspecs	Amalgamation: Smoker and Grenade connoisseur specs	Harehnoth	1440030681,1519841231,1546482849,1557951815,1993868715,2066389408,2428993550,2893087536
+3085968363	True	TrainingRestrictions	[WOTC] Training Restrictions	lordabizi	
+3094177817	True	StukovsExpandedAWCLimiter	Stukovs Expanded AWC Limiter	Stukov81-T.TV	2829084060
+3109961772	True	AmalgamationPexmBridge	[WotC] Amalgamation Pexm Bridge	EvilBob22	2222545926,2428993550
+3113132590	True	XpanDsConsoleCommands	[WOTC] XpanD's Console Commands	XpanD	
+3118976951	True	NoSightRangeCheats	Stop Cheating, ADVENT!	ReshiKillim	
+3129305174	True	WOTCIridarBuildItemStats	[WOTC] Item Stats in Engineering	Iridar	
+3137225733	True	ZelfFixResourceCosts	[WOTC] Resource Cost Fixer	Zelfana	
+3137332236	True	XModBaseRedux	[Beta] XModBase Redux	Tedster	1134256495
+3154253968	True	LWAimRolls	[WOTC] LWoTC Aim Rolls	Tedster	1134256495
+3155092427	True	ZelfUniversalThreatAssessment	[WOTC] Universal Threat Assessment	Zelfana	
+3157309099	True	FTBDarkEventManagerDLC2	[Alien Hunters] Dark Event Manager	FearTheBunnies	
+3158385565	True	ARFMScavenger	A Requiem Campaign: Scavenger Class/Specs	ReshiKillim	
+3159548260	True	FTBCustomHeroAdversaries	[WOTC] Custom Hero Adversaries	FearTheBunnies	
+3163577003	True	WotcHackFudge	[WotC] Hack Fudge Rolls	copyrite	
+3165202923	True	WotC_Caliber_Nesher	CALIBER: Nesher Squad Cosmetic Pack [WOTC]	($S360)Aeronautic ver.2.50668...	1127014384
+3168561757	True	WotC_Caliber_CST	CALIBER: Cultural Support Team Squad Cosmetic Pack [WOTC]	($S360)Aeronautic ver.2.50668...	1127014384
+3171111907	True	Xlegendsmedusa	[Legends] Medusa Outfit	Asthye	2146403415
+3179364577	True	Xlegendsdream	[Legends] Dream Weaver Outfit	Asthye	2146403415
+3184771498	True	Xlegendslionheart	[Legends] Lionheart Outfit	Asthye	2146403415
+3190552705	True	Xlegendschampion	[Legends] Champion Outfit	Asthye	2146403415
+3192486678	True	ZelfConfigureTileSnap	[WOTC] Configure Tile Snap	Zelfana	
+3192491838	True	ZelfRemoveScatter	[WOTC] Remove Scatter	Zelfana	3192486678
+3199875321	True	ChimeraSquadGremlins	Chimera Squad Gremlins	Mitzruti	
+3206135278	True	NoMultitaskScientist	[WOTC] No Multitasking Scientists	lordabizi	1134256495
+3208434192	True	KPPASRRocketPatch	ASR Rocket Launcher Patch	KnoxAHHHHHHHHHH	1140434643,1775963384,2133397762
+3218757837	True	requiemGP	Blacksite & Forge: Requiem Plugin	MrCloista	1134256495,2756786696,2867288932
+3221382152	True	Farcryjess	[Far Cry] Jess Black Outfit	Asthye	2146403415,2438621356
+3223331900	True	WotC_CFHD_MaleCosmetics	(CFHD) CROSSFIRE HD – Male Cosmetic Pack [WOTC]	($S360)Aeronautic ver.2.50668...	1127014384
+3228448794	True	ARFMFusilier	A Requiem Campaign: Fusilier Class/Ironsights Spec	ReshiKillim	
+3229787468	True	WOTCHumanHeadsforSkirmishers	[WOTC] Head Options for Skirmishers	AgRipnus	
+3239878356	True	HeroSoldiersFromPoolFix	[WOTC] Pull ALL Faction Soldiers From My Pool	AgRipnus	
+3243288407	True	MW2_Shadow_Company	[WOTC] Call of Duty: Modern Warfare 2 - Shadow Company Armory	The Unslain Dragon	1134256495,2146403415,2438621356,2729972570
+3246095691	True	MCFactionAmalgamation	Amalgamation: Faction Hero Classes	FearTheBunnies	1335226018,1465736030,1517938486,1546482849,1561030099,1662114279,1746871334,1993868715,2428993550,2616784823,2833581072,2971495164
+3247453240	True	amalgamationgadgeteer	Amalgamation: Combat Engineer	MrCloista	1561030099,1993868715,2428993550,2936550132
+3255144401	True	AmalgamationPlus	Dragontoast's Amalgamation+	Dragontoast	1335226018,1416242202,1519841231,1546482849,1561030099,1993868715,2066389408,2428993550,2893087536,2936550132,3231706929
+3255281582	True	amalgamationdronepilot	Amalgamation: BIT Pilot	MrCloista	1561030099,2127166233,2329989067,2428993550,2936550132,2971495164,2993787875
+3255292573	True	amalg3keeper	Amalgamation: Keeper (Tertiary)	MrCloista	1993868715,2189770689,2428993550,2936550132
+3256278611	True	2024LostSkins	[WOTC] Deadput's Lost Skins	Deadput	1805997042
+3260691408	True	PlayableMECTroopers	MEC Troopers Redux	FearTheBunnies	1124713229,1134256495
+3262530652	True	AmalgamationClassesMecTroopers	Amalgamation: Mec Trooper Edition	FearTheBunnies	2329989067,2428993550,2936550132,2971495164,3260691408
+3263972290	True	Xlegendstyche	[Legends] Tyche Outfit	Asthye	
+3266505294	True	Xlegendshera	[Legends] Hera Outfit	Asthye	2146403415
+3267754193	True	Xlegendsquiet	[Legends] Quiet Outfit	Asthye	2146403415
+3270128474	True	Map[SubSewer]	Map [SubSewer]	eclipsezr	1637404109
+3270128965	True	Map[Cave]	Map [Cave]	eclipsezr	1637404109
+3270130130	True	Map[AdventBase]	Map [Advent Base]	eclipsezr	1637404109
+3274116394	True	FullTemplarArms	[WOTC] Full Hero Arms	MrCloista	1134256495
+3274672162	True	Re6leonchina	[RE6] Leon China Outfit	Asthye	2146403415
+3275896160	True	FTBLethalRulerRework	[WOTC] Lethal Ruler Rework	FearTheBunnies	
+3283706101	True	Legends_Megapack_Max	[WOTC] XCOM Legends Megapack (Max)	Max	1134256495,2146403415
+3297998231	True	NoMoreMissingOutOnPoolSoldiers	[WoTC] No Missable Character Pool Soldiers	AgRipnus	
+3306304260	True	WOTCNewTunnelLightingMaps	[WOTC] Tunnel & Abandoned Lighting Maps	Aquilio	
+3307299502	True	WOTC_SquadSelectArrows	[WOTC] Squad Select Arrow Reminders	RustyDios	1122974240,1134256495
+3311002488	True	ImprovedWrathTargeting	[WOTC] Improved Wrath Targeting	Nexolate	
+3311953486	True	amalgamFieldAlchemist	Amalgamation: Alchemist Specs (Pioneer and Paramedic)	MrCloista	1918448514,2428993550
+3314093105	True	amalgamBH	Amalgamation: Hotshot (Secondary Spec)	MrCloista	1561030099,2428993550,2833581072,2936550132
+3314096030	True	amalgamwrecker	Amalgamation: Wrecker (Primary spec)	MrCloista	1561030099,2428993550
+3314853465	True	HighlanderCamerafixedWhiteScreen	Highlander Camera fixed White Screen	1AS1	1134256495
+3314878803	True	EvilBobDejanker	EvilBob's Dejanker	EvilBob22	
+3315062646	True	FullOverrideFix	[WOTC] LW2Perks FullOverride Fix	TePª	1335226018,1790938526
+3315142674	True	WOTC_Rusty_Alchemist_AddonRedux	[WOTC] Chemthrower Addon Redux	RustyDios	1134256495,1918448514,2042829719
+3315321306	True	2024RookpressorSpec	Amalgamation: Rook (Primary spec)	Deadput	1335226018,1561030099,1993868715,2428993550
+3315499505	True	AmalgamationGrimArtistspec	Amalgamation: Grim Artist secondary spec	Harehnoth	1546482849,1561030099,2428993550,2993787875
+3315670067	True	amalgamtankbuster	Amalgamation: Tank Buster (Primary spec)	MrCloista	1546482849,1561030099,2428993550
+3316181502	True	HareWackySkills	Harehnoth's Wacky Skills	Harehnoth	1134256495
+3316386550	True	ImpalerSpec	Amalgamation: Impaler Specialization(Primary)	Drumax	1142234205,2428993550,2993787875
+3317768332	True	AmalgamationDaevaSpecialization	Amalgamation: Daeva Tertiary Specialization	XpanD	1557951815,2066389408,2428993550,2785128698
+3317860162	True	Gunfighter	Amalgamation: Gunfighter Specialization(Primary)	Drumax	1494099360,1533060800,1993868715,2428993550,2993787875
+3317887625	True	Vigilante	Amalgamation: Vigilante Specialization(Primary)	Drumax	1142234205,2428993550,2986541763
+3318172774	True	Infiltration	[WOTC] Infiltration	Boundir	
+3318651743	True	GhostRecon	Amalgamation: Ghost Recon Specialization(Primary)	Drumax	2428993550,2986541763
+3318664026	True	ObserverAmal	Amalgamation: Observer Specialization(Primary)	Drumax	1131082568,2428993550,2986541763
+3318678864	True	ToxicologistAmal	Amalgamation: Toxicologist Specialization(Primary)	Drumax	1918448514,2428993550,2986541763
+3318688033	True	SentryAmal	Amalgamation: Sentry Specialization(Primary)	Drumax	1519841231,2428993550,2986541763
+3319370328	True	CPUExpertAmal	Amalgamation: CPU Expert Specialization(Secondary)	Drumax	2428993550,2986541763
+3319377670	True	DroneProtocol	Amalgamation: Drone Protocol Specialization(Secondary)	Drumax	2428993550,2986541763
+3320222191	True	SaboteurSpec	Amalgamation: Saboteur Specialization(Tertiary)	Drumax	2428993550,2986541763
+3320761016	True	CorsairSpec	Amalgamation: Corsair Specialization(Secondary)	Drumax	2428993550,2986541763
+3320768304	True	NinjaWarriorSpec	Amalgamation: Ninja Warrior Specialization(Secondary)	Drumax	1519841231,2428993550,2986541763
+3324387000	True	JuggernautSpec	Amalgamation: Juggernaut Specialization(Primary)	Drumax	2428993550,2986541763
+3324428527	True	SAWGunnerSpec	Amalgamation: SAW Gunner Specialization(Primary)	Drumax	2428993550,2986541763
+3324523109	True	FieldSurgeonSpec	Amalgamation: Field Surgeon Specialization(Tertiary)	Drumax	2428993550,2993787875
+3324703791	True	HarePirateSpecs	Amalgamation: Harehnoth's Pirate Spec Pack	Harehnoth	1519841231,1993868715,2133399183,2428993550,2993787875
+3325332092	True	WOTC_DLC_Skies	[WOTC] DLC Lighting Maps	Aquilio	
+3325779335	True	ShootistSpec	Amalgamation: Shootist Specialization(Primary)	Drumax	2428993550,2986541763
+3325785621	True	BombarderSpec	Amalgamation: Bombarder Specialization(Secondary)	Drumax	2428993550,2986541763
+3326284263	True	WOTCCustomLightingMaps	[WOTC] Aquilio's Weather Pack	Aquilio	
+3326538510	True	amalgamjackhammer	Amalgamation: Jackhammer (Primary spec)	MrCloista	1561030099,2428993550,2936550132
+3328607898	True	SOBridgeAlienHunters	Strategy Overhaul Bridge: Alien Hunters DLC	FearTheBunnies	2567230602
+3329435540	True	ChosenBrutalFix	[WOTC] Chosen Brutal Fix	Boundir	
+3330436783	True	DrumaxsAmalSpecPack	Amalgamation Specs: Drumax's Spec Pack	Drumax	1416242202,1494099360,1519841231,1533060800,1993868715,2428993550,2986541763,2993787875,1662114279,1708182350
+3337846068	True	HuntsmanSpec	Amalgamation: Huntsman Specialization(Primary)	Drumax	1200161630,1519841231,2428993550,2993787875
+3337850713	True	AkimboSpec	Amalgamation: Akimbo Specialization(Primary)	Drumax	1494158555,2428993550,2986541763
+3340192654	True	TrickshotSpec	Amalgamation: Trickshot Specialization(Secondary)	Drumax	2428993550,2993787875
+3340667510	True	BO2_Section	[WOTC] Call of Duty: Black Ops II - David "Section" Mason's Uniform	The Unslain Dragon	1134256495
+3343048454	True	NeutralizeVipRewardFix	[WOTC] Captured Vip Evac Fix	1AS1	
+3343512178	True	BountyHunterSpec	Amalgamation: Bounty Hunter Specialization(Primary)	Drumax	2428993550,2833581072,2993787875
+3347699211	True	StrategyOverhaulBridgeHarbingerRifle	Strategy Overhaul Bridge: Harbinger Rifle	Tiaz	1126501968,2438647615
+3347798508	True	PsiBladesSpec	Amalgamation: Psi-Blades Specialization(Primary)	Drumax	1789085465,2405138536,2428993550,2993787875
+3350314521	True	FiveTierWeaponOverhaul	[WOTC] Five Tier Weapon Overhaul - Covert Infiltration Ready	Tiaz	1134256495,1517938486,1557951815,1993868715,2363075446,2391815952,2391820069,2438647615,2526470239,3361630170
+3353294136	True	[WOTC]EclipsezrMapPlots	[WOTC] Eclipsezr Map Plots	eclipsezr	1637404109
+3353994888	True	PredatorSpec	Amalgamation: Predator Specialization(Primary)	Drumax	1789085465,1802427204,1993868715,2428993550,2993787875
+3357498314	True	XenoZoologistSpec	Amalgamation: Xeno Zoologist Specialization(Primary)	Drumax	1789085465,1802427204,2428993550,2632402107,2993787875
+3357501730	True	XenoZoologistMMSpec	Amalgamation: Xeno Zoologist Monster Master Specialization(Primary)	Drumax	1789085465,1802427204,2428993550,2887871228,2993787875
+3357804033	True	AMAVeilWalker	Amalgamation: Veil Walker Primary Spec	Harehnoth	1519841231,1993868715,2428993550,2993787875,3316181502
+3360388191	True	WOTCIridarSectoidPistol	[WOTC] Iridar's Sectoid Blaster	Iridar	1134256495,2363075446
+3360882742	True	BattleAngelSpec	Amalgamation: Battle Angel Specialization(Primary)	Drumax	1397425613,2428993550,2993787875
+3360885125	True	ValkyrieSpec	Amalgamation: Valkyrie Specialization(Secondary)	Drumax	1397425613,1789085465,1802427204,2428993550,2993787875
+3363077812	True	[WOTC]EclipsezrEUEWIParcels	[WOTC] Eclipsezr EU/EWI Parcels	eclipsezr	1637404109
+3363760365	True	X2_SitRepAftermath	[WOTC] SITREP: Operation Aftermath	Furu	
+3363776751	True	TheRiflemanSpec	Amalgamation: The Rifleman Specialization(Primary)	Drumax	1789085465,1802427204,2428993550,2993787875
+3365354301	True	HareFarseerSpec	Amalgamation: Farseer Primary Spec	Harehnoth	1519841231,2428993550,3316181502
+3365383643	True	BlasterSpec	Amalgamation: Blaster Specialization(Tertiary)	Drumax	1993868715,2428993550,2993787875
+3367908965	True	Codwatcher	[MWIII] Watcher Outfit	Asthye	
+3370087544	True	Xlegendsjackal	[Legends] Jackal Outfit	Asthye	
+3373973177	True	Xlegendswendigo	[Legends] Wendigo Outfit	Asthye	
+3381202195	True	SpookyScarySectopods	Spooky Scary Sectopods	ReshiKillim	
+3388852030	True	Map[Office]	Map [Office]	eclipsezr	1637404109
+3389106418	True	GhostAzraelCODMW19Outfit	[WOTC] Ghost 'Azrael' COD MW19 Outfit	smokeburpp	1134256495,2438621356
+3400189153	True	VCP_AdventSpecialist	[WOTC] ADVENT Commando Captain	Dęąth Viper	1561030099
+3402769264	True	HareWaterVeinSpec	Amalgamation: Water Vein (Secondary)	Harehnoth	1546482849,2428993550
+3417830581	True	First_Descendant_Bunny	[WOTC] Bunny - The First Descendant	Xirumy	
+3424648059	True	First_Descendant_Hailey	[WOTC] Hailey - The First Descendant	Xirumy	
+3439864837	True	First_Descendant_Sharen	[WOTC] Sharen - The First Descendant	Xirumy	
+3444054961	True	NerosAdventGear	Nero's Advent Gear for XCOM	Nero	2363075446,1517938486,1561030099,2066389408,1802426707,1802427204,1789085465,2728208078,2818543130,1533060800,1546482849,2990015792
+3451012477	True	IndoorTacticsHardParcels	Indoor Tactics: Hard Parcels	eclipsezr	1637404109
+3451974712	True	Jericho_Church	[WOTC] Billie Church - Clive Barker's Jericho	Xirumy	
+3456067795	True	Jericho_Black	[WOTC] Abigail Black - Clive Barker's Jericho	Xirumy	
+3456740985	True	HeavyWeaponsKnockbackFix	Heavy Weapons Knockback Fix	Destrudo	
+3456742741	True	HunkerDownFlankingFixV2	Hunker Down Flanking Fix V2	Destrudo	
+620289907	True	SubjectZero'sTattoo	[WotC Cmp] Mass Effect's Jack Appearance Pack	Seth Norris	
+620600092	True	StopWastingMyTime	Stop Wasting My Time - WotC	BlueRaja	
+628668732	True	NewHairmod	More hair colors - WOTC Compatible	carmau	
+629368512	True	Moreskincolors	More skin colors	carmau	
+629415386	True	Moreeyecolors	More eye colors	carmau	
+648410303	True	BlackmarketUsage	Blackmarket Usage	🥓dave	
+650751923	True	SmokeStopsFlanks	[WotC+Classic] Reliable Smoke	Anisotropic	
+694875779	True	SwappImg	SwappImg	Zyxpsilon	
+700550966	True	QuickdrawFix	Quickdraw Fix	robojumper	
+728305946	True	Rainmakerforotherheavyweapons	Rainmaker for other heavy weapons	-bg-	
+728525359	True	BiggerSPARKpunches	Bigger SPARK punches	-bg-	
+742478385	True	GreySmokeGrenade	Grey Smoke Grenade	robojumper	
+754041985	True	ExampleMapPack1	Dragon's Wilderness PCPs	Đrλgonsdoom	
+780277856	True	SparksTPoseFixHacky	Sparks T-Pose Fix	robojumper	
+871340811	True	DroneRevealMatinee	Drone Reveal Animation	robojumper	
+878158600	True	AddedPartNames	Add Part Names	robojumper	
+908638853	True	MoreSkyboxes	More Environmental Lighting Maps	∑3245	
+910203574	True	DarkerNights	Darker Nights	∑3245	
+934236622	True	YetAnotherF1	Yet Another F1	robojumper	
+1124358525	True	WOTC_Tali_Squadmate	WOTC Tali Squadmate	Kexx	
+1125129340	True	ArkhamSquadmates	[WOTC] Arkham Squadmates	Yoshiluv90	646749278,878158600
+1126771111	True	ChosenDarkEventsFix	Chosen Dark Events Fix	RealityMachina	
+1131360448	True	WOTC_Nova_Squadmate	WOTC Nova Squadmate	Kexx	
+1131792597	True	WOTC_Kasumi_Squadmate	WOTC Kasumi Squadmate	Kexx	
+1132052228	True	WOTC_Thessia_Update	WOTC Thessia Update	Kexx	
+1132533519	True	WOTCFarCry3CoopCharactersVoicePack-WTR	WOTC Far Cry 3 Coop Characters Voice Pack - WTR	Walker Texas Ranger	
+1132835147	True	ResistanceFirearms_WotC_Data	[WotC] Resistance Firearms - Main Module	∑3245	1132820861,1536584552,1684031097
+1163123939	True	WOTC_Miranda_Squadmate	WOTC Miranda Squadmate	Kexx	
+1244563077	True	WOTC_Jack_Squadmate	WOTC Jack Squadmate	Kexx	
+1345289584	True	SA2Leona	[WOTC] SA2 Leona Customization Pack	Astery	
+1376507813	True	HaloCEVoices	Halo CE Voices	CapRum	
+1448532065	True	MoreBaseUtilitySlots	[WOTC] More Base Utility Slots	Astral Descend	
+1468263798	True	WotC_Overwatch_Armory	[WotC] Overwatch Weapon Pack	∑3245	
+1618426608	True	WotC_GRW_SCB_SneakingSuit	[WotC] Splinter Cell: Blacklist :: Sneaking Suits	∑3245	1125697296,1127014384,1134256495
+1696878398	True	WotC_SA2_HannaGear	(SA2) SUDDEN ATTACK 2 CUSTOMIZATION PACK: Hanna [WOTC]	($S360)Aeronautic ver.2.50668...	
+1696880520	True	WotC_SA2_ScarletGear	(SA2) SUDDEN ATTACK 2 CUSTOMIZATION PACK: Scarlet [WOTC]	($S360)Aeronautic ver.2.50668...	
+1714274962	True	WotC_SA2_ViperGear	(SA2) SUDDEN ATTACK 2 CUSTOMIZATION PACK: Viper [WOTC]	($S360)Aeronautic ver.2.50668...	
+1728517882	True	WotC_MC_AnaGear	(MC) METRO CONFLICT - Ana's Gear [WOTC]	($S360)Aeronautic ver.2.50668...	1127014384
+1774039628	True	WotC_TD_Hazmat	(TD) THE DIVISION: Hazmat Outfit [WOTC]	($S360)Aeronautic ver.2.50668...	1127014384
+1774065045	True	WotC_TD_FW_Bluebird	(TD) THE DIVISION: First Wave - Bluebird Outfit [WOTC]	($S360)Aeronautic ver.2.50668...	1127014384
+1805263997	True	WotC_CSO2_CarrieGear	(CSO2) COUNTER-STRIKE ONLINE 2: Carrie's Gear [WOTC]	($S360)Aeronautic ver.2.50668...	
+1805270750	True	WotC_CSO2_HelgaGear	(CSO2) COUNTER-STRIKE ONLINE 2: Helga's Gear [WOTC]	($S360)Aeronautic ver.2.50668...	
+1835064428	True	WotC_CSO2_Viper	(CSO2) COUNTER-STRIKE ONLINE 2: Viper's Desert Mercenary Gear [WOTC]	($S360)Aeronautic ver.2.50668...	1127014384
+1846256798	True	WotC_BLR_FemaleSoldierGear	(B:R) BLACKLIGHT: RETRIBUTION - Female Soldier Customization Pack [WOTC]	($S360)Aeronautic ver.2.50668...	
+1948941654	True	WOTC_Multishot_Plasma_Rifle	[WOTC][WSR] Multishot Firing Effect for the Beam Rifle	Veehementia	1517938486
+1955067432	True	WotC_AVA_GinnyGear	(AVA) ALLIANCE OF VALIANT ARMS: Ginny's Gear [WOTC]	($S360)Aeronautic ver.2.50668...	
+2165999454	True	WOTC_MoreEngineeringRepairSlots	[WOTC] Expanded ROBOTICS Repair Facility	RustyDios	1134256495
+2170720621	True	ThePatriotWarOfTheChosen	[WOTC] MGS Patriot (v1.01)	Max	
+2341424999	True	Terminator_Infiltrator	[WOTC] Terminator Infiltrator	Lord_Poncho57	
+2377215692	True	ChimeraSquadWeaonPack	[WOTC] Chimera Squad Weapon Pack	Max	
+2391815952	True	WOTCIridarLaserCoilAssets	[WOTC] Iridar's LW2 Laser and Coil Weapons - Assets	Iridar	
+2391820069	True	WOTCIridarLaserCoilGhostTemplates	[WOTC] Iridar's LW2 Laser and Coil Weapons - Ghost Templates	Iridar	1134256495,2363075446,2391815952
+2407834312	True	MoreHeroesPerFaction	More Faction Heroes Per Faction	MrCloista	
+2438647615	True	WOTCIridarAdventArsenalGhostTemplates	[WOTC] Iridar's ADVENT Arsenal - Ghost Templates	Iridar	2363075446
+2449788097	True	AdventBlueMagneticGuns	Advent Blue Magnetic Weapons Ghost Templates [WSR]	Puma_The_Great	1517938486,1709345052
+2518156127	True	WotCTitansV	[WotC] Titan Voices for SPARKs	Ewna Yspos	
+2551019030	True	ChimeraSquadShieldTemplates	[WOTC] Chimera Squad Shield Skins (v1.01)	Max	2363075446
+2556737873	True	ChimeraGhostTemplates	[WOTC] Chimera Squad Weapons - Ghost Templates	Deadput	2363075446
+2563501774	True	XComLegendsExaltGhostTemplates	XCom Legends Exalt Ghost Templates	Mitzruti	
+2571352990	True	WOTC_BlueWeapons	[WOTC][WSR] XCOM Blue Magnetic Weapons Ghost Templates	Veehementia	1517938486,1709345052,2449788097
+2623147658	True	WOTC_ChimeraGhostAttachments	[WOTC] Chimera Squad Weapons Attachments	Veehementia	2363075446,2556737873
+2694180505	True	MaxPayneGhostTemplates	[WOTC] Max Payne Weapon Skins (v2.0)	Max	2363075446
+2734412338	True	WotC_Warface_PandoraSquad	WARFACE: Pandora Squad Gear [WOTC]	($S360)Aeronautic ver.2.50668...	
+2738669293	True	WotC_Warface_WidowMakerSquad	WARFACE: Widow Maker Squad [WOTC]	($S360)Aeronautic ver.2.50668...	1127014384
+2786805253	True	HalfLifeGhostTemplates	[WOTC] Half-Life 2 Weapon Skins	Max	2363075446
+2792291083	True	FalloutUlysses	[WOTC] New Vegas Ulysses Cosmetics	Max	2146403415
+2859246596	True	Mk11erron	[MK11] Erron Black Outfit	Asthye	2337161588,2363075446
+2877372518	True	WotC_CP2077_BodysuitsHarnesses	CYBERPUNK 2077 – Leotards and Harnesses [WOTC]	($S360)Aeronautic ver.2.50668...	1127014384
+2929191105	True	WotC_ModernWarfare4_Weapons_Melee	[WotC] Call of Duty: MODERN WARFARE (2019) :: Melee Weapon Pack	∑3245	1416242202
+2931572010	True	WotC_MGSV_Weapons_Melee_Shields	[WotC] MGSV: TPP :: Riot Shields Weapon Pack	∑3245	1416242202
+2948960636	True	BO3_Protag_Squadmate	[WOTC] CoD: Black Ops III - Male Player Squadmate	The Unslain Dragon	1134256495,1571783474,2146403415
+2979771899	True	Mk9smoke	True	Asthye	
+3074158005	True	CSGONonAmericanVoices	CS:GO Non-American English Voices	Ayser	
+3172128770	True	WotC_VE_FemaleCosmetics	(VE) VEILED EXPERTS: Female Cosmetics Pack [WOTC]	($S360)Aeronautic ver.2.50668...	1127014384
+3295956956	True	Predatorcrossbow	[AVP] Predator Crossbow Ghost Template	Asthye	2337161588,2363075446
+3311763067	True	BC2_US_Assault	[WOTC] Battlefield 2042/Portal - Bad Company 2 U.S. Assault Uniform	The Unslain Dragon	1134256495
+3349987722	True	Fallout_Chinese_Stealth	[WOTC] Fallout 3 Chinese Stealth Suit	Max	2146403415
+3412874201	True	PD2_Shield_Pack	[WOTC] PAYDAY 2 Shield Skins	Max	2363075446
+618960429	True	Loadfromcharacterpool	Load from character pool	tg6952	
+715700207	True	LongerNamesV2	Longer Names V2	krj12 (Ken)	
+1131082568	True	LucubrationsSniperClassWotc	Lucubrations Sniper Class Wotc	Divine Lucubration	
+1162325411	True	WotCSamuraiClass	WotC Samurai Class	Musashi	1123865738,1124609091,1142234205,1416242202,1439279281
+1171964288	True	ConfigureUpgradeSlots	Configure Upgrade Slots	Musashi	
+1182728750	True	SaboteurClass	Saboteur Class (WOTC)	Emong	
+1191669118	True	JammerwareModClassArchitect	[WotC] Jammerware's Architect Class (BETA)	Jammer	
+1397425613	True	MercyClassMod	[WotC] The Valkyrie Class Mod	LaWu103	1124609091
+1802426707	True	CreateStatsAbilities	[WOTC] Create Custom Abilities: Stats	Boundir	
+1802427204	True	CreateImmunitiesAbilities	[WOTC] Create Custom Abilities: Immunities	Boundir	
+2094355561	True	ChimeraSquadAbilityIcons	Chimera Squad Ability Icons	Mitzruti	
+2632402107	True	XenoZoologist	Xeno Zoologist	Meman82	1140434643
+2728208078	True	StukovWarPerkPack	[WOTC] Stukov's War Perk Pack	FearTheBunnies	1517938486,1789085465,1802426707,1802427204
+2815632934	True	AbilityPrerequisiteGetArounder	Ability Prerequisite Get-Arounder	Kiruka	
+2818543130	True	StukovPerkPackVulnerabilitiesandResistances	Stukov Perk Pack: Vulnerabilities and Resistances	Stukov81-T.TV	1561030099
+2861829517	True	StukovsAbilityIcons	Stukovs Ability Icons (Phoenix Point Ports)	Stukov81-T.TV	
+2887871228	True	XenoZoologist_MonsterMash	Xeno Zoologist Monster Master	Meman82	1140434643
+2977800454	True	lapdance	LordAbizi's Perks - Disastrous Adventures Noodle Code Experience	lordabizi	
+2990015792	True	CorpseReplacer	[WOTC]Corpse Replacer	lordabizi	
+3231706929	True	KPPPerkPack	Knox's Perk Pack	KnoxAHHHHHHHHHH	1134256495,2094355561
+2797864304	True	expandedcontinentbonuses	Expanded Continent Bonuses	MrCloista	
+1132573074	True	ExposeChosenWeakness	Expose Chosen Weakness	-bg-	
+1514786581	True	SeamlessSkirmisherHeads	[WOTC] Skirmisher Head Fix	User 190	
+2955394208	True	MCPcooked	Male Clothing Pack v1.5	MrCloista	
+3314720537	True	OddS9Tweaks	Odd S9: Season 9 Campaign Tweaks	FearTheBunnies	
+1131232358	True	WotC_EyepatchRight	Eyepatch Right - WotC	Aries_tae	
+2839129957	True	WOTCIronSightsRedux	[WOTC] Iron Sights by Iridar	Iridar	2363075446
+3337833717	True	WOTC_Clouds	[WOTC] Cloud Shadows	Aquilio	
+1131401622	True	WOTCSplinterCellKestrelVoicePack-WTR	WOTC Splinter Cell Kestrel Voice Pack - WTR	Walker Texas Ranger	
+1131421519	True	WOTCMedalofHonorWarfighterMultiplayerVoices-WTR	WOTC Medal of Honor Warfighter Multiplayer Voices - WTR	Walker Texas Ranger	
+1131430917	True	WOTCSaintsRow3FemaleBoss2VoicePack-WTR	WOTC Saints Row 3 Female Boss 2 Voice Pack - WTR	Walker Texas Ranger	
+1131433101	True	WOTCSaintsRow4FemaleBoss2VoicePack-WTR	WOTC Saints Row 4 Female Boss 2 Voice Pack - WTR	Walker Texas Ranger	
+1135359355	True	WOTCShogun2AnnouncerVoicePack-WTR	WOTC Shogun 2 Announcer Voice Pack - WTR	Walker Texas Ranger	
+2607962897	True	max_payne_portuguese_voicepack	Max Payne Portuguese Voicepack (Vanilla/Wotc)	xCoiotex	
+2813511701	True	Snakeeyes	[FORTNITE] Snake Eyes Outfit	Asthye	2363075446
+2839522370	True	Fortnitefoundation	[Fortnite] The Foundation Outfit	Asthye	2146403415
+2889371823	True	Fortnitecrz8	[Fortnite] CRZ-8 Outfit	Asthye	2146403415
+2921132600	True	Fortniteexo	[Fortnite] Exo Stranger Outfit	Asthye	2146403415
+3173387059	True	Xlegendsazure	[Legends] Azure Dragon Outfit	Asthye	2146403415
+3244298548	True	Vanquishars	[Vanquish] Augmented Reaction Suit Outfit	Asthye	
+3296140665	True	Nightwing	Nightwing Outfit	Asthye	
+3453584102	True	HareElectroWizard	Amalgamation: Electro Wizard	Harehnoth	1519841231,1546482849,1561030099,2428993550
+3455220252	True	HelldiversNinetyFifth	[WOTC]Commander Rod's Armor	Fancyneer	
+3464841149	True	GOW_Weapons_Pack	[WOTC] Gears Weapon Pack (Ghost Templates) - Gears of War 5	Xirumy	2337161588,2363075446
+3466723058	True	AbiziHacks	[WOTC] LordAbizi's Hacks & Text Improvements	lordabizi	
+3467244202	True	AbiziCITechs	[WOTC][SOCI]CI Companion: Discover New Chains	lordabizi	2567230730
+763642367	True	CallofDutyModernWarfare2-BrazilianMilitiaVoicePack	Call of Duty Modern Warfare 2 - Brazilian Militia VoicePack	IGdood	
+3387184116	True	CovertSlotRewardRestrictor	[WOTC] Covert Slot Reward Restrictor	XpanD	
+2594735227	True	WOTC_Warlock_Rifle_Psi	[WOTC] Warlock's Crown	Veehementia	1134256495
+3051470900	True	VarietyCrownCompat	Chosen Reward Variety Bridge: Warlock's Crown	Alno05	1619292810,2363075446,2594735227
+2670411760	True	PriestStasisGCD	Priest Stasis Global Cooldown	Mitzruti	
+2809616244	True	RemoveTooltipDelay	Instant tooltips	davidtriune	
+2819858751	True	AdditionalUnitInfoWOTC	[WOTC] Tactical Unit Descriptions	Aquilio	934236622
+2977495018	True	WotcDropdownNickname	[WotC] Nicknames in Dropdowns	copyrite	
+3243294004	True	NotificationSettings	[WOTC] Notification Settings	muteZ	667104300
+3481185851	True	GITS_Kuro	[WOTC] Kuro - Ghost in the Shell: First Assault	Xirumy	1134256495
+1959228411	True	NullRounds	Null Rounds	AdmiralKirk	
+1293037618	True	FixedChosenRivalries	Predetermined Chosen Rivalries	thegrimsqueaker72	
+1293714688	True	WotC_VestSlot	WotC Vest Slot	Musashi	1134256495
+1533457608	True	PoweredArmorRebalance	[WOTC] Powered Armor Rebalance	Udaya	
+3173787106	True	DisableRulerArmorAutomaticRecoloration	Disable Ruler Armor Automatic Recoloration	Epigamesh	
+3505513412	True	X2_CommanderHUD	[WOTC] CommanderHUD	Furu	1134256495
+3505515834	True	LOSPreviewCHUD	[WOTC] LOS Preview To CommanderHUD	Furu	1123163799,3505513412
+3507107993	True	MutonAdolescent	[WOTC] Muton Adolescent	Chandalar	1134256495
+3512173534	True	WOTC_BONDSLOT_NODD	[WOTC] No Drop Down Lists: Bond Slot	RustyDios	1134256495,2098062078
+3512490242	True	ARFMAdventPack	A Requiem For Man: ADVENT Pack	ReshiKillim	
+1365027563	True	AugmentsCrossFaction	Augments: Cross-Faction	Spart117MC	1127014384,1365024614
+1452844473	True	WotC_ArmoryCameraTweak	[WotC] Armory Camera Tweak	∑3245	
+2791417329	True	AugmentationsCosmeticOnly	Augmentations - Cosmetics Only	Dice	1134256495
+2977788641	True	A115FactionHeroSitrep	Faction Heroes Sitrep	Alpha115	1134256495
+3208771302	True	AlternativeDLCIntegration	Alternative DLC Integration	Epigamesh	1134256495,2534737016
+3241687920	True	AdditionalShieldedPowerCoilConfiguration	[WoTC] More Shielded Power Coil Options	AgRipnus	
+3326247546	True	NoMissableDLCWeaponsAndArmor	No Missable Alien Hunter Upgrades	AgRipnus	
+1796402257	True	X2WOTCCommunityHighlander	[BETA] X2WOTCCommunityHighlander v1.32.1	X2CommunityCore	
+2635921321	True	DLC2CommunityHighlander	[WOTC][BETA] Alien Hunters Community Highlander v1.32.1
+	X2CommunityCore	1796402257
+3516872904	True	MW2_Spets_Arctic	[WOTC] Call of Duty: Modern Warfare 2 - Arctic Spetsnaz/Inner Circle Uniforms & Heads	The Unslain Dragon	1134256495,2146403415,2438621356
+3524952737	True	WOTC_BD_NoAutoPhotos	[WOTC] Disable Automatic Posters	BlackDog	1134256495
+3530032039	True	MapAbductor	Map [Abductor]	eclipsezr	1637404109
+3530034208	True	MapAdventHQ	Map [Advent HQ]	eclipsezr	1637404109
+3530036315	True	MapFactory	Map [Factory]	eclipsezr	1637404109
+3530038391	True	MapDeparture	Map [Departure]	eclipsezr	1637404109
+3530688810	True	X2_LandReinforcements	[WOTC] Land Reinforcements	Furu	1134256495
+3532789556	True	QC_BJ_Blazkowicz	[WOTC] B.J. Blazkowicz - Quake Champions	Xirumy	1134256495
+3546124299	True	MeristReliableEverVigilant	[WOTC] Reliable Ever Vigilant Redux	M3r1st	
+3548813840	True	Gears5Armory	[WOTC]Gears of War Armory	Fancyneer	
+3557830668	True	WOTC_FCP_3	WOTC Female Clothing Pack 3.0	Kexx	
+3558438202	True	X2_MapRoundabout	Map: Roundabout	Furu	1637404109
+3559196836	True	X2_MapLoneHome	Map: Lone Home	Furu	1637404109
+3559868912	True	[WOTC]EclipsezrEUEWIMaps	[WOTC] Eclipsezr EU/EWI Maps	eclipsezr	1637404109
+3560543000	True	[WOTC]EclipsezrPCPs	[WOTC] Eclipsezr PCPs	eclipsezr	1637404109
+3562744228	True	APEX_Ballistic	[WOTC] Ballistic - APEX Legends	Xirumy	1134256495
+3562767651	True	X2_MapCourtHouse	Map: Courthouse	Furu	1637404109
+3568182648	True	X2_MapRats	Map: Rats	Furu	1637404109
+3574513142	True	CommunityColorAmmo	[WotC] UI - Colored Ammo Bar: Community Configs	FearTheBunnies	1949300408
+3579126194	True	WOTC_BD_ProtectDeviceFix	[WOTC] Protect the Device - AI Fix	BlackDog	
+3583339838	True	Chosen_Arashi_SFX_Fix	[WOTC] Arashi SFX Fix	Max	2363075446,1517938486
+3584893219	True	X2_MapOilrig	Map: Oilrig	Furu	1134256495,1637404109
+3589631938	True	Map[LostCrypt]	Map [Lost Crypt]	eclipsezr	1637404109
+3596400303	True	Vengeance2Spec	Amalgamation: Vengeance 2.0 Specialization(Secondary)	Drumax	2428993550,1416242202,2986541763
+3599901557	True	GTSCategorizer	GTS Categorizer (beta)	XpanD	
+3599953086	True	CHAndBPPIntegration	Configurable Headshots & Promotion Photos Integrated	quan	667104300
+3608356347	True	ChryssalidWhispererSpec	Amalgamation: Chryssalid Whisperer Specialization(Secondary)	Drumax	2428993550,2993787875,2887871228
+3614061855	True	GripsmanSpec	Amalgamation: Gripsman Specialization(Secondary)	Drumax	2428993550,2993787875
+3614105620	True	RetaliatorSpec	Amalgamation: Retaliator Specialization(Tertiary)	Drumax	2428993550,2993787875,1993868715,1519841231
+3614829302	True	GTSExpander	GTS Expander - custom rule-based unlocks	XpanD	3137225733
+3614962070	True	XDGTSExpanderHare	GTS Expander: Harehnoth's Wacky Skills bridge by XpanD	XpanD	3316181502,3614829302
+3614981716	True	XDGTSExpanderIriMorePsi	GTS Expander: Iridar's More Psi Abilities bridge by XpanD	XpanD	3614829302,1662114279
+3617837469	True	TCTD_SHD_AB	[WOTC] SHD Agent (Alpha Bridge - Classified) - Tom Clancy's The Division	Xirumy	1134256495
+3624850190	True	WOTCDualOptics	[WOTC] Dual Optics	SurferJay	
+1447899590	True	ABetterMilitia	A Better Militia	DerBK	
+2784248734	True	ModularSparksWOTC	Modular SPARKs WOTC	h4ilst0rm	1134256495,2648230104
+2797859531	True	modularsparksclomod	Modular Sparks:  Cloista's Overdrive Modules	MrCloista	2784248734
+2837575754	True	MSimmolator	Modular Sparks: Incinerator Modules	MrCloista	1134256495,1918448514,2127166233,2784248734
+2841152531	True	HackingMSModules	[WOTC]LordAbizi's Gremlin & Bit Modules for Modular Sparks	lordabizi	2127166233,2133397762,2329989067,2569592723,2784248734
+3076653009	True	DigisSparkModulesBasegame	Modular Sparks: Digi's Basegame Modules	TheGreenDigi	2784248734
+3087936115	True	DigisModulesBetterBarracks	Modular Sparks: Digi's Better Barrack Modules	TheGreenDigi	1993868715,2127166233,2784248734
+3633175908	True	Tattoo_Megacomp	[WOTC] Tattoo + Facepaint Mega Compilation	Max	
+3643121674	True	CommanderHairdosAndWitchesWithHoods	[WotC] Xcom Avatars, Commander Hairdos and Witches with Hoods	Deadput	1805997042
+3644951721	True	ReshiTedAIPatcher	Reshi And Tedster's AI Patcher	ReshiKillim	
+3646566000	True	MeristMomImImmune	[WOTC] Mom, I'm Immune	M3r1st	934236622
+3647614305	True	MeristExtendedPerkPackRedux	[WOTC] Extended Perk Pack Redux	M3r1st	1134256495
+3650141639	True	Map[LostOutpost]	Map [Lost Outpost]	eclipsezr	1637404109
+3651810545	True	GOW5_Gabriel_Hivebuster	[WOTC] Gabriel Diaz (Hivebuster) - Gears 5	Xirumy	1134256495
+3652989416	True	PsionicArsenal	[WotC] Psionic Arsenal	Leongwj	2363075446,2133397762
+3653166201	True	WOTC_ManualReveal	[WOTC] Manual Reveal+	SurferJay	667104300,1134256495,3505513412
+3654611615	True	MSmodpocalypse	Modular Sparks: Modpocalypse Modules	MrCloista	2936550132,2784248734,2127166233
+3655045024	True	MusaSamuraiSpec	Amalgamation: Musashi's Samurai Specialization(Primary)	Drumax	1162325411,1533060800,1789085465,1802427204,2428993550,2993787875
+3655490173	True	2026MilitiaCosmetics	[WOTC] Deadput's Militia Clothing Cache	Deadput	
+3655978207	True	WOTC_LongwatchToggle	[WOTC] Long Watch Toggle	SurferJay	
+1130410125	True	WOTC_Kerrigan_Squadmate	WOTC Kerrigan Squadmate	Kexx	
+3655520007	True	XCOM2YelenaSquadmate	[WOTC] XCOM 2 - Yelena Fedorova Squadmate	[Mango Pirate]	
+3656845914	True	XCOM2ViktorMarchenkoSquadmate	[WOTC] XCOM 2 - Viktor Marchenko Squadmate	[Mango Pirate]	
+3657006277	True	MrCloistaMaleClothingunlocker	[WOTC] Male Clothing pack addon	Kinsect	2955394208
+3657133353	True	WOTC_MaybeVigilant	[WOTC] Maybe Vigilant	SurferJay	3546124299
+3657799184	True	Map[CargoShip]	Map [Cargo Ship]	eclipsezr	1637404109
+2578724772	True	IskraVoice	COD Iskra Voicepack (WOTC version)	Spicy Meat	
+2584071520	True	FarahVoice	COD Farah Voicepack (WOTC version)	Spicy Meat	
+2586009173	True	SydVoice	COD Syd Voicepack (WOTC version)	Spicy Meat	
+2609822372	True	AzurVoice	COD Azur Voicepack (WOTC version)	Spicy Meat	
+2697230659	True	PaydayWTRVoiceComp	[WOTC] PAYDAY Voice Compilation (WTR)	Max	
+2850353398	True	DinaVoice	WWZ Dina Mizrahi Voicepack	Spicy Meat	
+647307085	True	JapaneseVoicePack	Japanese Voice Pack	Smexiroth	
+2626666496	True	RivasVoice	COD Rivas Voicepack (WOTC version)	Spicy Meat	
+2698643948	True	WTRTF2VoiceComp	[WOTC] WTR TF2 Voice Compilation	Max	
+3237263176	True	Helldivers_Voice_Pack	Helldivers 2 Voice Pack	Lofty	
+1139192059	True	EvenMoreMaps![WOTC]	Even More Maps! [WOTC]	McDenny's 09	1124064427,1140305914
+1229048071	True	WoTCPathfinders	[WoTC] Pathfinders	Claus	
+1241956143	True	AdventGeneralRevamp	[WOTC] Advent General Revamp	MrShadow	
+1309465679	True	AdventCommandos	[WOTC] Advent Psi Ops	MrShadow	
+1505294997	True	CX_ArmoredViper	[WOTC] Armored Viper	MrShadow	
+1555120968	True	Muton_Pack	[WOTC] Muton Enemy Pack	Alpha115	
+1731235406	True	BioDivision	[WOTC] Bio Division 2.0	MrShadow	665435869
+1779437601	True	MoreSectopods	[WOTC] Even More Robots	MrShadow	
+1918499687	True	TheHive	[WOTC] The Hive	MrShadow	665435869,1134256495
+1927497195	True	PurgePriests	[WoTC] Purge Priests	Claus	
+1968720910	True	AHarderWarAdvancedAliens	A Harder War: Advanced Aliens	ReshiKillim	1134256495
+2094672450	True	CustodianPack	[WoTC] Custodian Pack	Claus	
+2205934483	True	ChildrenOfTheKingNew	Children Of The King 2.0 [WOTC]	MrShadow	
+2435857055	True	MutonHarriers	[WoTC] Muton Harriers	Claus	
+2481645156	True	FrostDivision	Frost Legion	Mitzruti	1126623381,1134256495,1142234205,1416242202,1891339003
+2783238650	True	TargetDestructiblesLast	Target Destructibles Last	davidtriune	
+2796488626	True	SpectrumEnemiesWotc	(WotC) Spectrum: Enemies and Aegis Division	elbe	1561030099
+2824985371	True	AlphaPurifier	[WOTC] Advent Purge Unit	Alpha115	
+3005345170	True	WOTC_AlienPack	[WOTC] Standalone LWOTC Alien Pack	BlackDog	1134256495
+3273952633	True	Map[LostUFO]	Map [Lost UFO]	eclipsezr	1637404109
+3361630170	True	WOTCLaserandCoilweapons	[WOTC] Laser and Coil weapons	Tiaz	
+618854050	True	SectoidBusters	Sectoid Busters	bot tOp	
+619525059	True	ReplikantsCustomFacePaints	Custom Face Paints	Replika	
+620051852	True	InkAndPaint	Ink And Paint	Maddox	
+620170813	True	AdditionalTattoos-Asian	Additional Tattoos and Facepaints - Asian	Locust	
+620514823	True	MenaceTattooPack	Menace Tattoo Pack	Throatscratch	
+621248504	True	Faith(Mirror'sEdge)TattooSet	Mirror's Edge Faith Tattoo Set	Fareang	
+661304203	True	Destroyer'sFemaleHairPack	Destroyer's Female Hair Pack	Destroyer1101	
+677715908	True	Destroyer'sMaleHairPack	Destroyer's Male Hair Pack	Destroyer1101	
+1132820861	True	ResistanceFirearms_WotC_Assets	[WotC] Resistance Firearms - Assets	∑3245	
+1536584552	True	ResFirearms_WotC_Attachments	[WotC] Resistance Firearms - Attachments	∑3245	
+2812976911	True	XCOMLegacyVoicesRedux	XCOM Legacy Voices Redux	Ayser	
+3002072471	True	MECEnglishReduxCook	XCOM: Enemy Within Voices	Ayser	
+3269392879	True	LongWarVoicesComplete	Long War Voices Complete	Ayser	
+3326695271	True	XCOMEWVoices	XCOM: Enemy Unknown Soldier Voices	Ayser	
+3387672719	True	CommunityLanguagesAndDialects	Community Languages & Dialects Project	Ayser	
+623234404	True	MissVoicerussian	Missing Russian Voices	Kowat	
+640107574	True	Battlefield4ChineseVoicePack-WTR	Battlefield 4 Chinese Voice Pack - WTR	Walker Texas Ranger	
+1126623381	True	ABetterADVENTWaroftheChosen	A Better ADVENT: War of the Chosen	DerBK	
+1163327507	True	WorldWarLost	[WOTC] World War Lost	ObelixDk	667104300
+1439279281	True	DualWieldMelee	Dual Wield Melee	Musashi	1134256495,2569592723,2133399183
+1481840594	True	ABetterADVENTDLC	ABA: Better DLC	DerBK	1126623381
+1918585695	True	TheHiveMore	[WOTC] The Hive More	MrShadow	1918499687
+2069170151	True	AlienColorDiversity	Alien Color Variety [WOTC]	Ace	1805997042
+2623093239	True	WOTC_RustyBearers	[WOTC] Paladin Shield Bursters	RustyDios	1134256495,1416242202
+2756786696	True	AHarderWarThePraetorians	A Requiem For Man: Praetorians Standalone	ReshiKillim	
+2867288932	True	AHarderWarAbsurdAliens	A Requiem For Man: The Requiem Legion	ReshiKillim	
+3010467224	True	AHWRequiemArmory	A Requiem For Man: The Requiem Armory	ReshiKillim	1134256495,2867288932,3129305174
+3261433470	True	2024AdventHunterRevamp	[WOTC] Advent Hunter Revamp	Deadput	2363075446,3005345170
+1292073139	True	AugmentsHoloBegone	Augments: Holo Begone	Spart117MC	1079953981
+1292073637	True	AugmentsCodexBegone	Augments: Codex Begone	Spart117MC	1079953981
+3675927971	True	WOTCUnitFlagExtendedEffectDurations	[WOTC] Effect Durations	SurferJay	2285967646
+3676971431	True	WOTCAFriendlierTacticalAnalysis	[WOTC] A Friendlier Tactical Analysis	SurferJay	
+1334298434	True	NarrativeControl	Narrative Control	KongMD	667104300,1134256495
+2197927839	True	ShieldUpgrades	[WOTC] Shield Attachments	Drakten	1127491931,1134256495,1416242202
+3255703451	True	MeristPerkPack	[WOTC] Merist's Perk Pack	M3r1st	1134256495,1557951815,2094355561
+3444472002	True	StyrPerkPack	Styr's Perk Pack	Styrium	
+3614873122	True	XDGTSExpanderMerist	GTS Expander: Merist's Perk Pack bridge by XpanD	XpanD	3255703451,3614829302
+3614943047	True	XDGTSExpanderStyr	GTS Expander: Styr's Perk Pack bridge by XpanD	XpanD	3444472002,3614829302
+3661785007	True	WOTC_ReDeathFromAbove	[WOTC] Re: Death From Above	SurferJay	667104300
+3668495366	True	WOTCOneMoreThing	[WOTC] One More Thing	SurferJay	
+3671995954	True	TraversalChanger	[WOTC] Traversal Changer	TRNEEDANAME	
+3671999036	True	TraversalChanger_Example	[WOTC] Traversal Changer : Example	TRNEEDANAME	3671995954
+3291623342	True	AvatarPsiAmp	[WotC] Avatar Psi Amp	Leongwj	2363075446,2971495164
+3666867297	True	WOTCShowMeTheAP	[WOTC] Show Me The AP	SurferJay	3683264168
+3683264168	True	WOTCShowMeTheAPGARBridge	[WOTC] Show Me The AP [Bridge: Gotcha Again Redux]	SurferJay	3002469584,3666867297
+3698234267	True	[WOTC]EclipsezrChimeraSquadParcels	[WOTC] Eclipsezr Chimera Squad Parcels	eclipsezr	1637404109
+3701526643	True	WOTCBreakthroughTime	[WOTC] Breakthrough Time	SurferJay	667104300
+3703262419	True	SmallMapsRemoval	Small Maps Removal	SeveN	
+3703389334	True	MoreFacilityBreakthroughs	More Facility Breakthroughs	Selmo	
+3706139879	True	ExtendedInformationRedux3	[WOTC] [BETA] Extended Information Redux	Tigrik	1134256495
+3707570556	True	MeristShredderFix	[WOTC] Shredder Fixes	M3r1st	
+3707654865	True	WOTCBuffDetails	[WOTC] Buff Details	SurferJay	
+3708752404	True	WOTCF1Shortcut	[WOTC] F1 Shortcut	SurferJay	934236622
+3710791132	True	WOTCAbilityShortcuts	[WOTC] Ability Shortcuts	SurferJay	
+3712095017	True	RemoteStartUnit	[WOTC] Remote Start Units	TRNEEDANAME	
+3713509015	True	CODMW_Farah_Ahmed_Karim	[WOTC] Farah Ahmed Karim - COD: Modern Warfare	Xirumy	1134256495
+3714389396	True	WOTCPoolWalker	[WOTC] Pool Walker	SurferJay	
+3717872765	True	StrongerSoulSteal	[WotC] Stronger Soul Steal	Leongwj	
+3720645826	True	X2_MapLargeScout	Map: Large Scout	arch	1134256495,1637404109
+3722415083	True	DefaultWeaponColorRestored	Default Weapon Color Restored (WOTC)	OnyxLock	1134256495
+3723604866	True	WOTC_BD_EventQueueFix	[WOTC] Flying Doesn't Pause Projects	BlackDog	1134256495
+3723760517	True	Kexxfemaleclothingpackunlocker	[WOTC] Female clothing pack unlocker	Kinsect	1586643354,2688627224,3557830668
+3724972284	True	StunGrenade	[WOTC] Stun Grenade	[OG]CombatMedic02	
+3728376477	True	InstantAutopsyInfo	[WOTC] Instant Research Requirements	Tigrik	
+3731747818	True	BTH2	[WOTC] Bond To Header 2: Configurable Offsets and Spacing	Osito2Dancer	1134256495,667104300
+3733716741	True	CommanderHere_REDUX	[WOTC]  I'm the commander here REDUX	Kei	667104300,2550561145
+3734202351	True	VirtualRange	Virtual Range 2026 [LWOTC/CI - Compatible]	EasyName12345	1134256495
+3735014625	True	CampaignNotesMod	Campaign Notes Mod	EasyName12345	1134256495,667104300
+3736337210	True	WOTC_BD_TacticalDarkEvents	[WOTC] Dark Events in Commander HUD	BlackDog	3505513412,1134256495
+3736573340	True	VanillaandKitbashRedux	[WOTC] Vanilla and Kitbash Redux	Kinsect	
+3736802266	True	Wotc3To1	[WOTC] 3-to-1 Upgrades	copyrite	
+3737250500	True	WOTCTacticalSquadHUD	[WOTC] Tactical Squad HUD	SurferJay	1134256495
+3737566598	True	X2_TacticalMapProjection	[WOTC] Tactical Map Projection	arch	1134256495
+3739236610	True	WOTCEnhancedSitrepUI	[WOTC] Enhanced Sitrep UI	SurferJay	
+3739636065	True	MultipleSitreps_REDUX	[WOTC] Multiple Sitreps REDUX	Kei	667104300,3739236610
+3740606425	True	WOTCSecondWaveDefaults	[WOTC] Second Wave Defaults	SurferJay	1134256495
+3740655837	True	StartingEngineer	[WOTC] Starting Engineer - Lily Shen	[OG]CombatMedic02	
+3741805788	True	WOTCConfigurableKillshots	[WOTC] Configurable Killshots	SurferJay	
+3742539603	True	TacticalUI_REDUX	[WOTC] Tactical Armory UI REDUX	Kei	
+3749258141	True	WOTCSaboteur	[WOTC] Saboteur	SurferJay	1134256495
+3750594110	True	WotCBallisticShields	[WOTC] Ballistic Shields Redux	Max	1134256495,2569592723
+3751460805	True	WOTCCovertEditor	[WOTC] Covert Editor	SurferJay	
+3752172917	True	WOTC_BD_RemoveMissingModsRedux	[WOTC] Remove Missing Mods : Redux	BlackDog	
+3752208749	True	DarkEventDuration	[WOTC] Dark Event Duration	lordabizi	
+3752274529	True	WOTCTrulyInstantPGProjects	[WOTC] Truly Instant Proving Grounds Projects	SurferJay	
+3752364240	True	WOTCStrategicShortcuts	[WOTC] Strategic Shortcuts	SurferJay	1134256495
+3757566963	True	FilterMenus_REDUX	[WOTC] Filter Menus REDUX	Kei	
+3762097739	True	WOTCCovertXPTuner	[WOTC] Covert XP Tuner	SurferJay	
+3766130425	True	WOTCCombatIntelligenceForAll	[WOTC] Combat Intelligence for All	paperboy	1134256495,667104300
+3766131235	True	WOTCCharacterPoolSourceControl	[WOTC] Character Pool Source Control	paperboy	667104300,1134256495,3768115909
+3766131728	True	WOTCEnhancedOrderArtOfWar	[WOTC] Enhanced Order: Art of War	paperboy	1134256495
+3768115909	True	WOTCCalmPersonality	[WOTC] Calm Personality	SurferJay	
+3768750651	True	WOTCInvisibleHelmetsPlus	[WOTC] Invisible Helmets+	SurferJay	1134256495,2381344558
+3775978160	True	WOTCChosenTraitsUIRedux	[WOTC] Chosen Traits UI Redux	SurferJay	1134256495
+3775981048	True	WOTCChosenRechosen	[WOTC] Chosen Rechosen	SurferJay	1134256495
+3782636468	True	WOTC_improvement_manager	[WOTC] Equipment Manager	Transiberian	
+3782651464	True	WOTC_ModEverythingBridge	[WOTC] Mod Everything Bridge	Transiberian	3782636468,1127491931
+3788619284	True	TemplarPsiColorMod	[WOTC] Templar Psi Blade & Ability Colors	ahddl9929	1091135816,1133948141,1796402257,1124064427
+3789663962	True	NewFacility_Datacenter	[WotC]Data Center-NewFacility	Alterd-Rushnano	1134256495
+0	True	jepFixes	jepFixes	Unknown	
+1858331474	True	EggsaltAndBradford	[OLD] XCOM EW EXALT & Central Outfits	Max	
+656115338	True	qUIck_FLG	qUIck_FLG	Zyxpsilon	
+1079953981	True	Augments	Augments: XCOM Prosthetics	Spart117MC	
+1365024614	True	AugmentsWotC	Augments: WOTC Prosthetics	Spart117MC	1125697296
+1373823499	True	MultipleFactionSoldierClasses	Multiple Faction Soldier Classes	PZ	
+1571783474	True	CoDBO3PlayerVoicePack	CoD Black Ops III Player Voice Pack	CapRum	
+2729972570	True	MW2_Shadow_Company_Voicepack	[WOTC] MW2 Shadow Company Voicepack	The Unslain Dragon	
+3745547279	True	HunterRifles	[WOTC] Hunter Rifles Redux	Max	
+1128848767	True	GrimStyleArmorWOTC	[WOTC] GrimStyle Armor	Yoshiluv90	878158600
+3799514686	True	BattleChatter	Combat Log v2.2	菜鸟	667104300
+3800744283	True	CiviliansRun	[WOTC] No Civilian Walk	tac	1134256495
+1147263004	True	StopSuppressingMeleeFix	Stop Suppressing The Lost AI Fix	Juravis	
+2011007357	True	CooldownBondmateAbilities	[WOTC] Cooldown Teamwork	NotSoLoneWolf	
+2452144856	True	WOTC_SingleBuildCheck	Strategy Overhaul: Prototype Armoury Companion - Individual Build Check	TeslaRage	
+2939871081	True	NovaseerEMRRebalance	[WOTC] Even More Robots Rebalance	novaseer	1779437601,1789085465
+3154891362	True	HunkerPatch	Tac's Hunker Patch	tac	
+3281380912	True	ShutUpAboutTheRelaysTygan	[WoTC] I know about the Relays Tygan!	AgRipnus	
+3450313738	True	PsiHavoc	Psi Havoc	Destrudo	
+3637472501	True	FTBFasterInfiltration	[WOTC] Faster Infiltration Times	FearTheBunnies	
+2337729548	True	EncounterListReplacerWOTC	Encounter List Replacer WOTC	h4ilst0rm	
+3013744547	True	EnemyModDefenseReduction	[WOTC] Enemy Mod Balance Changes	Rather Incoherent	
+3034030070	True	UniversalEnemyCompatibilityPatch	[WOTC] Universal Enemy Compatibility Patch	Rather Incoherent	2337729548
+3339650949	True	PsychomancerSpec	Amalgamation: Psychomancer Specialization(Secondary)	Drumax	1708182350,2428993550,2993787875
+3339659209	True	KinetomancerSpec	Amalgamation: Kinetomancer Specialization(Secondary)	Drumax	1708182350,2428993550,2993787875
+3357489959	True	BloodmancerSpec	Amalgamation: Bloodmancer Specialization(Secondary)	Drumax	1708182350,1789085465,1802427204,2428993550,2993787875
+3605061931	True	FlamemancerSpec	Amalgamation: Flamemancer Specialization(Secondary)	Drumax	2428993550,2993787875,1708182350
+3605080638	True	StormmancerSpec	Amalgamation: Stormmancer Specialization(Secondary)	Drumax	2428993550,2993787875,1708182350
+3605095442	True	TelemancerSpec	Amalgamation: Telemancer Specialization(Secondary)	Drumax	1708182350,2428993550,2993787875
+3658845926	True	AndroctonusSpec	Amalgamation: Androctonus Specialization(Primary)	Drumax	1993868715,2428993550,2993787875,3255703451
+3658852038	True	AtraxSpec	Amalgamation: Atrax Specialization(Primary)	Drumax	1789085465,1802427204,1993868715,2428993550,2993787875,3255703451
+3664901937	True	InterceptorSpec	Amalgamation: Interceptor Specialization(Primary)	Drumax	1126071432,2428993550,2993787875,3255703451
+0	True	jepNoCoverGrabs	jepNoCoverGrabs	Unknown	
+0	True	jepReusePCS	jepReusePCS	Unknown	
+0	True	jepGTSFilter	jepGTSFilter	Unknown	
+3808564812	True	WOTC_Equal_XP	[WOTC] Equal XP	Preston	1134256495
+1215333362	True	WOTCReusableHunterAxe	[WOTC] Reusable Hunter Axe	-bg-	
+1539496987	True	DontUnequipCovertOps	Dont Unequip	Musashi	1134256495
+1662019265	True	MoreChosenWeaponAbilities	[WOTC] Extra Abilities for Chosen Weapons	Iridar	1134256495
+3810810829	True	X2_MissionCaptureZone	Mission: Control Point	arch	1134256495
+3813053768	True	EvenMoreAbilitiesForChosenWeapons	[WotC] Even More Abilities For Chosen Weapons	Leongwj	1134256495,2363075446,3675927971
+3813477158	True	WOTC_BuildItemsMenuSortingFix	[WOTC] Build items menu sorting fix	pgg12	
+3817729073	True	DebugCameraRedux	[WOTC] Debug Camera Redux	Kei	
+3817769424	True	QuietCommand	Quiet Command - Mute Bradford, Shen and Tygan (Base Game)	NEPTUNEXXI	
+3818382586	True	FastSaveLoad	[WOTC] Fast Save/Load List	Darkness devil	
+3818382631	True	BlackMarketNoPhoto	[WOTC] Black Market - Optimization	Darkness devil	
+3818382710	True	zzzBetterF1	[WOTC] Better F1 Unit Info Screen	Darkness devil	934236622,667104300
+3818392160	True	ResearchTreeCiv	[WOTC][LWOTC] Research Tree (Civ style) + Wiki | 2.3.2	Darkness devil	1134256495
+3818445197	True	x2locWeaponCatNames	[WOTC] x2loc Weapon Cat Names	ZZZZY	1134256495,2569592723
+3820228421	True	CommandsUI	[WOTC] Commands UI	ZZZZY	1134256495
+3822004642	True	TraceBufferFix	[WOTC] Trace Buffer Fix	Qwerty	
+3822286199	True	WOTCAutomatedLoadoutSaver	[WOTC] Automated Loadout Manager - Fixed	⚝氷川 鏡華⚝	
+3825121780	True	SolaceFix	Solace Bloat Fix	Whakomatic	
+0	True	jepClassWeights	jepClassWeights	Unknown	
+0	True	jepCovertBlock	jepCovertBlock	Unknown	
+1431740015	True	RoboticSpectre	[WOTC] Robotic Spectre	Udaya	
+1489268865	True	MorePsionicUnits	[WOTC] More Psionic Units	Udaya	
+1728797464	True	AStrongerADVENT	[WOTC] A Stronger ADVENT	Boundir	1126623381
+2552974509	True	AssTroopers	[WoTC]ADVENT Assault Troopers	Claus The Impeder	
+2810261755	True	WOTCIridarManualLoadoutManager	[WOTC] Iridar's Loadout Manager	Iridar	1134256495
+3797392193	True	MeristMoreGremlinAnims	[WOTC] More Gremlin Animations	M3r1st	
+3836474398	True	XCOM2CODBO3NomadSquadmate	[WOTC] XCOM 2 - Nomad Squadmate (Call of Duty: Black Ops III)	[Mango Pirate]	
+3838779535	True	EXP_WPHUD_REDUX	[WOTC]Extended WeaponHUD REDUX	Kei	
+3844617430	True	RemoveUpgradesfromeverything	[WOTC] Remove Everything from Everything	Drakten	
+3845616141	True	X2_MapIncline	Map: Incline	arch	1637404109,1140305914
+3846462247	True	ClassRosterPanel	[WOTC] Class Roster Panel	Drakten	1134256495
