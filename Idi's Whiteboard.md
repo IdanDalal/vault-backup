@@ -3,6 +3,9 @@ https://marvelwatchlist.com
 Claudia & Slopcore; The Death Of Pop Music: (Working As Intended) AI Music
 https://www.youtube.com/watch?v=Zt9oxTrU24M
 
+The Almighty Nerd
+https://www.youtube.com/watch?v=B4eFE4uHmFU
+
 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 https://huggingface.co/tencent/OmniEVIE-4B
 https://thinkingmachines.ai/news/inkling-2-mini/
