@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "jep, new session from the handoff 12-18: pass 1 plan (intake of his 12-18 words, sweeps, rebuild list), chorus look test (I-001 ruled Both), then pass 1. Idi: open a new session with the handoff line; I-002 (pad to 5:00) still waits on his tap"
-ball: jep
-cost_min: 5
+next: "Idi: read the pass 1 plan and approve or correct it (3 decisions, jep picks marked); tap I-002 on /rulings. jep on his word: engine element log at green light, then pass 1a (48 h), chorus look test for 1b"
+ball: Idi
+cost_min: 10
 value: high
 effort: high
 last: 2026-12-18
-entry: "[[projects/AIMV/process-2026-12-16/handoff-2026-12-18|handoff 12-18]]"
+entry: "[[projects/AIMV/process-2026-12-16/pass1-plan-2026-12-18|pass 1 plan 12-18]]"
 telos: "Current Focus 1"
 ---
 
@@ -24,6 +24,7 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **State 12-17**: Idi watched film p46 whole for the first time: "a mixed bag of highs and lows", "mostly regression and downgrades"; games, train tracks and receipts hold; the pie chart, logos, eight heads and the hand with the lamp look like placeholders; "THE KIDS JUST PASTE" lost the layout he typed. He ordered predicted notes from his past notes before he writes detailed ones, and asked for a rulings and concerns section on the control room. Done 12-17: control room task starts by itself (he stored the password), 1080p film with sound, two record agents building his rubric and the registers of rulings, exact specs, discarded approaches and conflicts, critic brief written. Measured 12-16: two render workers give different pixels, one worker is bit-identical. [[projects/AIMV/process-2026-12-16/handoff-2026-12-17|handoff 12-17]], [[projects/AIMV/process-2026-12-16/idi-words-2026-12-17|his words 12-17]].
 - **State 12-17, afternoon (domino 1)**: two critics predicted his notes on p46 from his past words: 58 cards on the control room page `/predict` with frame, clip with sound and three taps. Hold-out score against his 12-17 words: 1 of 9 clean, 4 partial, 4 in the opposite direction (praised the paste gag, the eight heads, the lantern hand; rejected the games); 1 of 3 rejects on something he called good. The critics catch broken specs (12 of 67) and miss how finished a thing looks. Paste miss traced to a register summary that dropped his word "duplicated". [[projects/AIMV/process-2026-12-16/predict-p46-score-2026-12-17|predict score 12-17]].
 - **State 12-18**: Idi tapped all 58 predicted notes (100 minutes; jep had said 15): 52 right (18 agree, 34 already knew), 2 wrong. 34 notes he had already given were broken again in p46: "I should ONLY EVER tell you things ONCE." He corrected 12-17: the games are unfinished; the v5 arcade base is what he called good. Domino 2 built: `http://127.0.0.1:8777/rulings` (registers of his words, intake that holds conflicting, repeated and direction-changing orders, concerns, direction meter). His taps 14:59 to 15:03: I-001 light choruses = Both (dark lock holds, choruses get a look test first); all three concerns agreed (rebuild weakest parts, rule check and sweeps before his eyes, review only changed windows); I-002 pad to 5:00 still held. [[projects/AIMV/process-2026-12-16/handoff-2026-12-18|handoff 12-18]]. [[projects/AIMV/process-2026-12-16/idi-words-2026-12-18|his taps 12-18]].
+- **State 12-18, evening (pass 1 plan)**: his 12-17 and 12-18 words entered as 58 intake rows (I-003 to I-060, each verified equal to his text). Sweeps on p46: the naked-cut sweep works (3 of 3 of his hits, plus one new at 186.3 s); border, dark-on-dark and short-gag sweeps failed on pixels and move to an engine log of every element at green light. Earlier versions found for checkmarks, paste, board to phone, tricks, games, fractal, light choruses, counter; icons have no better earlier version. Plan: pass 1a (9 non-chorus sections, 3 rebuilds, the fractal restored, 48 h) now, pass 1b (choruses) after his look-test tap; nothing built. [[projects/AIMV/process-2026-12-16/pass1-plan-2026-12-18|pass 1 plan 12-18]].
 - **v6 review page**: https://claude.ai/artifact/32JTp5qEwKetPxLsk5a7Y4
 - **v6 room**: https://claude.ai/artifact/69Z3XBWDDu5XiHmqruYX1U
 - **Decision page (v4)**: https://claude.ai/artifact/5hyoV9n9kAUw1W65f9j7Bb
