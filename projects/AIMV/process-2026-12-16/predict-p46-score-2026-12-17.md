@@ -59,5 +59,22 @@ Verdict: weak simulator on how finished things look; usable on broken specs.
 
 ## Not done
 
-- Domino 2 (rulings and concerns panel) and domino 3 (pass 1).
+- Domino 3 (pass 1). Domino 2 built 12-18, see below.
 - Clips were cut once from p46; a new film needs `python -I tools\build_predictions.py` again.
+
+## 12-18: his taps revise the score
+
+Source: [[projects/AIMV/process-2026-12-16/idi-words-2026-12-18|his taps and words 12-18]].
+
+| Measure | 12-17 reading | 12-18, from his taps |
+|---|---|---|
+| Predictions right | not measured | 52 of 57 tapped (18 agree, 34 already knew) |
+| Predictions wrong | not measured | 2 rejected outright (c1-N26 meaningless, c2-N8 frame-freeze non-issue); 3 disagrees name the problem differently |
+| Rejects on things he called good | 1 of 3 (games) | 0 of 3: he corrected 12-17 (his words: You're correct to say I judge this "unfinished") |
+| Hold-out (his 9 named items) | 1 clean, 4 partial | unchanged: the critics still miss craft level |
+| Told before, broken again in p46 | not measured | 34 |
+| His review time | jep estimate 15 min | 100 min (12:10 to 13:50), text on 31 cards |
+
+Reading: the critics are a reliable rule checker (his own rules, 91 % right) and a weak finish judge. Misses he named: phone text flipped 90 degrees with PROMPT vanishing (c1-N9, no critic saw it); the vine (c2-N31: the critic saw "a line that does nothing" and missed that it is a black vine on black).
+
+Domino 2 built the same day: `http://127.0.0.1:8777/rulings`, control room commit `5aa431e`. Two of his 12-18 asks held for his ruling: I-001 light choruses in a dark film (reopens U108, U95), I-002 pad to 5:00 (collides with R34, no silent frames).

@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: open http://127.0.0.1:8777/predict, read the score box, tap the 58 cards (keys 1/2/3, j/k), text only for decisions. Then jep: domino 2, the rulings and concerns panel (full quotes, never summaries), then pass 1"
+next: "Idi: open http://127.0.0.1:8777/rulings, tap the 2 held orders (light choruses, pad to 5:00) and the 3 concerns. Then jep: pass 1 plan from the 52 confirmed notes, his 31 texts and the sweeps"
 ball: Idi
-cost_min: 15
+cost_min: 10
 value: high
 effort: high
-last: 2026-12-17
-entry: "[[projects/AIMV/process-2026-12-16/predict-p46-score-2026-12-17|predict score 12-17]]"
+last: 2026-12-18
+entry: "[[projects/AIMV/process-2026-12-16/idi-words-2026-12-18|his taps 12-18]]"
 telos: "Current Focus 1"
 ---
 
@@ -23,6 +23,7 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **State 12-16, evening**: Idi approved the plan with jep's picks on D1 to D7. Done the same day: first cleanup (D: 54.1 to 176.7 GB free, every file logged), control room v1 live at `http://127.0.0.1:8777` (PC light that turns red by itself when XCOM runs, film map, board, agents, tokens, shelf; render and join scripts refuse on yellow and red), and addendum 1 from three online research agents (19 changes adopted, rulings R1 to R3 for Idi). Pass 1 waits on his notes on film p46. [[projects/AIMV/process-2026-12-16/aimv-process-plan-addendum-2026-12-16|addendum 1]].
 - **State 12-17**: Idi watched film p46 whole for the first time: "a mixed bag of highs and lows", "mostly regression and downgrades"; games, train tracks and receipts hold; the pie chart, logos, eight heads and the hand with the lamp look like placeholders; "THE KIDS JUST PASTE" lost the layout he typed. He ordered predicted notes from his past notes before he writes detailed ones, and asked for a rulings and concerns section on the control room. Done 12-17: control room task starts by itself (he stored the password), 1080p film with sound, two record agents building his rubric and the registers of rulings, exact specs, discarded approaches and conflicts, critic brief written. Measured 12-16: two render workers give different pixels, one worker is bit-identical. [[projects/AIMV/process-2026-12-16/handoff-2026-12-17|handoff 12-17]], [[projects/AIMV/process-2026-12-16/idi-words-2026-12-17|his words 12-17]].
 - **State 12-17, afternoon (domino 1)**: two critics predicted his notes on p46 from his past words: 58 cards on the control room page `/predict` with frame, clip with sound and three taps. Hold-out score against his 12-17 words: 1 of 9 clean, 4 partial, 4 in the opposite direction (praised the paste gag, the eight heads, the lantern hand; rejected the games); 1 of 3 rejects on something he called good. The critics catch broken specs (12 of 67) and miss how finished a thing looks. Paste miss traced to a register summary that dropped his word "duplicated". [[projects/AIMV/process-2026-12-16/predict-p46-score-2026-12-17|predict score 12-17]].
+- **State 12-18**: Idi tapped all 58 predicted notes (100 minutes; jep had said 15): 52 right (18 agree, 34 already knew), 2 wrong. 34 notes he had already given were broken again in p46: "I should ONLY EVER tell you things ONCE." He corrected 12-17: the games are unfinished; the v5 arcade base is what he called good. Domino 2 built: `http://127.0.0.1:8777/rulings` (registers of his words, intake that holds conflicting, repeated and direction-changing orders, concerns, direction meter). Held for his tap: I-001 light choruses in a dark film, I-002 pad to 5:00. [[projects/AIMV/process-2026-12-16/idi-words-2026-12-18|his taps 12-18]].
 - **v6 review page**: https://claude.ai/artifact/32JTp5qEwKetPxLsk5a7Y4
 - **v6 room**: https://claude.ai/artifact/69Z3XBWDDu5XiHmqruYX1U
 - **Decision page (v4)**: https://claude.ai/artifact/5hyoV9n9kAUw1W65f9j7Bb
