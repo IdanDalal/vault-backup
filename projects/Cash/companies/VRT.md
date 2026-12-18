@@ -8,7 +8,7 @@ earmark_pct: 0
 earmark_for: ""
 status: active
 shares: 1
-last_price: 181.13
+last_price: 190.33
 conviction: "Power + cooling for every AI rack"
 cut_reason: ""
 reentry_trigger: ""
