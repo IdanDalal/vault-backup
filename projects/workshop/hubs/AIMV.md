@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: read the pass 1 plan and approve or correct it (3 decisions, jep picks marked); tap I-002 on /rulings. jep on his word: engine element log at green light, then pass 1a (48 h), chorus look test for 1b"
-ball: Idi
+next: "jep, new session from handoff 12-18b: pass 1a (register gaps, engine element log at green, 2 builders on class, tricks, games, verse 4 + fixes, outro tail; gates; p47; review of changed windows). Idi: open a new session with the handoff line; later pick 1 of 2 tails by ear and tap the chorus look test"
+ball: jep
 cost_min: 10
 value: high
 effort: high
 last: 2026-12-18
-entry: "[[projects/AIMV/process-2026-12-16/pass1-plan-2026-12-18|pass 1 plan 12-18]]"
+entry: "[[projects/AIMV/process-2026-12-16/handoff-2026-12-18b|handoff 12-18b]]"
 telos: "Current Focus 1"
 ---
 
@@ -25,6 +25,7 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **State 12-17, afternoon (domino 1)**: two critics predicted his notes on p46 from his past words: 58 cards on the control room page `/predict` with frame, clip with sound and three taps. Hold-out score against his 12-17 words: 1 of 9 clean, 4 partial, 4 in the opposite direction (praised the paste gag, the eight heads, the lantern hand; rejected the games); 1 of 3 rejects on something he called good. The critics catch broken specs (12 of 67) and miss how finished a thing looks. Paste miss traced to a register summary that dropped his word "duplicated". [[projects/AIMV/process-2026-12-16/predict-p46-score-2026-12-17|predict score 12-17]].
 - **State 12-18**: Idi tapped all 58 predicted notes (100 minutes; jep had said 15): 52 right (18 agree, 34 already knew), 2 wrong. 34 notes he had already given were broken again in p46: "I should ONLY EVER tell you things ONCE." He corrected 12-17: the games are unfinished; the v5 arcade base is what he called good. Domino 2 built: `http://127.0.0.1:8777/rulings` (registers of his words, intake that holds conflicting, repeated and direction-changing orders, concerns, direction meter). His taps 14:59 to 15:03: I-001 light choruses = Both (dark lock holds, choruses get a look test first); all three concerns agreed (rebuild weakest parts, rule check and sweeps before his eyes, review only changed windows); I-002 pad to 5:00 still held. [[projects/AIMV/process-2026-12-16/handoff-2026-12-18|handoff 12-18]]. [[projects/AIMV/process-2026-12-16/idi-words-2026-12-18|his taps 12-18]].
 - **State 12-18, evening (pass 1 plan)**: his 12-17 and 12-18 words entered as 58 intake rows (I-003 to I-060, each verified equal to his text). Sweeps on p46: the naked-cut sweep works (3 of 3 of his hits, plus one new at 186.3 s); border, dark-on-dark and short-gag sweeps failed on pixels and move to an engine log of every element at green light. Earlier versions found for checkmarks, paste, board to phone, tricks, games, fractal, light choruses, counter; icons have no better earlier version. Plan: pass 1a (9 non-chorus sections, 3 rebuilds, the fractal restored, 48 h) now, pass 1b (choruses) after his look-test tap; nothing built. [[projects/AIMV/process-2026-12-16/pass1-plan-2026-12-18|pass 1 plan 12-18]].
+- **State 12-18, 17:15**: Idi approved the pass 1 plan: "Plan looks good. I ain't waitin' 4-5 days, so start B now. Your picks are fine." Pass 1a (48 h, 9 sections) starts next session; I-002 ruled (8 s instrumental tail, 2 tails by ear); gag floor 27 px. [[projects/AIMV/process-2026-12-16/handoff-2026-12-18b|handoff 12-18b]].
 - **v6 review page**: https://claude.ai/artifact/32JTp5qEwKetPxLsk5a7Y4
 - **v6 room**: https://claude.ai/artifact/69Z3XBWDDu5XiHmqruYX1U
 - **Decision page (v4)**: https://claude.ai/artifact/5hyoV9n9kAUw1W65f9j7Bb

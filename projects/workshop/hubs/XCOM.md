@@ -3,7 +3,7 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Open AML once and close it without launching (registers the 17 new mods), then tell jep"
+next: "Play: load the Avenger save, tick the 12-line list in ticklist-new-mods-2026-12-18, then tell jep"
 ball: Idi
 value: high
 effort: high
@@ -19,6 +19,7 @@ XCOM 2 War of the Chosen campaign on the HQ PC. Legend + Beta Strike, save-scumm
 
 - **Done means**: the campaign runs and gets played.
 - **Next**: [[projects/XCOM/prelaunch-2026-11-30|pre-launch checklist]] (6 ticks: AML, red marks, load the Avenger save "Operation Wobbling Cry", Integrated Warfare, autofill). Still open from 11-15: 'AK-47 Type 1' in a rifle soldier's Armory list, yes or no. Drop zone jep can read: `D:\work\screens\XCOM`.
+- **State 12-18 (b)**: all 18 new mods active in AML (1,102 of 1,107), 0 red marks. Settings list: [[projects/XCOM/ticklist-new-mods-2026-12-18|tick list 12-18]].
 - **State 12-18**: 5 replaced mods off in AML (1,084 of 1,089 active); 17 new mods downloaded, not yet registered by AML. Tyrant counter-plan [[projects/XCOM/tyrant-2026-12-18|Tyrant 12-18]]: primary-slot sniper rifles only, kill it first, immobilize useless. Dynamic Stats: turn off Defense and Dodge gains. Camera & Next Soldier Control now works with Gotcha (author 12-17).
 - **State 12-17**: 22 new mod links vetted in [[projects/XCOM/new-mods-2026-12-17|new mods 12-17]]: 17 add now, 5 wait (Gotcha-incompatible camera mod, Blue Mag REDUX vs guns in the save, GTS preview vs jepGTSFilter, OTS camera, perf patch). TPS stays (Viper patches it). jep does the AML side after the subscribe.
 - **State 12-01**: PCS ruling B applied (Hacking 15/25/40, Psi offense 53/61/72). first session after the 11-30 changes verified: 29 of 34 checks holding from log/profile/save, 0 real failures (2 cosmetic mod defects), 0 AML red marks.
