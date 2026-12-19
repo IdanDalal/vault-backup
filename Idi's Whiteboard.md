@@ -32,6 +32,7 @@ You can now close this terminal with Ctrl+D, or press Enter to restart.
 Mods to remove:
 1. Manual Reveal
 2. Blue Advent mag weapons
+3. increasing stats
 
 
 Tom Bilyeu
