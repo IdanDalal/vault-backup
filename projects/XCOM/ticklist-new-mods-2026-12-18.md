@@ -19,7 +19,7 @@ Load your last Avenger save, then Options > Mod Settings. Tick as you go.
 - [x] 5. Accurate LOS Preview: top-right button row ON
 - [x] 6. Complete Speed Control: set the sliders once (Stop Wasting My Time stays and stacks)
 - [x] 7. Fire Spread: lower the spread speed (one user reports heavy FPS loss)
-- [ ] 8. SquadMove: check the left-mouse hold time (0.30 s default) so a slow click does not move the squad
+- [x] 8. SquadMove: check the left-mouse hold time (0.30 s default) so a slow click does not move the squad
 
 ## During the first mission
 
