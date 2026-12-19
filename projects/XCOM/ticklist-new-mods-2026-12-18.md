@@ -14,7 +14,7 @@ Load your last Avenger save, then Options > Mod Settings. Tick as you go.
 
 - [ ] 1. Dynamic Stats: UNTICK "Gain Dodge" and "Gain Defense" (jep rec: each enemy miss can add +5 of each up to 95; the rest stays)
 - [ ] 2. Gotcha Again Redux, "Miss Click Protection Settings": TICK "Disable Miss Click Protection" (the Camera mod already removes its click delay; this stops the leftover code from erroring on every click)
-- [ ] 3. Tactical Options: Overwatch All OFF, Overwatch Others OFF (Overwatch All Plus replaces them)
+- [x] 3. Tactical Options: Overwatch All OFF, Overwatch Others OFF (Overwatch All Plus replaces them)
 - [ ] 4. 3Ring's Bugfixes: Fast lists ON, Geoscape icons ON, MCM tooltips ON; click fix and ultrawide fix OFF
 - [ ] 5. Accurate LOS Preview: top-right button row ON
 - [ ] 6. Complete Speed Control: set the sliders once (Stop Wasting My Time stays and stacks)
