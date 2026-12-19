@@ -33,30 +33,3 @@ Mods to remove:
 1. Manual Reveal
 2. Blue Advent mag weapons
 3. increasing stats
-
-
-Tom Bilyeu
-Unsupervised Learning
-Nate Hagens
-Nate B Jones
-AI Explained
-All-In Podcast
-Peter H. Diamandis
-Sam Harris
-David Shapiro
-Lex Fridman
-Chris Williamson
-The Ezra Klein Show
-Simon Dixon
-Yuval Noah Harari
-Dwarkesh Patel
-NonCompete
-The Stories We Tell w/ Ryan Hodes
-80,000 Hours
-AI In Context
-Species | Documenting AGI
-Odysseas
-No Boilerplate
-Theo - t3․gg
-Ben Davis
-David Heinemeier Hansson
