@@ -32,3 +32,7 @@ You can now close this terminal with Ctrl+D, or press Enter to restart.
 - [ ] Electro Wizard (9)
 - [ ] Kinetomancer (11)
 
+Mods to remove:
+1. Manual Reveal
+2. Blue Advent mag weapons
+3. 
