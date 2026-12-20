@@ -24,7 +24,6 @@ You can now close this terminal with Ctrl+D, or press Enter to restart.
 **Secondary** (51)
 - [ ] Stygian Slayer (1)
 - [ ] Plunderer (3)
-- [ ] Swash (3)
 - [ ] Blademaster (4)
 - [ ] Electro Wizard (9)
 - [ ] Kinetomancer (11)
