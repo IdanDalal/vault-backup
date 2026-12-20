@@ -20,7 +20,7 @@ Input for Idi's regroup (his words 12-19: "we keep wasting tokens on generating 
 | verse 4 | 15 | one census |
 | outro+tail | 10 | one census |
 
-- Total fresh censuses: 39. Faults listed per census: 19 to 55. Stop rows per census: 3 to 23.
+- Total fresh censuses: 37 (corrected 12-20 from 39). Faults listed per census: 19 to 55. Stop rows per census: 3 to 23.
 - No window met the stop rule (zero told-before, zero sung-word faults) in 9 rounds.
 
 ## Where the stop rows came from

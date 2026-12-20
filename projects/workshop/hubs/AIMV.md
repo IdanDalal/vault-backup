@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: watch p47 (watch list, 5:00, 1080p, ending B), then tap the review page http://127.0.0.1:8777/static/review-p47.html (14 windows, ~24 min). Then the regroup, new session: start from regroup-evidence-2026-12-20.md"
+next: "Idi: new session, the regroup: start from regroup-brief-2026-12-20.md (7 rulings, jep picks marked); p47 notes recovered and sorted"
 ball: Idi
-cost_min: 30
+cost_min: 20
 value: high
 effort: high
 last: 2026-12-20
-entry: "[[projects/AIMV/process-2026-12-16/regroup-evidence-2026-12-20|regroup evidence 12-20]]"
+entry: "[[projects/AIMV/process-2026-12-16/regroup-brief-2026-12-20|regroup brief 12-20]]"
 telos: "Current Focus 1"
 ---
 
@@ -26,7 +26,7 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **State 12-18**: Idi tapped all 58 predicted notes (100 minutes; jep had said 15): 52 right (18 agree, 34 already knew), 2 wrong. 34 notes he had already given were broken again in p46: "I should ONLY EVER tell you things ONCE." He corrected 12-17: the games are unfinished; the v5 arcade base is what he called good. Domino 2 built: `http://127.0.0.1:8777/rulings` (registers of his words, intake that holds conflicting, repeated and direction-changing orders, concerns, direction meter). His taps 14:59 to 15:03: I-001 light choruses = Both (dark lock holds, choruses get a look test first); all three concerns agreed (rebuild weakest parts, rule check and sweeps before his eyes, review only changed windows); I-002 pad to 5:00 still held. [[projects/AIMV/process-2026-12-16/handoff-2026-12-18|handoff 12-18]]. [[projects/AIMV/process-2026-12-16/idi-words-2026-12-18|his taps 12-18]].
 - **State 12-18, evening (pass 1 plan)**: his 12-17 and 12-18 words entered as 58 intake rows (I-003 to I-060, each verified equal to his text). Sweeps on p46: the naked-cut sweep works (3 of 3 of his hits, plus one new at 186.3 s); border, dark-on-dark and short-gag sweeps failed on pixels and move to an engine log of every element at green light. Earlier versions found for checkmarks, paste, board to phone, tricks, games, fractal, light choruses, counter; icons have no better earlier version. Plan: pass 1a (9 non-chorus sections, 3 rebuilds, the fractal restored, 48 h) now, pass 1b (choruses) after his look-test tap; nothing built. [[projects/AIMV/process-2026-12-16/pass1-plan-2026-12-18|pass 1 plan 12-18]].
 - **State 12-18, 17:15**: Idi approved the pass 1 plan: "Plan looks good. I ain't waitin' 4-5 days, so start B now. Your picks are fine." Pass 1a (48 h, 9 sections) starts next session; I-002 ruled (8 s instrumental tail, 2 tails by ear); gag floor 27 px. [[projects/AIMV/process-2026-12-16/handoff-2026-12-18b|handoff 12-18b]].
-- **State 12-20 (pass 1a closed)**: p47 joined (`D:\work\AIMVs\ours\pa-song\v7\film\PA-v7-film-p47-1080p.mp4`, 5:00.00, 1080p60 with the song, ending B measured 0.998 at the tail). Rebuilt: verse 1, class, late, fact, games, verse 4, outro + tail; kitchen, exam and the choruses as p46 (job K never started, ruling L23). Idi ruled B 12-19 ~22:00: two more rounds per window, then ship; regroup in a new session after he watches p47 (23 % of the weekly limit on day 1). 39 blind censuses; no window met the stop rule; last rounds not blind-checked. Look test: A for all three choruses (1b). Evidence for the regroup: [[projects/AIMV/process-2026-12-16/regroup-evidence-2026-12-20|regroup evidence]]. Leftovers: review page KNOWN notes; builder reports `D:\work\aimv-lab\pay-attention\reports\v7-pass1-P.md` and `-Q.md`.
+- **State 12-20 (pass 1a closed)**: p47 joined (`D:\work\AIMVs\ours\pa-song\v7\film\PA-v7-film-p47-1080p.mp4`, 5:00.00, 1080p60 with the song, ending B measured 0.998 at the tail). Rebuilt: verse 1, class, late, fact, games, verse 4, outro + tail; kitchen, exam and the choruses as p46 (job K never started, ruling L23). Idi ruled B 12-19 ~22:00: two more rounds per window, then ship; regroup in a new session after he watches p47 (23 % of the weekly limit on day 1). 37 blind censuses; no window met the stop rule; last rounds not blind-checked. Look test: A for all three choruses (1b). Evidence for the regroup: [[projects/AIMV/process-2026-12-16/regroup-evidence-2026-12-20|regroup evidence]]. Leftovers: review page KNOWN notes; builder reports `D:\work\aimv-lab\pay-attention\reports\v7-pass1-P.md` and `-Q.md`.
 - **v6 review page**: https://claude.ai/artifact/32JTp5qEwKetPxLsk5a7Y4
 - **v6 room**: https://claude.ai/artifact/69Z3XBWDDu5XiHmqruYX1U
 - **Decision page (v4)**: https://claude.ai/artifact/5hyoV9n9kAUw1W65f9j7Bb
