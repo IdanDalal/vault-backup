@@ -25,6 +25,12 @@ AKA
 Sydney Sweeney and the Return of the “Perfect Woman”
 https://youtu.be/4JXWTmCSAkw
 
+Why Being Someone’s “Girlfriend” Is A Prison
+https://youtu.be/ln_HRD7VqHI
+
+fantasy races are just humans in costumes
+
+
 
 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 https://huggingface.co/tencent/OmniEVIE-4B
