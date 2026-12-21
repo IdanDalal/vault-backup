@@ -3,9 +3,9 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: tap the verse 1 pilot page http://127.0.0.1:8777/static/timing-v1.html (1 look card with p47 compare + 5 timing cards); jep next: integrate his taps, blind census, his section review"
+next: "Idi: tap round 2 of the verse 1 pilot (1 card, 11.6 s clip with p47 compare) at http://127.0.0.1:8777/static/timing-v1.html; jep next: his tweaks, blind census, his verse 1 review"
 ball: Idi
-cost_min: 12
+cost_min: 3
 value: high
 effort: high
 last: 2026-12-20
@@ -29,6 +29,7 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **State 12-20 (pass 1a closed)**: p47 joined (`D:\work\AIMVs\ours\pa-song\v7\film\PA-v7-film-p47-1080p.mp4`, 5:00.00, 1080p60 with the song, ending B measured 0.998 at the tail). Rebuilt: verse 1, class, late, fact, games, verse 4, outro + tail; kitchen, exam and the choruses as p46 (job K never started, ruling L23). Idi ruled B 12-19 ~22:00: two more rounds per window, then ship; regroup in a new session after he watches p47 (23 % of the weekly limit on day 1). 37 blind censuses; no window met the stop rule; last rounds not blind-checked. Look test: A for all three choruses (1b). Evidence for the regroup: [[projects/AIMV/process-2026-12-16/regroup-evidence-2026-12-20|regroup evidence]]. Leftovers: review page KNOWN notes; builder reports `D:\work\aimv-lab\pay-attention\reports\v7-pass1-P.md` and `-Q.md`.
 - **State 12-20, evening (checks as code)**: Idi ruled the regroup ("Your picks are fine, start with the code checks"; budgets inform, never cap, U123). Built: twin probe (every lyric as it lands on screen), 20 checks, `checks.sh` report, control-room lock (film cards reach eyes only with a GREEN report). Calibrated on 25 census stop rows: gate stops 5, triage locates 12, 8 need another method. [[projects/AIMV/process-2026-12-16/checks-as-code-2026-12-20|checks as code 12-20]].
 - **State 12-20, night (verse 1 pilot)**: Idi: "go ahead with the verse 1 pilot". Red list at HEAD RED 80, 49 after two lead rulings in checks (S5 page turns, calculator blind spot) plus g4 B1 at rest only. Builder A GREEN on 9.333-27.74 (class plate registers its 23 words, HIS over 54 px, blot and INK census fixes); builder B GREEN on the W01 phone beat built to his words (NOW THE POCKET cleared at 27.74, whole phone in frame, lines 9-10 typed on its keyboard; room crane dropped, his call). Taps page waits on him. [[projects/AIMV/process-2026-12-16/verse1-pilot-2026-12-20|verse 1 pilot 12-20]].
+- **State 12-21 (verse 1 pilot round 2)**: his taps: lines 1-3 timing right (locked); phone beat "Close, tweak it" (too basic, phone to a side, "many other smaller phones"); calculator and line 5 must type letter by letter (S7/S8 told before). New gate checks W1/Y2 for sequential beats. Builders C and D coded during XCOM, rendered on green; combined branch pilot-v1-int GREEN on all of verse 1; round 2 card waits on his tap. [[projects/AIMV/process-2026-12-16/verse1-pilot-2026-12-20|verse 1 pilot]].
 - **v6 review page**: https://claude.ai/artifact/32JTp5qEwKetPxLsk5a7Y4
 - **v6 room**: https://claude.ai/artifact/69Z3XBWDDu5XiHmqruYX1U
 - **Decision page (v4)**: https://claude.ai/artifact/5hyoV9n9kAUw1W65f9j7Bb
