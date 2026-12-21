@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: tap round 2 of the verse 1 pilot (1 card, 11.6 s clip with p47 compare) at http://127.0.0.1:8777/static/timing-v1.html; jep next: his tweaks, blind census, his verse 1 review"
+next: "jep: build Idi's round 2 tweak (kids' messages: chat font, real lyric lines repeated messily), then blind census and his verse 1 review"
 ball: Idi
 cost_min: 3
 value: high
 effort: high
 last: 2026-12-20
-entry: "[[projects/AIMV/process-2026-12-16/verse1-pilot-2026-12-20|verse 1 pilot 12-20]]"
+entry: "[[projects/AIMV/process-2026-12-16/handoff-2026-12-21|handoff 12-21]]"
 telos: "Current Focus 1"
 ---
 
