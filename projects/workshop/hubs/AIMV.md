@@ -3,12 +3,12 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "jep: build Idi's round 2 tweak (kids' messages: chat font, real lyric lines repeated messily), then blind census and his verse 1 review"
+next: "Idi: tap card R3 on /static/timing-v1.html (the kids' texts: chat font, real lyric lines, messy pile; 7 s clip)"
 ball: Idi
 cost_min: 3
 value: high
 effort: high
-last: 2026-12-20
+last: 2026-12-21
 entry: "[[projects/AIMV/process-2026-12-16/handoff-2026-12-21|handoff 12-21]]"
 telos: "Current Focus 1"
 ---
@@ -30,6 +30,7 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **State 12-20, evening (checks as code)**: Idi ruled the regroup ("Your picks are fine, start with the code checks"; budgets inform, never cap, U123). Built: twin probe (every lyric as it lands on screen), 20 checks, `checks.sh` report, control-room lock (film cards reach eyes only with a GREEN report). Calibrated on 25 census stop rows: gate stops 5, triage locates 12, 8 need another method. [[projects/AIMV/process-2026-12-16/checks-as-code-2026-12-20|checks as code 12-20]].
 - **State 12-20, night (verse 1 pilot)**: Idi: "go ahead with the verse 1 pilot". Red list at HEAD RED 80, 49 after two lead rulings in checks (S5 page turns, calculator blind spot) plus g4 B1 at rest only. Builder A GREEN on 9.333-27.74 (class plate registers its 23 words, HIS over 54 px, blot and INK census fixes); builder B GREEN on the W01 phone beat built to his words (NOW THE POCKET cleared at 27.74, whole phone in frame, lines 9-10 typed on its keyboard; room crane dropped, his call). Taps page waits on him. [[projects/AIMV/process-2026-12-16/verse1-pilot-2026-12-20|verse 1 pilot 12-20]].
 - **State 12-21 (verse 1 pilot round 2)**: his taps: lines 1-3 timing right (locked); phone beat "Close, tweak it" (too basic, phone to a side, "many other smaller phones"); calculator and line 5 must type letter by letter (S7/S8 told before). New gate checks W1/Y2 for sequential beats. Builders C and D coded during XCOM, rendered on green; combined branch pilot-v1-int GREEN on all of verse 1; round 2 card waits on his tap. [[projects/AIMV/process-2026-12-16/verse1-pilot-2026-12-20|verse 1 pilot]].
+- **State 12-21, evening (round 3)**: his round 2 tap "Close, tweak it": only the kids' texts change (U124). Built by jep: chat font (Inter), the song's three do-it-for-me lines ("write it for me", "Please give me the answers", "Can you just do it for me?") four times each, shuffled and piled; requests keep their words. Checks GREEN on 26.5-32.683 (one allowance with his quote). Card R3 waits on his tap; then the blind census of verse 1. [[projects/AIMV/process-2026-12-16/handoff-2026-12-21|handoff 12-21]].
 - **v6 review page**: https://claude.ai/artifact/32JTp5qEwKetPxLsk5a7Y4
 - **v6 room**: https://claude.ai/artifact/69Z3XBWDDu5XiHmqruYX1U
 - **Decision page (v4)**: https://claude.ai/artifact/5hyoV9n9kAUw1W65f9j7Bb
