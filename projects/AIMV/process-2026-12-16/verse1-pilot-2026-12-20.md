@@ -10,7 +10,7 @@ status: waiting
 
 Idi 12-20: "go ahead with the verse 1 pilot". Window 9.333-32.683 s. Plan and lead log: `D:\work\aimv-lab\pa-video\scratch\lead\v7\pilot-v1\PLAN.md`.
 
-**Next move: Idi's taps** on `http://127.0.0.1:8777/static/timing-v1.html` (6 cards, about 12 min: 1 look card with a p47 compare, 5 timing cards).
+**Next move: Idi's tap** on `http://127.0.0.1:8777/static/timing-v1.html`, round 2 (1 card, 11.6 s clip with a p47 compare, about 3 min).
 
 ![[verse1-pilot-W01-sheet-2026-12-20.jpg]]
 *The W01 look clip, one frame every 0.5 s (26.0-33.0): lock beat, then lines 9-10 typed on the whole phone.*
@@ -45,3 +45,12 @@ Idi 12-20: "go ahead with the verse 1 pilot". Window 9.333-32.683 s. Plan and le
 - HE ISN'T DEAD streaks off right and is gone at 19.70, then appears on the sheet (his 11-05 one-space rule, "nothing materialises").
 - INK crosses FILL IN THE BLANK in flight near 19.8.
 - No fresh judge has accepted any beat yet; GREEN only means the gate checks found nothing.
+
+## Round 2, 12-21
+
+His round 1 taps: lines 1-3 "Timing right" (locked); phone beat "Close, tweak it" ("too basic... move the phone... maybe many other smaller phones"); lines 4-5 notes: calculator letters cyan cooling to white, paced to the singing; phone and lock "sequential processes". Lines 4-5 repeat S7 (11-30) and S8 (11-29): told before, and no check covered them.
+
+- New gate checks W1 whole word, Y2 early, in `data/sequential.json` beats (calibrated: p47 line 5 11 of 11 flagged, builder B's typed words pass); W1 skips glow bridging rows (TONIGHT).
+- Builder C (calculator, line 5 phone, lock, letter by letter on the sung span) and builder D (phone to the left third, 24 kids' phones beside it, requests on ASKING, eight turned messages on "Until I read the chat"); code written while the light was red (XCOM), rendered on green.
+- Integration branch `pilot-v1-int` (`D:\work\aimv-lab\pa-pilot-int`): verse 1 GREEN, 0 gate. Clip `D:\work\AIMVs\ours\pa-song\v7\pilot-v1\look-v1-int-r1.mp4` (21.4-33.0, 1080p60 with the song).
+- Calls on his card: lock breaks between NOBODY and CAN; calculator POCKET no longer held cyan; 0.2 s crossfade of the lock over the class at 27.85 (one-space risk); kids' requests readable only when paused.
