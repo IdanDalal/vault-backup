@@ -29,6 +29,16 @@ Why Being Someone’s “Girlfriend” Is A Prison
 https://youtu.be/ln_HRD7VqHI
 
 fantasy races are just humans in costumes
+https://youtu.be/R3_scuMyqUg
+
+video games are literature now (and they have been for ages)
+https://youtu.be/Q_wVDpTyHIs
+
+Tips for a more positive social media experience
+AKA
+The internet is keeping you angry and misinformed. The solution is easier than you think.
+https://youtu.be/oBF8tZOsFEc
+
 
 
 
