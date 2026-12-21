@@ -3,6 +3,29 @@ https://marvelwatchlist.com
 Claudia & Slopcore; The Death Of Pop Music: (Working As Intended) AI Music
 https://www.youtube.com/watch?v=Zt9oxTrU24M
 
+How to Live on Earth | Feature Documentary | Presented by Benedict Cumberbatch
+https://youtu.be/h3mRsvFmWi0
+
+FIGHT CLUB Was a Joke Nobody Got
+https://youtu.be/hqwoz7xu9vQ
+
+Zeitgeist - Addendum | A world without money, property or politics | 4K
+https://youtu.be/ODzC0j7d3kA
+
+Analysis of the declining birth rate, increasing housing cost and wealth disparity in America
+AKA
+Why does everything feel so off?
+https://youtu.be/rX0RuKswLAo
+
+How Our Lives Are Dictated | Who decides what reaches the supermarket shelf | 4K
+https://youtu.be/YxRhzIhLIGE
+
+A critique of "natural" beauty standards and their history
+AKA
+Sydney Sweeney and the Return of the “Perfect Woman”
+https://youtu.be/4JXWTmCSAkw
+
+
 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 https://huggingface.co/tencent/OmniEVIE-4B
 https://thinkingmachines.ai/news/inkling-2-mini/
