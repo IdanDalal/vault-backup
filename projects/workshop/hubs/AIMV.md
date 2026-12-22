@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "jep: apply U125 (one wipe) and U126 (clear old rows) on verse 1, checks, then fast-forward the film per U127; START handoff-2026-12-22.md"
-ball: jep
-cost_min: 3
+next: "Idi: read process-audit-2026-12-22.md, tap the mock, answer 5 rulings; then jep: second copy, check repairs, control room v2, then U125 and U126"
+ball: Idi
+cost_min: 10
 value: high
 effort: high
 last: 2026-12-22
-entry: "[[projects/AIMV/process-2026-12-16/handoff-2026-12-21|handoff 12-21]]"
+entry: "[[projects/AIMV/process-2026-12-22/process-audit-2026-12-22|process audit 12-22]]"
 telos: "Current Focus 1"
 ---
 
@@ -32,6 +32,7 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **State 12-21 (verse 1 pilot round 2)**: his taps: lines 1-3 timing right (locked); phone beat "Close, tweak it" (too basic, phone to a side, "many other smaller phones"); calculator and line 5 must type letter by letter (S7/S8 told before). New gate checks W1/Y2 for sequential beats. Builders C and D coded during XCOM, rendered on green; combined branch pilot-v1-int GREEN on all of verse 1; round 2 card waits on his tap. [[projects/AIMV/process-2026-12-16/verse1-pilot-2026-12-20|verse 1 pilot]].
 - **State 12-21, evening (round 3)**: his round 2 tap "Close, tweak it": only the kids' texts change (U124). Built by jep: chat font (Inter), the song's three do-it-for-me lines ("write it for me", "Please give me the answers", "Can you just do it for me?") four times each, shuffled and piled; requests keep their words. Checks GREEN on 26.5-32.683 (one allowance with his quote). Card R3 waits on his tap; then the blind census of verse 1. [[projects/AIMV/process-2026-12-16/handoff-2026-12-21|handoff 12-21]].
 - **State 12-21, night (census)**: R3 tapped "Do it in the film". Blind census of verse 1: 23 faults, 2 he would stop for (the S5 screen sheet shows words whole and wipes them in one frame; S5 12-03 asked for typing and cursor deletion: told before). The code check missed it because jep left S5 out of the sequential list; added and calibrated. Builder E fixes 11 rows in 9.3-21.7 s; the rest are covered by his taps.
+- **State 12-22 (verse 1 done, process audit)**: Idi closed verse 1 (U125 to U128); two small changes and its clip still have to enter the film. He asked for a process audit and a denser, reactive control room. Audit written, nothing built: the film code and notes have no second copy; `checks.sh` can say GREEN after a crash; 71 % of verse 1's 41.6 hours had one page out and no other section in work; 4 of 51 promised process changes run by code; the 12-24 ship date is gone. Static mock of control room v2 made from real records. Waits on 5 rulings. The folder is not in the vault yet, the copy waits on Idi's OK; until then: `D:/work/vault/.claude/worktrees/aimv-process-audit-2026-12-22/projects/AIMV/process-2026-12-22/`. [[projects/AIMV/process-2026-12-22/process-audit-2026-12-22|process audit 12-22]].
 - **v6 review page**: https://claude.ai/artifact/32JTp5qEwKetPxLsk5a7Y4
 - **v6 room**: https://claude.ai/artifact/69Z3XBWDDu5XiHmqruYX1U
 - **Decision page (v4)**: https://claude.ai/artifact/5hyoV9n9kAUw1W65f9j7Bb
