@@ -3,7 +3,7 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "jep: verse 1 into film p48 on the first green light, then class, fact and verse 4; Idi: say whether the old control room page may be ended"
+next: "Idi: watch film p48 (verse 1 is new, 0:09 to 0:33) and dive into the control room; jep: stills for class, fact and verse 4, then one look page"
 ball: jep
 cost_min: 1
 value: high
@@ -43,4 +43,5 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **Value basis** (confirmed by Idi 11-11): shipped in public 11-01; "make a movie... a YouTube channel" is on the 09-08 list.
 - 12-22 early: fix rounds 1-3 and censuses 2-4 on verse 1; census 4 stop faults are only his calls; review page up (4 cards: whole verse, deletion, calculator rows, how it enters the film)
 - 12-22 13:36: Idi tapped verse 1 done (U125-U128: one wipe, clear old rows, into the film now); handoff-2026-12-22.md written
-- **State 12-22, evening (audit approved, packages built)**: Idi: "Your picks are fine, copy it to the vault and start." Built: nightly second copy on C:, repaired checks with a test of their own, one render lock, control room v2 at `http://127.0.0.1:8778`, five new word checks, and every step of a section as a command that refuses when the step before it is missing. First finds: his 14 notes on p47 were in no register (now 43 rows); no section rule named what checks it. Verse 1 GREEN; 33 frames wait for a green light, then film p48. Class, fact and verse 4 are ready to open. [[projects/AIMV/process-2026-12-22/built-2026-12-22|built 12-22]].
+- **State 12-22, evening (audit approved, packages built)**: Idi: "Your picks are fine, copy it to the vault and start." Built: nightly second copy on C:, repaired checks with a test of their own, one render lock, control room v2 at `http://127.0.0.1:8777`, five new word checks, and every step of a section as a command that refuses when the step before it is missing. First finds: his 14 notes on p47 were in no register (now 43 rows); no section rule named what checks it. Verse 1 GREEN; 33 frames wait for a green light, then film p48. Class, fact and verse 4 are ready to open. [[projects/AIMV/process-2026-12-22/built-2026-12-22|built 12-22]].
+- **State 12-22, night (film p48)**: verse 1 is in the film: `D:\work\AIMVs\ours\pa-song\v7\film\PA-v7-film-p48-1080p.mp4`, 0 faults on 300 s, no frame outside verse 1 changed, same sound. Old control room server ended on Idi's yes, the new one runs on 8777. Class, fact and verse 4 are open: three builders make stills first, nothing is animated before Idi taps.
