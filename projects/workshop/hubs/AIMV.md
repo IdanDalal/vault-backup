@@ -3,8 +3,8 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: tap the 4 verse 1 review cards on the taps page (about 7 min); then jep applies them"
-ball: Idi
+next: "jep: apply U125 (one wipe) and U126 (clear old rows) on verse 1, checks, then fast-forward the film per U127; START handoff-2026-12-22.md"
+ball: jep
 cost_min: 3
 value: high
 effort: high
@@ -41,3 +41,4 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **4090**: renders. Stop the local model before a render.
 - **Value basis** (confirmed by Idi 11-11): shipped in public 11-01; "make a movie... a YouTube channel" is on the 09-08 list.
 - 12-22 early: fix rounds 1-3 and censuses 2-4 on verse 1; census 4 stop faults are only his calls; review page up (4 cards: whole verse, deletion, calculator rows, how it enters the film)
+- 12-22 13:36: Idi tapped verse 1 done (U125-U128: one wipe, clear old rows, into the film now); handoff-2026-12-22.md written
