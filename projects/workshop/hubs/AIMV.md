@@ -3,12 +3,12 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "jep: builder E fixes the verse 1 census faults (S5 sheet typed and deleted letter by letter, INK reveal and path), fresh blind census, then Idi's verse 1 review"
-ball: jep
+next: "Idi: tap the 4 verse 1 review cards on the taps page (about 7 min); then jep applies them"
+ball: Idi
 cost_min: 3
 value: high
 effort: high
-last: 2026-12-21
+last: 2026-12-22
 entry: "[[projects/AIMV/process-2026-12-16/handoff-2026-12-21|handoff 12-21]]"
 telos: "Current Focus 1"
 ---
@@ -40,3 +40,4 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **Outside the vault**: `D:\work\aimv-lab` (engine, 163 GB), `D:\work\AIMVs\ours\pa-song` (renders, review mp4)
 - **4090**: renders. Stop the local model before a render.
 - **Value basis** (confirmed by Idi 11-11): shipped in public 11-01; "make a movie... a YouTube channel" is on the 09-08 list.
+- 12-22 early: fix rounds 1-3 and censuses 2-4 on verse 1; census 4 stop faults are only his calls; review page up (4 cards: whole verse, deletion, calculator rows, how it enters the film)
