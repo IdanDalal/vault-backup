@@ -41,14 +41,14 @@ Everything is already downloaded to this PC and matches the checksums GitHub pub
 
 Your Download folder holds old files with similar names. Read the full filename every time.
 
-| Old file | From |
-| --- | --- |
-| `magisk_patched-27000_Sjiay.img` | 2024, wrong partition; caused the failed flash on August 27 |
-| `kernelsu_patched_20240918_100843.img` | 2024, a different root tool |
-| `magisk_patched-30700_rmHhK.img`, `magisk_patched-30700_kgBSi.img` | August and October builds |
-| `init_boot.img` | an older build |
-| `youtube-morphe-module-v21.04.223`, `v21.16.256` | August and October modules |
-| `Zygisk-Next-v4-0.9.1.1-189`, `PlayIntegrityFix_v15.7.1` | 2024 |
+| Old file                                                           | From                                                        |
+| ------------------------------------------------------------------ | ----------------------------------------------------------- |
+| `magisk_patched-27000_Sjiay.img`                                   | 2024, wrong partition; caused the failed flash on August 27 |
+| `kernelsu_patched_20240918_100843.img`                             | 2024, a different root tool                                 |
+| `magisk_patched-30700_rmHhK.img`, `magisk_patched-30700_kgBSi.img` | August and October builds                                   |
+| `init_boot.img`                                                    | an older build                                              |
+| `youtube-morphe-module-v21.04.223`, `v21.16.256`                   | August and October modules                                  |
+| `Zygisk-Next-v4-0.9.1.1-189`, `PlayIntegrityFix_v15.7.1`           | 2024                                                        |
 
 ---
 

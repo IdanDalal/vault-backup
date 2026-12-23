@@ -3,7 +3,7 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Restart the PC, set the wound slider to 20, play one mission, tell jep what looked wrong; music mod yes or no"
+next: "Avenger Defense on the old mod list, save on the Avenger, quit, unsubscribe from the 8, tell jep: jep switches to the new list and rechecks"
 ball: Idi
 value: high
 effort: high

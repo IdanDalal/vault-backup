@@ -53,5 +53,3 @@ Connection reset by ::1 port 22
 [process exited with code 255 (0x000000ff)]
 You can now close this terminal with Ctrl+D, or press Enter to restart.
 
-
-I enabled Music Escalation System, di
