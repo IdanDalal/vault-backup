@@ -3,13 +3,13 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: paste the start line from handoff-2026-12-23 into a new conversation; jep: style test, three tapped scenes in the film's own dark look and with one finely made 3D object each"
-ball: jep
-cost_min: 1
+next: "Idi: tap the 3 style cards at http://127.0.0.1:8777/static/looks.html?set=lk2; jep: then one moving clip of 2 s in the tapped style"
+ball: Idi
+cost_min: 5
 value: high
 effort: high
 last: 2026-12-23
-entry: "[[projects/AIMV/process-2026-12-22/handoff-2026-12-23|handoff 12-23]]"
+entry: "[[projects/AIMV/process-2026-12-22/style-test-2026-12-23|style test 12-23]]"
 telos: "Current Focus 1"
 ---
 
@@ -46,3 +46,4 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **State 12-22, evening (audit approved, packages built)**: Idi: "Your picks are fine, copy it to the vault and start." Built: nightly second copy on C:, repaired checks with a test of their own, one render lock, control room v2 at `http://127.0.0.1:8777`, five new word checks, and every step of a section as a command that refuses when the step before it is missing. First finds: his 14 notes on p47 were in no register (now 43 rows); no section rule named what checks it. Verse 1 GREEN; 33 frames wait for a green light, then film p48. Class, fact and verse 4 are ready to open. [[projects/AIMV/process-2026-12-22/built-2026-12-22|built 12-22]].
 - **State 12-22, night (film p48)**: verse 1 is in the film: `D:\work\AIMVs\ours\pa-song\v7\film\PA-v7-film-p48-1080p.mp4`, 0 faults on 300 s, no frame outside verse 1 changed, same sound. Old control room server ended on Idi's yes, the new one runs on 8777. Class, fact and verse 4 are open: three builders made stills first; since 22:45 they wait on one page with 10 cards and 17 options, `http://127.0.0.1:8777/static/looks.html?set=lk1`. Nothing is animated before Idi taps, except class 0:32 to 0:40 (date stamp, newspaper, laptop), which moves and passes every check; it waits for his tap on the classroom card.
 - **State 12-23 (looks tapped)**: Idi tapped all 10 looks ("some of your best work yet"), U137 to U147. His worry about low-poly 3D is measured: film p48 sits with his three references in 68 % of frames, the new looks in 0 % ([[projects/AIMV/process-2026-12-22/look-drift-2026-12-23.jpg|sheet]]). Cause: jep's look brief left out his 12-02 rule. Class 0:32 to 0:40 is animated and green, waits for its light. Next: style test, stills. [[projects/AIMV/process-2026-12-22/handoff-2026-12-23|handoff 12-23]].
+- **State 12-23 (style test)**: three tapped scenes in three treatments, stills only: as tapped, drawn in light, one real thing. Lit flat surfaces separate his references from low-poly 3D: 0 to 3 % in P(Doom)'s 3D shots, 12 to 35 % in the tapped looks, 0 % in the new ones. A blind judge sorted all six new stills with P(Doom). Waits on 3 taps; motion untested. [[projects/AIMV/process-2026-12-22/style-test-2026-12-23|style test 12-23]].
