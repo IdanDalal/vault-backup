@@ -40,8 +40,6 @@ The internet is keeping you angry and misinformed. The solution is easier than y
 https://youtu.be/oBF8tZOsFEc
 
 
-
-
 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 https://huggingface.co/tencent/OmniEVIE-4B
 https://thinkingmachines.ai/news/inkling-2-mini/
@@ -55,21 +53,6 @@ Connection reset by ::1 port 22
 [process exited with code 255 (0x000000ff)]
 You can now close this terminal with Ctrl+D, or press Enter to restart.
 
-
-**Primary** (58)
-- [ ] Shootist (9)
-- [ ] Survivalist (10)
-
-**Secondary** (51)
-- [ ] Stygian Slayer (1)
-- [ ] Plunderer (3)
-- [ ] Blademaster (4)
-- [ ] Electro Wizard (9)
-- [ ] Kinetomancer (11)
-
-
-
-
 https://steamcommunity.com/sharedfiles/filedetails/?id=3856351452
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=3856889787
@@ -81,3 +64,5 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3858043003
 https://steamcommunity.com/sharedfiles/filedetails/?id=3858626077
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=3858626116
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=3858626161
