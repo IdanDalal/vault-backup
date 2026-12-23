@@ -53,25 +53,5 @@ Connection reset by ::1 port 22
 [process exited with code 255 (0x000000ff)]
 You can now close this terminal with Ctrl+D, or press Enter to restart.
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=3856351452
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=3856889787
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=3856889889
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=3858043003
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=3858626077
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=3858626116
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=3858626161
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=3858771290
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=3859382037
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=3859684796
-
-MAYBE?
-https://steamcommunity.com/sharedfiles/filedetails/?id=3859730844
+A few months ago, you helped me setup my rooted Google Pixel 8 Pro so that I can watch YouTube videos without ads and without having to keep the screen on. Then, my phone got the monthly security update that undid/reversed it and I had to do it all over again. It happened again, and it's been so long I forgot what we did. I did do similar things many times before (last year), so I kinda remember some steps (downloading the Husky file and opening it with Magisk is most of it), but I need a markdown file with a step-by-step guide with what to do, what to click, what to copy, where to paste it, and everything else. The phone is connected to this PC now, so you can see for yourself.
