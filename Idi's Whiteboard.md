@@ -54,4 +54,4 @@ Connection reset by ::1 port 22
 You can now close this terminal with Ctrl+D, or press Enter to restart.
 
 
-A few months ago, you helped me setup my rooted Google Pixel 8 Pro so that I can watch YouTube videos without ads and without having to keep the screen on. Then, my phone got the monthly security update that undid/reversed it and I had to do it all over again. It happened again, and it's been so long I forgot what we did. I did do similar things many times before (last year), so I kinda remember some steps (downloading the Husky file and opening it with Magisk is most of it), but I need a markdown file with a step-by-step guide with what to do, what to click, what to copy, where to paste it, and everything else. The phone is connected to this PC now, so you can see for yourself.
+I enabled Music Escalation System, di
