@@ -3,7 +3,7 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "jep: trains, board, curve and hand render at green; Idi: two small taps on stills after that (hand, DIVIDE curve)"
+next: "jep: trains, class and verse 4 finished in motion, judged blind, then film p49; Idi: one picture of the new grip, then the trains as a clip"
 ball: jep
 cost_min: 5
 value: high
@@ -49,3 +49,4 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **State 12-23 (style test)**: three tapped scenes in three treatments, stills only: as tapped, drawn in light, one real thing. Lit flat surfaces separate his references from low-poly 3D: 0 to 3 % in P(Doom)'s 3D shots, 12 to 35 % in the tapped looks, 0 % in the new ones. A blind judge sorted all six new stills with P(Doom). Waits on 3 taps; motion untested. [[projects/AIMV/process-2026-12-22/style-test-2026-12-23|style test 12-23]].
 - **State 12-23, evening (second looks)**: style C (drawn in light, one real thing) tapped for all three sections; trains ride 92.9 to 94.8 approved and locked. His ten cards of lk3 are tapped (U154 to U163): trains "WOW!", into motion; INFINITY back to its first version; heads and line-up redrawn. lk4 (ten cards) waits. Class 0:33 to 0:46 is animated and green, two blind judges found 54 faults, fixes in work. New gate: no clip reaches judges or Idi while it measures as low-poly. [[projects/AIMV/process-2026-12-22/second-looks-2026-12-23|second looks 12-23]].
 - **State 12-24, morning (all looks tapped)**: fifteen cards, all A (U164 to U180). INFINITY's skeleton "looks good (finally)"; bricks faster, INSIDE unlit from the start. DIVIDE must grow far more (three stills). Hands of the class come from a sculpted CC0 mesh. GPT-3's real 2022 essay goes into the newspaper. Light red for XCOM: code only, trains and theory board wait for green. [[projects/AIMV/process-2026-12-22/looks-tapped-2026-12-24|looks tapped 12-24]].
+- **State 12-24, evening (in motion)**: hand and arcade machine tapped (U181 to U185): the artist's wooden hand, with a new grip; "WOW! The real machine looks GREAT!"; DIVIDE = Out of control. Verse 4: 13 of 32 s green with clip. Trains accepted as a rough pass 87.0 to 99.9. Class waits on the grip. No blind judges yet. [[projects/AIMV/process-2026-12-22/looks-tapped-2026-12-24|looks tapped 12-24, evening section]].
