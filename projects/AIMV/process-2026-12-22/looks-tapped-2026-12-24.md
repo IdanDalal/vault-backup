@@ -95,3 +95,23 @@ All folders under `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/`. No sect
 - **GUIDE, found:** the singer holds it until 40.72, our word table ended it at 39.24. So the camera left 1.5 s early in every version, three times against Idi's word (S12). Measured on the isolated voice; table for all held words: `sections/holds-measured-1224.md`. RIDE has the same fault, and in film p48 also SIGHT and THERE.
 - **New order for every section:** draft, my look, two blind judges, one fix round, only then the full render and the long check. The trains went the old way and cost an hour of rendering that did not count.
 - **Grip:** U186, Idi took `pick-45.90-4k.png` for now.
+
+# 2026-12-25, night
+
+**Order of the night:** draft, jep's look, blind judge, one fix round, full render, code checks. All three sections went through it in this order for the first time.
+
+| section | judge rows, before → after the fixes | full render | clip |
+|---|---|---|---|
+| Trains, 81.3 to 104.38 | 49 → fixes seen by jep, no second judge | done, two camera swings | `pa-pilot-fact/out/fact-full-2-rise.mp4`, `-arc.mp4` |
+| Class, 32.4 to 57.1 | 52 → 34 (2 he would stop for, both fixed) | done | `pa-pilot-class/out/full-35e893c/class-32.40-57.10-35e893c.mp4` |
+| Verse 4, 206.4 to 238.2 | 77 → 42 (3 he would stop for, all fixed) | starts after the trains' checks | draft `pa-pilot-verse4/out/verse4-rough-r4.mp4` |
+
+New in the pictures, not tapped by Idi:
+1. Class: the phone tips out of the opening hand and lands as SAID (46.2); the hand brings the books (51.4); after TOO LATE the hand sticks on a question mark, its dot flies into the next scene as the cyan spark (56.2 to 56.7).
+2. Verse 4: a finished line goes out word by word in the order it was sung; the theory wall is a real mess behind lit cards; on MISSED light runs across the paper, cyan turns to ink behind it.
+3. Trains: two camera swings around the closed answer, 99.3 to 102.0. A climbs (his idea of 11-30, recommended), B stays level and shows the lit door go dark.
+
+Learned:
+1. A judge's row can make a picture worse. The eyes of the turning question marks were pulled into the head on a judge's row and became small grey holes; the old eyes went back in. Found by laying old and new frames beside each other (224.75 to 225.3).
+2. jep cleaned up in a folder name that a builder also used and deleted his small helper scripts. Restored from copies and his log, film code untouched. Own scratch folders now start with `lead-`.
+3. Pages for clips have one test for every section: `control-room/tests/looks-clip.mjs` (same second after switching, note with its second, taps).
