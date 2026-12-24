@@ -1,7 +1,7 @@
 ---
 type: reference
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 author: jep
 status: active
 ---
@@ -62,8 +62,11 @@ Your Download folder holds old files with similar names. Read the full filename 
 
 ```powershell
 cd D:\work\pixel-root\platform-tools
+$env:Path = "$PWD;$env:Path"
 .\adb devices
 ```
+
+   The `.\` in front of `adb` and `fastboot` matters: PowerShell does not run programs from the current folder without it. The middle line makes both forms work until you close the window.
 
 4. Phone: if **Allow USB debugging?** appears, tick **Always allow from this computer** → **Allow**. Run `.\adb devices` again.
 
@@ -146,13 +149,15 @@ The orange "bootloader is unlocked" warning at startup is normal.
 1. Unlock the phone, wait a minute, open **Magisk**.
 2. If it says **Requires additional setup**, tap **OK**. The phone reboots by itself.
 3. Home must show **Installed: 31.1 (31100)**.
-4. Settings (inside Magisk) → **Zygisk** ON, **Enforce DenyList** OFF. OFF is correct: the Shamiko module hides root from your banking apps and needs it off.
+4. Settings (inside Magisk) → **Zygisk** ON.
 
-**YouTube icon gone?** Likely and harmless. A leftover script from the older module hides the factory YouTube. Step 7 installs it again.
+**YouTube icon gone?** Expected and harmless. A leftover script from the older module hides the factory YouTube. Step 7 installs it again.
 
 ## 7. Flash the modules (on the phone)
 
 Your modules from August and October should reappear in the list, because they live in the data area. The old YouTube one will not work with this build, so flash the new one over it.
+
+Ignore the **Update**, **Remove** and **Action** buttons. `Needs reflash` on YouTube Morphe and Music Morphe is expected here.
 
 1. Magisk → **Modules** → **+** (Install from storage) → `youtube-morphe-module-v21.35.448-all.zip` → **OK**.
 2. Read the last lines:
@@ -160,7 +165,8 @@ Your modules from August and October should reappear in the list, because they l
    - `Reboot and reflash the module!` → **reboot, then flash the same file again.** This is designed behaviour: the first pass moves the factory YouTube out of the way, the second installs.
 3. Same again with `music-morphe-module-v9.35.54-arm64-v8a.zip`. It replaces the newer Music (9.51.51) that the Play Store installed today.
 4. Same again with `zygisk-detach-v1.24.0.zip`. It stops the Play Store from overwriting both apps. Your list from August should survive.
-5. **Reboot.**
+5. Shamiko says `Unsupported environment`: it no longer works here, so Magisk's own hiding takes over. Modules → **Shamiko** switch OFF. Then Settings → **Enforce DenyList** ON. Your 14 entries (banking and other apps) are still in the list.
+6. **Reboot.**
 
 ## 8. Check it
 
@@ -210,7 +216,8 @@ No links from anywhere else. Sites named "revanced download" or "youtube mod apk
 | Phone keeps restarting | Leave it alone for a few rounds. After two failed starts Magisk turns all modules off by itself |
 | Still restarting | Restart; hold **Volume Down** some seconds before the animation appears, release when it appears. All modules off |
 | Still stuck | **Undo:** phone off → hold **Power + Volume Down** → Fastboot Mode → run the undo command below. Back to normal, unrooted, data kept |
-| It starts, but apps crash or the phone is unstable | First suspect: Shamiko, last released June 2025, before Android 17. Magisk → Modules → Shamiko OFF → Settings → Enforce DenyList ON → reboot |
+| It starts, but apps crash or the phone is unstable | Magisk → Modules → switch off the last module you flashed → reboot |
+| A banking app complains about root | Check that Shamiko is OFF and Enforce DenyList is ON (step 7.5). Still complaining: tell jep which app |
 | A module says **Needs reflash** | Flash the newest version of it (step 7) |
 | Ads are back, no update happened | Play Store replaced the app. Flash the YouTube module again, check step 8.6 |
 | Play Store still offers an update for YouTube | Magisk → **Superuser** → **+** → **Shell** ON, then run the detach command below |
@@ -241,10 +248,10 @@ cd D:\work\pixel-root\platform-tools
 - **Read from the phone today:** build, unlocked bootloader, missing root, Magisk 30.7, YouTube 21.18.164 (factory), Music 9.51.51, the Download folder.
 - **Read from source code:** every Magisk 31.1 button name, the build fallback in step 3, the two-pass message in step 7.
 - **Dry-run on this PC:** connecting, pushing, pulling, the size check.
-- **Not run yet:** installing Magisk 31.1, patching, flashing, the modules on this build. The flash commands are the ones that worked on this PC on October 7.
-- **Unknown:** whether Shamiko behaves on Android 17 QPR2. I found no report either way.
+- **Worked on 2026-12-24:** installing Magisk 31.1, patching, flashing. **Not run yet:** the modules on this build. The flash commands are the ones that worked on this PC on October 7.
+- **Found on 2026-12-24:** Shamiko reports `Unsupported environment` on Magisk 31.1 + Android 17 QPR2, with Zygisk on and enforcement off. Whether Magisk's own hiding satisfies every banking app is untested.
 - **Not re-tested:** the detach command on version 1.24.0; it worked on 1.23.2.
-- **Inferred:** the vanishing YouTube icon (step 6), from the module's code and the October log.
+- **Confirmed on 2026-12-24:** the vanishing YouTube icon (step 6). Two scripts from August hide the factory YouTube and Music.
 
 # Log
 

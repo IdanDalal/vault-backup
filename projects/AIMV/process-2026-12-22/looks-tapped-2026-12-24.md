@@ -7,7 +7,7 @@ project: AIMV
 
 # 2026-12-24, morning: every look card is tapped
 
-**Idi's next move: nothing until the light is green.** Then two small taps on stills: the hand (A or B), the DIVIDE curve (A, B or C).
+**Newest state: the evening section at the end.** The morning part below is kept as it was at 11:15.
 
 Before this: [[projects/AIMV/process-2026-12-22/second-looks-2026-12-23|second looks 12-23]]. His words: `python -I D:/work/aimv-lab/control-room/cr.py reg show U164`.
 
@@ -44,3 +44,38 @@ Not seen rendered by anyone: the trains' last fixes and the moving board. No cli
 4. The rest as the code gets ready. Then the merge of the three trees and film p49.
 
 The connection was down from about 01:08 to 10:30: about nine building hours lost, no work lost.
+
+# 2026-12-24, evening: three sections in motion (18:40)
+
+**Idi's next move: nothing.** Next to reach him: one picture of the new grip, then the trains as a clip with sound.
+
+## His taps since the morning
+
+| id | card | his words | what follows |
+|---|---|---|---|
+| U181 | sculpted hand | None of these; "low-poly videogame asset", wrist HUGE, a stylized version instead | sculpted hand dropped |
+| U182 | DIVIDE curve | C, Out of control | A, GROWTH and THAT may shrink after they are sung (exception in the size check, reason U182) |
+| U183 | stylized hand | A, the artist's wooden hand | all six hand actions in wood |
+| U184 | end of the ride | A, "WOW! The real machine looks GREAT! Excellent work!" | the ride goes through the machine's screen into the next scene |
+| U185 | the grip | "The "grip", and specifically the thumb's position in-front of the screen looks bad" | phone held by its edges, thumb off the glass |
+
+## State of the three sections
+
+| section | green with clip | seen in motion, rough | open |
+|---|---|---|---|
+| Verse 4, 206.4 to 238.4 | classroom 225.6 to 231.0, movies 231.0 to 234.1, theory wall 234.1 to 238.4 | curve 210.8 to 216.9 | curve: new clip and checks; INFINITY and heads 217 to 225.6; cells 206.4 to 211.1; join; judges |
+| Trains, 81.3 to 104.38 | nothing yet on the new code | 87.0 to 99.9 accepted | 81.3 to 87 and 99.9 to 104.38 in motion; full render; checks; judges |
+| Class, 32.4 to 56.95 | nothing yet with the wooden hand | part 1 | grip, star hand over GOT, rough pass, full render, checks, judges |
+
+Not done by anyone: any clip of today at full speed with sound; blind judges on any of the three.
+
+## Decisions by jep (overrule by index)
+1. The lit shed stands 11 m farther back, so that BUT and THE stay visible while WORTH THE RIDE is sung. It is about a fifth smaller in the tapped picture THE ANSWER'S ONE CLICK OVER, and its door is darker than RIDE.
+2. Three wooden grips turned down at 18:33: the thumb hooks beside the hand. A straight thumb along the lower edge is in work.
+
+## Measured
+- Machine time per frame: curve 0.4 s, cells 0.8 s, movies up to 38 s (the open case).
+- Messages reach a builder only when his turn ends: the class builder spent about 40 minutes on the dropped drawn hand after the tap. From now on builders end their turn after each point, and a tap that drops a direction stops the builder at once.
+- `cr.py reg unfiled` said 0 while Idi's note on the hand card was in no register. It now compares his words (control room `82f79b5`, test added).
+
+Where things lie: `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/`, trees `pa-pilot-class`, `pa-pilot-fact`, `pa-pilot-verse4`.
