@@ -3,12 +3,12 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Avenger Defense on the old mod list, save on the Avenger, quit, unsubscribe from the 8, tell jep: jep switches to the new list and rechecks"
+next: "Load Save 882 on the new mod list, set the wound slider to 20, play one mission, tell jep what looked wrong"
 ball: Idi
 value: high
 effort: high
 cost_min: 5
-last: 2026-12-23
+last: 2026-12-24
 entry: "[[projects/XCOM/pick-sheet|pick sheet]]"
 telos: "Current Focus 2"
 ---
