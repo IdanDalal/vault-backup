@@ -79,3 +79,19 @@ Not done by anyone: any clip of today at full speed with sound; blind judges on 
 - `cr.py reg unfiled` said 0 while Idi's note on the hand card was in no register. It now compares his words (control room `82f79b5`, test added).
 
 Where things lie: `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/`, trees `pa-pilot-class`, `pa-pilot-fact`, `pa-pilot-verse4`.
+
+# 2026-12-24, night: the judges came first (21:50)
+
+**Idi's next move: nothing.** Next to reach him: the trains as a clip with sound, both camera swings beside each other on the review page `sec-fact`.
+
+| section | what the blind judges found | ruling | now |
+|---|---|---|---|
+| Trains, 81.3 to 104.4 | 49 rows, 24 seen by both judges | `fact/rulings-judges-1224.md`, 22 fixes | code, then a draft |
+| Class, 32.7 to 56.95 | 52 rows, one judge | `class-r1/rulings-judge-1224.md`, 6 groups | code, GUIDE first |
+| Verse 4, 206.4 to 238.2 | 77 rows, 34 seen by both judges | `verse4-r1/rulings-judges-1224.md`, 4 rules and 9 groups | code, then a draft |
+
+All folders under `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/`. No section has a full render that counts.
+
+- **GUIDE, found:** the singer holds it until 40.72, our word table ended it at 39.24. So the camera left 1.5 s early in every version, three times against Idi's word (S12). Measured on the isolated voice; table for all held words: `sections/holds-measured-1224.md`. RIDE has the same fault, and in film p48 also SIGHT and THERE.
+- **New order for every section:** draft, my look, two blind judges, one fix round, only then the full render and the long check. The trains went the old way and cost an hour of rendering that did not count.
+- **Grip:** U186, Idi took `pick-45.90-4k.png` for now.
