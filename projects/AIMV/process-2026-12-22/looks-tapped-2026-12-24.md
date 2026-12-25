@@ -140,16 +140,36 @@ Stage B2, the rehearsal, joined at 06:55: `D:/work/aimv-lab/pa-film-p49/out/rehe
 
 **Three hard cuts at the ends of the sections**, unseen by judges and code checks because every clip began or ended exactly there. All three are built:
 
-| where | before | now | largest step in one frame, of 255 | state at 08:35 |
+| where | before | now | largest step in one frame, of 255 | state at 11:25 |
 |---|---|---|---|---|
-| 81.33 chorus 1 → trains | white dot on black, then the whole scene | the dot is the moon, the camera tilts down to the ticket printer (0.23 s) | 38.7 → 23.7 | rendered, 2 red rows belong to chorus 1 as in p48 |
-| 206.40 exam → PENCILS DOWN | half white picture, then almost black | the pencil's shadow runs over the white paper, behind its edge lies the dark sheet | 162 → 23.9 | GREEN |
-| 238.20 theory board → chorus 3 | lit board, then four black frames | the board goes dark from the outside in, the cyan thread winds up into the question mark | 45.6 → 10.2 | rendered, in its check run |
+| 81.33 chorus 1 → trains | white dot on black, then the whole scene | the dot is the moon, the camera tilts down to the ticket printer (0.23 s) | 38.7 → 23.7 | GREEN, in p49 |
+| 206.40 exam → PENCILS DOWN | half white picture, then almost black | the pencil's shadow runs over the white paper, behind its edge lies the dark sheet | 162 → 23.9 | GREEN, in p49 |
+| 238.20 theory board → chorus 3 | lit board, then four black frames | the board goes dark from the outside in, the cyan thread winds up into the question mark | 45.6 → 10.2 | GREEN, in p49 |
 
 The meter's lettering (bold in the new sections, thin in the old film) no longer jumps at 104.38 and 238.20, it changes over 16 frames. SIGHT is GREEN. The pages of trains and classroom show clips with one second of the neighbours on both sides.
 
 p49 is one guarded command, `python -I D:/work/aimv-lab/control-room/tools/film_p49.py` (about 15 minutes); it refuses until all pieces are GREEN and his taps are in. The join script now cuts by frame number; proven by joining p48 again.
 
-Film p49 waits for these three and for his taps.
+## 2026-12-25, morning: his taps, film p49
+
+| tap | time | what it decides |
+|---|---|---|
+| trains, whole section: A | 08:47 | into the film (U187) |
+| trains, camera after ONE CLICK OVER: B, around the side | 08:47 | over jep's pick A; the arc is the film version (U188) |
+| classroom: A | 08:51 | into the film (U189) |
+| verse 4: B, once my notes are done | 08:58 | one note, 3:51.0: lamps in cyan instead of white, "find a balance" (U190, U191) |
+| the hands: B, lights up cyan and stays bright | 10:44 | over jep's pick A, cools to dim teal (U192) |
+
+Three strengths of the hands were tried as stills. "Little" was dropped (white at 3:51 from 5.2 to 5.0 % of the picture). Middle 3.2 %, much 3.8 %. In the version he picked, the hands cover more cyan than the sung word on 116 of 138 frames; he saw that number on the card.
+
+**Film p49 is joined, 11:24:** `D:\work\AIMVs\ours\pa-song\v7\film\PA-v7-film-p49-1080p.mp4`, 5:00, 1080p60 with the song.
+- 0 faults in the clip checks on 300 s; 0 frames outside the new clips differ from p48; 4,829 frames are new (80.5 s).
+- 16 seams measured on the finished film: no step above its surroundings. Sound bit for bit that of p48.
+- New: classroom, trains with camera B, verse 4 with the cyan hands, three transitions (1:21, 3:26, 3:58), OUT OF SIGHT held to its end. Everything else is p48.
+- **Not done:** nobody has watched it at full speed with sound. The parts from p48 keep their known faults.
+
+**Finish date (his ruling 5 A, from measured speed):** the three sections, 79.6 s of film, took 45.4 hours from the first style commit (12-23 13:19) to his last tap (12-25 10:44), three builders at once, nights included. Accepted: 102.9 s of 300. The other 197 s at that speed: 4.7 days, 12-30. Plus two days for film-wide work and two spare days: **01-03**, medium to low confidence. It holds only if looks get tapped the day they arrive.
+
+Film-wide work after the sections: `merge-p49.md` (meter look, chorus threads, old letters on the kitchen lamp).
 
 List for the merge into film p49, fourteen points: `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/merge-p49.md`.
