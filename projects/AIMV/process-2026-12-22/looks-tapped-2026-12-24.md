@@ -136,6 +136,16 @@ Stage B1, done at 06:33: the merged tree draws the rest of the film as p48 shows
 2. Fault already in p48: old letters ("BUT I CAN STAY UP") on the lamp's light, 186.5 to 193.2. Goes to the kitchen section.
 3. Held words, sung longer than the table said: ATTENTION, PRICE get their true end, no picture changes. GAME and DARK stay as in p48, the true end would break them. SIGHT gets repaired now: from 243.8 to 244.35 the picture stands empty while she still sings it. THERE (260.5 to 261.62) goes to the chorus 3 section, the dive to the receipt hangs on it.
 
-Stage B2 since 06:35: a rehearsal of the join into a scratch file, so that p49 is ready soon after his taps. The film changes only after them.
+Stage B2, the rehearsal, joined at 06:55: `D:/work/aimv-lab/pa-film-p49/out/rehearsal/p49-rehearsal-1080p.mp4`, 18,000 frames, sound identical to p48, nothing registered, nothing in the film folder. SIGHT is repaired (the pocket stays until 244.28). p48's picture runs one frame late from 81.2 to 139.5, a fault of jep's join script, in repair.
+
+**Three hard cuts at the ends of the sections**, unseen by judges and code checks because every clip began or ended exactly there. Rulings by jep, stills first:
+
+| where | now | ruled |
+|---|---|---|
+| 81.33 chorus 1 → trains | white dot on black, then the whole scene | the dot is the moon, the camera tilts down to the ticket printer |
+| 206.40 exam → PENCILS DOWN | half white picture, then almost black | the pencil's shadow runs over the white paper, behind its edge lies the dark sheet |
+| 238.20 theory board → chorus 3 | lit board, then four black frames | the board goes dark from the outside in, the cyan thread curls into the question mark |
+
+Film p49 waits for these three and for his taps.
 
 List for the merge into film p49, fourteen points: `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/merge-p49.md`.
