@@ -95,3 +95,34 @@ All folders under `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/`. No sect
 - **GUIDE, found:** the singer holds it until 40.72, our word table ended it at 39.24. So the camera left 1.5 s early in every version, three times against Idi's word (S12). Measured on the isolated voice; table for all held words: `sections/holds-measured-1224.md`. RIDE has the same fault, and in film p48 also SIGHT and THERE.
 - **New order for every section:** draft, my look, two blind judges, one fix round, only then the full render and the long check. The trains went the old way and cost an hour of rendering that did not count.
 - **Grip:** U186, Idi took `pick-45.90-4k.png` for now.
+
+# 2026-12-25, night
+
+**Idi's next move: two pages, about 5 minutes each.** Trains `http://127.0.0.1:8777/static/looks.html?set=sec-fact` (two cards), classroom `http://127.0.0.1:8777/static/looks.html?set=sec-class` (one card).
+
+| section | judge rows, before → after the fixes | full render | code checks | clip under `D:/work/aimv-lab/` |
+|---|---|---|---|---|
+| Trains, 81.3 to 104.38 | 49 → fixes seen by jep, no second judge | done, two camera swings | GREEN `38f958e` | `pa-pilot-fact/out/fact-full-2-rise.mp4`, `-arc.mp4` (the arc has no run of its own) |
+| Class, 32.4 to 57.1 | 52 → 34 (2 he would stop for, both fixed) | done | GREEN `259bb08`, 73 of 73 sung words cyan | `pa-pilot-class/out/full-35e893c/class-32.40-57.10-35e893c.mp4` |
+| Verse 4, 206.4 to 238.2 | 77 → 42 (3 he would stop for, all fixed) | done | in work since 03:45 | `pa-pilot-verse4/out/full/verse4.mp4` |
+
+Every joined frame was compared with its piece (1385, 1482, 1908 frames, all equal). **Nobody has watched any of the clips at full speed with sound.**
+
+New in the pictures, not tapped by Idi:
+1. Class: the phone tips out of the opening hand and lands as SAID (46.2); the hand brings the books (51.4); after TOO LATE the hand sticks on a question mark, its dot flies into the next scene as the cyan spark (56.2 to 56.7).
+2. Verse 4: a finished line goes out word by word in the order it was sung; the theory wall is a real mess behind lit cards; on MISSED light runs across the paper, cyan turns to ink behind it.
+3. Trains: two camera swings around the closed answer, 99.3 to 102.0. A climbs (his idea of 11-30, recommended), B stays level and shows the lit door go dark.
+
+Lead rulings of the night (overrule by index):
+1. DIDN'T (49.05): the stamp covers the word for 0.08 s while it strikes. Stays.
+2. NOW (44.78): the ticks build the word in grey 0.08 s before its voice; cyan on time. Stays (N20-09).
+3. Trains: 15 page turns named, where the camera rides on after a word is sung.
+4. A finished line goes out word by word, one per frame, in sung order.
+
+What the check runs taught:
+1. Trains RED 57, class RED 30, **no picture fault among the 87**: 41 page turns nobody had named, 8 letters cut in two by the seam of the split-flap board, 8 words of the neighbour section, 23 words of ticks and handwriting the probe could not see, 7 single misreadings.
+2. The checks are sharper now: drawn letters are read as text, an exception for size or contrast counts only while a proof script measures the clip or the scene and ends green, neighbour words at a section's edge are named. All of it stands in the class tree and has to go into the film's tree at the merge.
+3. A judge's row can make a picture worse. The eyes of the turning question marks became small grey holes on a judge's row; the old eyes went back in, found by laying old and new frames beside each other.
+4. jep cleaned up in a folder name a builder also used and deleted his small helper scripts. Restored from copies and his log, film code untouched.
+
+List for the merge into film p49, eleven points: `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/merge-p49.md`.
