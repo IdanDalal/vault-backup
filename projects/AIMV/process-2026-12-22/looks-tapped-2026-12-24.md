@@ -138,13 +138,17 @@ Stage B1, done at 06:33: the merged tree draws the rest of the film as p48 shows
 
 Stage B2, the rehearsal, joined at 06:55: `D:/work/aimv-lab/pa-film-p49/out/rehearsal/p49-rehearsal-1080p.mp4`, 18,000 frames, sound identical to p48, nothing registered, nothing in the film folder. SIGHT is repaired (the pocket stays until 244.28). p48's picture runs one frame late from 81.2 to 139.5, a fault of jep's join script, in repair.
 
-**Three hard cuts at the ends of the sections**, unseen by judges and code checks because every clip began or ended exactly there. Rulings by jep, stills first:
+**Three hard cuts at the ends of the sections**, unseen by judges and code checks because every clip began or ended exactly there. All three are built:
 
-| where | now | ruled |
-|---|---|---|
-| 81.33 chorus 1 → trains | white dot on black, then the whole scene | the dot is the moon, the camera tilts down to the ticket printer |
-| 206.40 exam → PENCILS DOWN | half white picture, then almost black | the pencil's shadow runs over the white paper, behind its edge lies the dark sheet |
-| 238.20 theory board → chorus 3 | lit board, then four black frames | the board goes dark from the outside in, the cyan thread curls into the question mark |
+| where | before | now | largest step in one frame, of 255 | state at 08:35 |
+|---|---|---|---|---|
+| 81.33 chorus 1 → trains | white dot on black, then the whole scene | the dot is the moon, the camera tilts down to the ticket printer (0.23 s) | 38.7 → 23.7 | rendered, 2 red rows belong to chorus 1 as in p48 |
+| 206.40 exam → PENCILS DOWN | half white picture, then almost black | the pencil's shadow runs over the white paper, behind its edge lies the dark sheet | 162 → 23.9 | GREEN |
+| 238.20 theory board → chorus 3 | lit board, then four black frames | the board goes dark from the outside in, the cyan thread winds up into the question mark | 45.6 → 10.2 | rendered, in its check run |
+
+The meter's lettering (bold in the new sections, thin in the old film) no longer jumps at 104.38 and 238.20, it changes over 16 frames. SIGHT is GREEN. The pages of trains and classroom show clips with one second of the neighbours on both sides.
+
+p49 is one guarded command, `python -I D:/work/aimv-lab/control-room/tools/film_p49.py` (about 15 minutes); it refuses until all pieces are GREEN and his taps are in. The join script now cuts by frame number; proven by joining p48 again.
 
 Film p49 waits for these three and for his taps.
 
