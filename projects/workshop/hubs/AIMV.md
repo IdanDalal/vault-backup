@@ -3,8 +3,8 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Idi: two pages, trains and classroom, into the film or not (about 5 min each); jep: verse 4 through its checks, then merge into film p49"
-ball: idi
+next: "Idi: two pages, trains and classroom, into the film or not (about 5 min each); jep: verse 4 page after his first tap, merged tree in work, then film p49"
+ball: Idi
 cost_min: 10
 value: high
 effort: high
@@ -50,4 +50,4 @@ AI-made music videos about AI. Video 1 "Knowledge Cutoff" went live 2026-11-01. 
 - **State 12-23, evening (second looks)**: style C (drawn in light, one real thing) tapped for all three sections; trains ride 92.9 to 94.8 approved and locked. His ten cards of lk3 are tapped (U154 to U163): trains "WOW!", into motion; INFINITY back to its first version; heads and line-up redrawn. lk4 (ten cards) waits. Class 0:33 to 0:46 is animated and green, two blind judges found 54 faults, fixes in work. New gate: no clip reaches judges or Idi while it measures as low-poly. [[projects/AIMV/process-2026-12-22/second-looks-2026-12-23|second looks 12-23]].
 - **State 12-24, morning (all looks tapped)**: fifteen cards, all A (U164 to U180). INFINITY's skeleton "looks good (finally)"; bricks faster, INSIDE unlit from the start. DIVIDE must grow far more (three stills). Hands of the class come from a sculpted CC0 mesh. GPT-3's real 2022 essay goes into the newspaper. Light red for XCOM: code only, trains and theory board wait for green. [[projects/AIMV/process-2026-12-22/looks-tapped-2026-12-24|looks tapped 12-24]].
 - **State 12-24, evening (in motion)**: hand and arcade machine tapped (U181 to U185): the artist's wooden hand, with a new grip; "WOW! The real machine looks GREAT!"; DIVIDE = Out of control. Verse 4: 13 of 32 s green with clip. Trains accepted as a rough pass 87.0 to 99.9. Class waits on the grip. No blind judges yet. [[projects/AIMV/process-2026-12-22/looks-tapped-2026-12-24|looks tapped 12-24, evening section]].
-- **State 12-25, night (two sections ready)**: trains (GREEN) and classroom (GREEN, 73 of 73 sung words cyan) rendered in full and on their pages, `http://127.0.0.1:8777/static/looks.html?set=sec-fact` and `?set=sec-class`. Verse 4 rendered in full, in its checks. 87 red rows of the two runs held no picture fault. Nobody has watched the clips at full speed with sound. Next: his taps, merge, film p49. [[projects/AIMV/process-2026-12-22/looks-tapped-2026-12-24|looks tapped 12-24, section 12-25]].
+- **State 12-25, night (three sections green)**: trains (GREEN) and classroom (GREEN, 73 of 73 sung words cyan) rendered in full and on their pages, `http://127.0.0.1:8777/static/looks.html?set=sec-fact` and `?set=sec-class`. Verse 4 GREEN too (106 of 106), handed over after his first tap. Merged tree in work. Nobody has watched the clips at full speed with sound. Next: his taps, merge, film p49. [[projects/AIMV/process-2026-12-22/looks-tapped-2026-12-24|looks tapped 12-24, section 12-25]].
