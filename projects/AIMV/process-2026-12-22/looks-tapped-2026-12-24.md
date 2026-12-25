@@ -129,6 +129,8 @@ What the check runs taught:
 
 5. The graphics driver reset the card 16 times: 6 on 12-24 (15:28 to 16:55), 10 on 12-25 (02:29 to 04:19), seven of those in one check run with four of verse 4's heaviest scenes open at once. One at a time ran without a reset. Trains and classroom had none during their render; verse 4 had three, its frames were compared with the accepted rough clip afterwards. Cause likely the driver's time limit on one long draw, a failing card is not ruled out.
 
-Merge, stage A (since 04:50): the class builder prepares one tree with all three sections, brief `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/merge-brief-A.md`. Dry run: no scene file collides. The film changes only after his taps.
+Merge, stage A done at 05:14: tree `D:/work/aimv-lab/pa-film-p49`, branch `film-p49`, `d52ef5a`. No scene file collided; 18 stills equal their own section to the pixel (0 differences); the three stored check runs stay GREEN with the merged scripts. Five models of the wooden hand (63 MB) were in no commit, now they are. Two old faults of the render script are repaired (blocked port, lost last picture). Not proven yet: the merged tree against film p48 outside the three sections.
+
+Stage B1 since 05:17, brief `sections/merge-brief-B1.md`: that comparison, then the six held words that go dark while the voice still holds them (ATTENTION, GAME, PRICE, DARK, SIGHT, THERE), as proposals. Stage B2 waits for his taps: seams, film join, p49.
 
 List for the merge into film p49, fourteen points: `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/merge-p49.md`.
