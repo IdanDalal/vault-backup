@@ -8,7 +8,7 @@ earmark_pct: 0
 earmark_for: ""
 status: active
 shares: 1
-last_price: 799.2
+last_price: 813.74
 conviction: "Turbines sold out into the 2030s"
 cut_reason: ""
 reentry_trigger: ""
