@@ -125,4 +125,4 @@ What the check runs taught:
 3. A judge's row can make a picture worse. The eyes of the turning question marks became small grey holes on a judge's row; the old eyes went back in, found by laying old and new frames beside each other.
 4. jep cleaned up in a folder name a builder also used and deleted his small helper scripts. Restored from copies and his log, film code untouched.
 
-List for the merge into film p49, nine points: `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/merge-p49.md`.
+List for the merge into film p49, eleven points: `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/merge-p49.md`.
