@@ -131,6 +131,11 @@ What the check runs taught:
 
 Merge, stage A done at 05:14: tree `D:/work/aimv-lab/pa-film-p49`, branch `film-p49`, `d52ef5a`. No scene file collided; 18 stills equal their own section to the pixel (0 differences); the three stored check runs stay GREEN with the merged scripts. Five models of the wooden hand (63 MB) were in no commit, now they are. Two old faults of the render script are repaired (blocked port, lost last picture). Not proven yet: the merged tree against film p48 outside the three sections.
 
-Stage B1 since 05:17, brief `sections/merge-brief-B1.md`: that comparison, then the six held words that go dark while the voice still holds them (ATTENTION, GAME, PRICE, DARK, SIGHT, THERE), as proposals. Stage B2 waits for his taps: seams, film join, p49.
+Stage B1, done at 06:33: the merged tree draws the rest of the film as p48 shows it (about 360 stills outside the three sections). Where a picture differs, p48 holds an older clip than the code. Rulings:
+1. p49 keeps p48's clips for chorus 2 (146.5 to 162.75), the kitchen (162.75 to 195.47) and 199 to 204. A new render there would bring white threads over ASK and a dark wedge on the exam block.
+2. Fault already in p48: old letters ("BUT I CAN STAY UP") on the lamp's light, 186.5 to 193.2. Goes to the kitchen section.
+3. Held words, sung longer than the table said: ATTENTION, PRICE get their true end, no picture changes. GAME and DARK stay as in p48, the true end would break them. SIGHT gets repaired now: from 243.8 to 244.35 the picture stands empty while she still sings it. THERE (260.5 to 261.62) goes to the chorus 3 section, the dive to the receipt hangs on it.
+
+Stage B2 since 06:35: a rehearsal of the join into a scratch file, so that p49 is ready soon after his taps. The film changes only after them.
 
 List for the merge into film p49, fourteen points: `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/merge-p49.md`.
