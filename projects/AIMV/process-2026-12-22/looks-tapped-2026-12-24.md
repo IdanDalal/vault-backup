@@ -98,13 +98,13 @@ All folders under `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/`. No sect
 
 # 2026-12-25, night
 
-**Idi's next move: two pages, about 5 minutes each.** Trains `http://127.0.0.1:8777/static/looks.html?set=sec-fact` (two cards), classroom `http://127.0.0.1:8777/static/looks.html?set=sec-class` (one card).
+**Idi's next move: two pages, about 5 minutes each.** Trains `http://127.0.0.1:8777/static/looks.html?set=sec-fact` (two cards), classroom `http://127.0.0.1:8777/static/looks.html?set=sec-class` (one card). Verse 4 is green too, `http://127.0.0.1:8777/static/looks.html?set=sec-verse4`, and gets handed over after his first tap: two sections at most wait on him (his ruling 12-22).
 
 | section | judge rows, before → after the fixes | full render | code checks | clip under `D:/work/aimv-lab/` |
 |---|---|---|---|---|
 | Trains, 81.3 to 104.38 | 49 → fixes seen by jep, no second judge | done, two camera swings | GREEN `38f958e` | `pa-pilot-fact/out/fact-full-2-rise.mp4`, `-arc.mp4` (the arc has no run of its own) |
 | Class, 32.4 to 57.1 | 52 → 34 (2 he would stop for, both fixed) | done | GREEN `259bb08`, 73 of 73 sung words cyan | `pa-pilot-class/out/full-35e893c/class-32.40-57.10-35e893c.mp4` |
-| Verse 4, 206.4 to 238.2 | 77 → 42 (3 he would stop for, all fixed) | done | in work since 03:45 | `pa-pilot-verse4/out/full/verse4.mp4` |
+| Verse 4, 206.4 to 238.2 | 77 → 42 (3 he would stop for, all fixed) | done | GREEN `1963228`, 106 of 106 sung words cyan | `pa-pilot-verse4/out/full/verse4.mp4` |
 
 Every joined frame was compared with its piece (1385, 1482, 1908 frames, all equal). **Nobody has watched any of the clips at full speed with sound.**
 
@@ -118,6 +118,8 @@ Lead rulings of the night (overrule by index):
 2. NOW (44.78): the ticks build the word in grey 0.08 s before its voice; cyan on time. Stays (N20-09).
 3. Trains: 15 page turns named, where the camera rides on after a word is sung.
 4. A finished line goes out word by word, one per frame, in sung order.
+5. NEW (225.18, "looking somewhere new"): 15 frames at full size from its first sound, then it shrinks with the eight heads while its last 6 frames still sound. Stays. Ready answer if he notes it: the heads stop at 82 % size.
+6. SHE (219.65, "she grew"): grows from 24 to 53 px inside the letter D during its first 8 frames, then stands large for three seconds. Stays.
 
 What the check runs taught:
 1. Trains RED 57, class RED 30, **no picture fault among the 87**: 41 page turns nobody had named, 8 letters cut in two by the seam of the split-flap board, 8 words of the neighbour section, 23 words of ticks and handwriting the probe could not see, 7 single misreadings.
@@ -125,4 +127,8 @@ What the check runs taught:
 3. A judge's row can make a picture worse. The eyes of the turning question marks became small grey holes on a judge's row; the old eyes went back in, found by laying old and new frames beside each other.
 4. jep cleaned up in a folder name a builder also used and deleted his small helper scripts. Restored from copies and his log, film code untouched.
 
-List for the merge into film p49, eleven points: `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/merge-p49.md`.
+5. The graphics driver reset the card 16 times: 6 on 12-24 (15:28 to 16:55), 10 on 12-25 (02:29 to 04:19), seven of those in one check run with four of verse 4's heaviest scenes open at once. One at a time ran without a reset. Trains and classroom had none during their render; verse 4 had three, its frames were compared with the accepted rough clip afterwards. Cause likely the driver's time limit on one long draw, a failing card is not ruled out.
+
+Merge, stage A (since 04:50): the class builder prepares one tree with all three sections, brief `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/merge-brief-A.md`. Dry run: no scene file collides. The film changes only after his taps.
+
+List for the merge into film p49, fourteen points: `D:/work/aimv-lab/pa-video/scratch/lead/v7/sections/merge-p49.md`.
