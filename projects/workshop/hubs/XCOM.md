@@ -3,7 +3,7 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Load Save 882 with the 7 suspect mods off; tell jep if it reaches the Avenger"
+next: "Load Save 883 with four of the seven mods back on; tell jep if it reaches the Avenger"
 ball: Idi
 value: high
 effort: high
@@ -19,7 +19,7 @@ XCOM 2 War of the Chosen campaign on the HQ PC. Legend + Beta Strike, save-scumm
 
 - **Done means**: the campaign runs and gets played.
 - **Next**: [[projects/XCOM/prelaunch-2026-11-30|pre-launch checklist]] (6 ticks: AML, red marks, load the Avenger save "Operation Wobbling Cry", Integrated Warfare, autofill). Still open from 11-15: 'AK-47 Type 1' in a rifle soldier's Armory list, yes or no. Drop zone jep can read: `D:\work\screens\XCOM`.
-- **State 12-26**: Save 882 ran the PC out of memory twice (game at 63 GB). The six new mods and the camera mod are off for a test load: [[projects/XCOM/crash-2026-12-26|crash 12-26]].
+- **State 12-26**: Save 882 ran the PC out of memory twice (game at 63 GB). The six new mods and the camera mod are off. Test load worked (Save 883), but the game still spiked to 50 GB; fix = bigger page file, then mods back in groups: [[projects/XCOM/crash-2026-12-26|crash 12-26]].
 - **State 12-23**: Ravaging King done and many missions after it. 5 new mods on, 8 off: [[projects/XCOM/new-mods-2026-12-23|new mods 12-23]]. Dynamic Stats and Camera & Next Soldier Control off by Idi. 12-22 crash = out of memory (game 54 GB). Universal Performance: add alone after two clean sessions.
 - **State 12-19**: 3 crashes, all in soldier appearance code ([[projects/XCOM/crash-2026-12-19|crash 12-19]]). The 12:04 save crashes every load; its data parses clean. Tyrant toggle did not remove it from Ravaging King (pods pre-rolled). Test: load Save 772.
 - **State 12-18 (b)**: all 18 new mods active in AML (1,102 of 1,107), 0 red marks. Settings list: [[projects/XCOM/ticklist-new-mods-2026-12-18|tick list 12-18]].
