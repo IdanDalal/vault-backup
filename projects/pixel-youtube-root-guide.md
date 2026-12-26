@@ -1,7 +1,7 @@
 ---
 type: reference
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 author: jep
 status: active
 ---
@@ -221,6 +221,7 @@ No links from anywhere else. Sites named "revanced download" or "youtube mod apk
 | A module says **Needs reflash** | Flash the newest version of it (step 7) |
 | Ads are back, no update happened | Play Store replaced the app. Flash the YouTube module again, check step 8.6 |
 | Play Store still offers an update for YouTube | Magisk → **Superuser** → **+** → **Shell** ON, then run the detach command below |
+| Play Store says **Your device isn't compatible** and **Fix device** → **Lock bootloader** | Close it. Locking wipes the phone. The app is blocked because the bootloader is unlocked; use its website, or ask jep to verify and install the app file |
 | `not big enough` while flashing | Wrong file, nothing was written. Back to step 4 |
 | Magisk Home shows no installed version after flashing | Wrong image was patched. Back to step 3, check the build |
 
@@ -248,7 +249,7 @@ cd D:\work\pixel-root\platform-tools
 - **Read from the phone today:** build, unlocked bootloader, missing root, Magisk 30.7, YouTube 21.18.164 (factory), Music 9.51.51, the Download folder.
 - **Read from source code:** every Magisk 31.1 button name, the build fallback in step 3, the two-pass message in step 7.
 - **Dry-run on this PC:** connecting, pushing, pulling, the size check.
-- **Worked on 2026-12-24:** installing Magisk 31.1, patching, flashing. **Not run yet:** the modules on this build. The flash commands are the ones that worked on this PC on October 7.
+- **Worked on 2026-12-24:** installing Magisk 31.1, patching, flashing. **Worked by 2026-12-26:** all of Part A, reported by Idi and read from the phone. The flash commands are the ones that worked on this PC on October 7.
 - **Found on 2026-12-24:** Shamiko reports `Unsupported environment` on Magisk 31.1 + Android 17 QPR2, with Zygisk on and enforcement off. Whether Magisk's own hiding satisfies every banking app is untested.
 - **Not re-tested:** the detach command on version 1.24.0; it worked on 1.23.2.
 - **Confirmed on 2026-12-24:** the vanishing YouTube icon (step 6). Two scripts from August hide the factory YouTube and Music.
@@ -258,4 +259,4 @@ cd D:\work\pixel-root\platform-tools
 - 2026-08-27 first root on the laptop: Magisk 30.7, YouTube 21.04.223. Background audio confirmed by Idi.
 - 2026-08-28 Shamiko, zygisk-detach, YetAnotherBootloopProtector (turns modules off if the phone cannot start), YouTube Music added.
 - 2026-10-07 redone on this PC after the September update, build `CP3A.260905.009`: YouTube 21.16.256, Music 9.20.53.
-- 2026-12-23 build `CP4A.261205.008.B2`: guide written, files staged. Result: _pending_
+- 2026-12-23 build `CP4A.261205.008.B2`: guide written, files staged. **Restore finished by Idi, reported working 2026-12-26.** Read from the phone: YouTube 21.35.448, Music 9.35.54, zygisk-detach 1.24.0 on, Shamiko off, Enforce DenyList on.

@@ -3,7 +3,7 @@ type: hub
 created: 2026-11-11
 author: jep
 status: active
-next: "Load Save 883 with four of the seven mods back on; tell jep if it reaches the Avenger"
+next: "Tick Music Escalation in AML, load Save 884, tell jep if it reaches the Avenger"
 ball: Idi
 value: high
 effort: high
